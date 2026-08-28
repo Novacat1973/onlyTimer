@@ -1,0 +1,836 @@
+[ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Application,1,13,24]; ]
+using Toybox.Application;
+[ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Lang,2,13,17]; ]
+using Toybox.Lang;
+[ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [Application,3,13,24]; @symbol_usingdef<2> = [Storage,3,25,32]; ]
+using Toybox.Application.Storage;
+[ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Application,4,13,24]; @symbol_usingdef<2> = [Properties,4,25,35]; ]
+using Toybox.Application.Properties;
+[ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [System,5,13,19]; ]
+using Toybox.System;
+[ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 12; @symbol_moduledef = [Store,12,7,12]; ]
+module Store {
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 12; ]
+    <init> {
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 17 10 ]
+        %tmp.1 = newa 2;
+        %tmp.2 = "TABATA|ah|P:WARM UP:300:6;8*[W:WORK:20:3;R:REST:10:1];P:COOL:180:5";
+        %tmp.3 = dup %tmp.1;
+        %tmp.4 = aputv %tmp.3 0 %tmp.2;
+        %tmp.5 = "EMOM 10|a|10*[W:WORK:60:4]";
+        %tmp.6 = dup %tmp.4;
+        %tmp.7 = aputv %tmp.6 1 %tmp.5;
+        putv self :DEFAULT_TIMERS %tmp.7;
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 14; @position = 10; @symbol_constdef = [KEY_TIMERS,14,10,20]; ]
+    const KEY_TIMERS = "t";
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 15; @position = 10; @symbol_constdef = [KEY_LAST,15,10,18]; ]
+    const KEY_LAST = "l";
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 17; @position = 10; @symbol_constdef = [DEFAULT_TIMERS,17,10,24]; @symbol_type<0> = [Lang,17,28,32]; @symbol_type<1> = [Array,17,33,38]; @symbol_type<2> = [Lang,17,39,43]; @symbol_type<3> = [String,17,44,50]; ]
+    const DEFAULT_TIMERS as Lang.Array<Lang.String>;
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 22; @symbol_functiondef = [list,22,13,17]; @symbol_return<0> = [Lang,22,23,27]; @symbol_return<1> = [Array,22,28,33]; @symbol_return<2> = [Lang,22,34,38]; @symbol_return<3> = [String,22,39,45]; ]
+    function list() as Lang.Array<Lang.String> {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_22_47_28_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 23 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_22_47_28_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_22_47_28_4_stop" ]
+        %v.1 = local;
+        symbol [ v %v.1 23 12 13 ];
+        symbol [ Storage %tmp.1 23 16 23 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.2 23 24 32 ];
+        %tmp.2 = getv function %tmp.1 :getValue;
+        symbol [ KEY_TIMERS %tmp.4 23 33 43 ];
+        %tmp.4 = getv ? :KEY_TIMERS;
+        %tmp.5 = invoke %tmp.1 %tmp.2(%tmp.4);
+        lputv %v.1 %tmp.5;
+        symbol [ v %v.1 23 12 13 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 24 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_8_26_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_12_24_67_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_12_24_50_begin:
+        %tmp.6 = lgetv %v.1;
+        symbol [ v %tmp.6 24 12 13 ];
+        %tmp.7 = null;
+        %tmp.8 = eq %tmp.6 %tmp.7;
+        bt %tmp.8 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_8_26_8_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_25_24_50_false:
+        %tmp.9 = lgetv %v.1;
+        symbol [ v %tmp.9 24 27 28 ];
+        %tmp.10 = as %tmp.9 { (!Null) };
+        symbol [ Lang %tmp.11 24 40 44 ];
+        %tmp.11 = getm $.Toybox.Lang;
+        symbol [ Array %tmp.12 24 45 50 ];
+        %tmp.12 = getv %tmp.11 :Array;
+        %tmp.13 = isa %tmp.10 %tmp.12;
+        %tmp.14 = not %tmp.13;
+        push %tmp.14;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_25_24_50_end:
+        %tmp.15 = phi [%tmp.8 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_12_24_50_begin] [%tmp.14 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_25_24_50_false] [%tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_25_24_50_end];
+        bt %tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_8_26_8_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_55_24_67_false:
+        %tmp.16 = lgetv %v.1;
+        symbol [ v %tmp.16 24 55 56 ];
+        %tmp.17 = as %tmp.16 { (!Null) && (Lang.Array) };
+        symbol [ size %tmp.18 24 57 61 ];
+        %tmp.18 = getv function %tmp.17 :size;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = 0;
+        %tmp.21 = eq %tmp.19 %tmp.20;
+        push %tmp.21;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_55_24_67_end:
+        %tmp.22 = phi [%tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_12_24_67_begin] [%tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_55_24_67_false] [%tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_55_24_67_end];
+        bf %tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_8_26_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_8_26_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_70_26_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 25 12 ]
+        symbol [ DEFAULT_TIMERS %tmp.24 25 19 33 ];
+        %tmp.24 = getv ? :DEFAULT_TIMERS;
+        ret %tmp.24;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_70_26_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_8_26_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_24_8_26_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 27 8 ]
+        %tmp.25 = lgetv %v.1;
+        symbol [ v %tmp.25 27 15 16 ];
+        ret %tmp.25;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_22_47_28_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 30; @symbol_functiondef = [put,30,13,16]; @symbol_param<0> = [arr,30,17,20]; ]
+    function put(arr) {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_30_22_32_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 31 8 ]
+        symbol [ Storage %tmp.1 31 8 15 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.2 31 16 24 ];
+        %tmp.2 = getv function %tmp.1 :setValue;
+        symbol [ KEY_TIMERS %tmp.4 31 25 35 ];
+        %tmp.4 = getv ? :KEY_TIMERS;
+        %tmp.5 = lgetv %arr;
+        symbol [ arr %tmp.5 31 37 40 ];
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.5);
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_30_22_32_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 34; @symbol_functiondef = [lastIndex,34,13,22]; ]
+    function lastIndex() {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_34_25_39_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 35 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_34_25_39_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_34_25_39_4_stop" ]
+        %i.1 = local;
+        symbol [ i %i.1 35 12 13 ];
+        symbol [ Storage %tmp.1 35 16 23 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.2 35 24 32 ];
+        %tmp.2 = getv function %tmp.1 :getValue;
+        symbol [ KEY_LAST %tmp.4 35 33 41 ];
+        %tmp.4 = getv ? :KEY_LAST;
+        %tmp.5 = invoke %tmp.1 %tmp.2(%tmp.4);
+        lputv %i.1 %tmp.5;
+        symbol [ i %i.1 35 12 13 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 36 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_36_8_36_35_if_stmt:
+        %tmp.6 = lgetv %i.1;
+        symbol [ i %tmp.6 36 12 13 ];
+        %tmp.7 = null;
+        %tmp.8 = eq %tmp.6 %tmp.7;
+        bf %tmp.8 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_36_8_36_35_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_36_8_36_35_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_36_23_36_35_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 36 25 ]
+        %tmp.9 = 0;
+        ret %tmp.9;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_36_23_36_35_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_36_8_36_35_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_36_8_36_35_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 37 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_8_37_53_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_12_37_38_begin:
+        %tmp.10 = lgetv %i.1;
+        symbol [ i %tmp.10 37 12 13 ];
+        %tmp.11 = 0;
+        %tmp.12 = lt %tmp.10 %tmp.11;
+        bt %tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_8_37_53_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_21_37_38_false:
+        %tmp.13 = lgetv %i.1;
+        symbol [ i %tmp.13 37 21 22 ];
+        %tmp.14 = self;
+        symbol [ list %tmp.15 37 26 30 ];
+        %tmp.15 = getv function %tmp.14 :list;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        symbol [ size %tmp.17 37 33 37 ];
+        %tmp.17 = getv function %tmp.16 :size;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        %tmp.19 = gte %tmp.13 %tmp.18;
+        push %tmp.19;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_21_37_38_end:
+        %tmp.20 = phi [%tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_12_37_38_begin] [%tmp.19 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_21_37_38_false] [%tmp.20 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_21_37_38_end];
+        bf %tmp.20 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_8_37_53_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_8_37_53_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_41_37_53_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 37 43 ]
+        %tmp.21 = 0;
+        ret %tmp.21;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_41_37_53_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_8_37_53_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_37_8_37_53_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 38 8 ]
+        %tmp.22 = lgetv %i.1;
+        symbol [ i %tmp.22 38 15 16 ];
+        ret %tmp.22;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_34_25_39_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 41; @symbol_functiondef = [setLastIndex,41,13,25]; @symbol_param<0> = [i,41,26,27]; ]
+    function setLastIndex(i) {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_41_29_43_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 42 8 ]
+        symbol [ Storage %tmp.1 42 8 15 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.2 42 16 24 ];
+        %tmp.2 = getv function %tmp.1 :setValue;
+        symbol [ KEY_LAST %tmp.4 42 25 33 ];
+        %tmp.4 = getv ? :KEY_LAST;
+        %tmp.5 = lgetv %i;
+        symbol [ i %tmp.5 42 35 36 ];
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.5);
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_41_29_43_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 45; @symbol_functiondef = [at,45,13,15]; @symbol_param<0> = [i,45,16,17]; ]
+    function at(i) {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_45_19_49_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 46 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_45_19_49_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_45_19_49_4_stop" ]
+        %arr.1 = local;
+        symbol [ arr %arr.1 46 12 15 ];
+        %tmp.1 = self;
+        symbol [ list %tmp.2 46 18 22 ];
+        %tmp.2 = getv function %tmp.1 :list;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %arr.1 %tmp.3;
+        symbol [ arr %arr.1 46 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 47 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_8_47_53_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_12_47_35_begin:
+        %tmp.4 = lgetv %i;
+        symbol [ i %tmp.4 47 12 13 ];
+        %tmp.5 = 0;
+        %tmp.6 = lt %tmp.4 %tmp.5;
+        bt %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_8_47_53_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_21_47_35_false:
+        %tmp.7 = lgetv %i;
+        symbol [ i %tmp.7 47 21 22 ];
+        %tmp.8 = lgetv %arr.1;
+        symbol [ arr %tmp.8 47 26 29 ];
+        symbol [ size %tmp.9 47 30 34 ];
+        %tmp.9 = getv function %tmp.8 :size;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        %tmp.11 = gte %tmp.7 %tmp.10;
+        push %tmp.11;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_21_47_35_end:
+        %tmp.12 = phi [%tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_12_47_35_begin] [%tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_21_47_35_false] [%tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_21_47_35_end];
+        bf %tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_8_47_53_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_8_47_53_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_38_47_53_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 47 40 ]
+        %tmp.13 = null;
+        ret %tmp.13;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_38_47_53_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_8_47_53_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_47_8_47_53_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 48 8 ]
+        %tmp.14 = lgetv %arr.1;
+        symbol [ arr %tmp.14 48 15 18 ];
+        %tmp.15 = lgetv %i;
+        symbol [ i %tmp.15 48 19 20 ];
+        %tmp.16 = agetv %tmp.14 %tmp.15;
+        ret %tmp.16;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_45_19_49_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 51; @symbol_functiondef = [add,51,13,16]; @symbol_param<0> = [line,51,17,21]; ]
+    function add(line) {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_51_23_65_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 52 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_51_23_65_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_51_23_65_4_stop" ]
+        %arr.1 = local;
+        symbol [ arr %arr.1 52 12 15 ];
+        %tmp.1 = self;
+        symbol [ list %tmp.2 52 18 22 ];
+        %tmp.2 = getv function %tmp.1 :list;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %arr.1 %tmp.3;
+        symbol [ arr %arr.1 52 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 53 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_51_23_65_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_51_23_65_4_stop" ]
+        %name.2 = local;
+        symbol [ name %name.2 53 12 16 ];
+        %tmp.4 = self;
+        symbol [ nameOf %tmp.5 53 19 25 ];
+        %tmp.5 = getv function %tmp.4 :nameOf;
+        %tmp.6 = lgetv %line;
+        symbol [ line %tmp.6 53 26 30 ];
+        %tmp.7 = invoke %tmp.4 %tmp.5(%tmp.6);
+        lputv %name.2 %tmp.7;
+        symbol [ name %name.2 53 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 55 8 ]
+        for @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_test @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_incr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_init:
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_begin" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_end" ]
+        %i.3 = local;
+        symbol [ i %i.3 55 17 18 ];
+        %tmp.8 = 0;
+        lputv %i.3 %tmp.8;
+        symbol [ i %i.3 55 17 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_test:
+        %tmp.9 = lgetv %i.3;
+        symbol [ i %tmp.9 55 24 25 ];
+        %tmp.10 = lgetv %arr.1;
+        symbol [ arr %tmp.10 55 28 31 ];
+        symbol [ size %tmp.11 55 32 36 ];
+        %tmp.11 = getv function %tmp.10 :size;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        %tmp.13 = lt %tmp.9 %tmp.12;
+        bf %tmp.13 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_48_61_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 56 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_56_12_60_12_if_stmt:
+        %tmp.14 = self;
+        symbol [ nameOf %tmp.15 56 16 22 ];
+        %tmp.15 = getv function %tmp.14 :nameOf;
+        %tmp.16 = lgetv %arr.1;
+        symbol [ arr %tmp.16 56 23 26 ];
+        %tmp.17 = lgetv %i.3;
+        symbol [ i %tmp.17 56 27 28 ];
+        %tmp.18 = agetv %tmp.16 %tmp.17;
+        %tmp.19 = invoke %tmp.14 %tmp.15(%tmp.18);
+        symbol [ equals %tmp.20 56 31 37 ];
+        %tmp.20 = getv function %tmp.19 :equals;
+        %tmp.21 = lgetv %name.2;
+        symbol [ name %tmp.21 56 38 42 ];
+        %tmp.22 = invoke %tmp.19 %tmp.20(%tmp.21);
+        bf %tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_56_12_60_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_56_12_60_12_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_56_45_60_12_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 57 16 ]
+        %tmp.23 = lgetv %arr.1;
+        symbol [ arr %tmp.23 57 16 19 ];
+        %tmp.24 = lgetv %line;
+        symbol [ line %tmp.24 57 25 29 ];
+        %tmp.25 = lgetv %i.3;
+        symbol [ i %tmp.25 57 20 21 ];
+        aputv %tmp.23 %tmp.25 %tmp.24;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 58 16 ]
+        %tmp.26 = self;
+        symbol [ put %tmp.27 58 16 19 ];
+        %tmp.27 = getv function %tmp.26 :put;
+        %tmp.28 = lgetv %arr.1;
+        symbol [ arr %tmp.28 58 20 23 ];
+        invoke %tmp.26 %tmp.27(%tmp.28);
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 59 16 ]
+        %tmp.29 = lgetv %i.3;
+        symbol [ i %tmp.29 59 23 24 ];
+        ret %tmp.29;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_56_45_60_12_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_56_12_60_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_56_12_60_12_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_48_61_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_incr:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 55 ]
+        %tmp.30 = lgetv %i.3;
+        symbol [ i %tmp.30 55 40 41 ];
+        %tmp.31 = 1;
+        %tmp.32 = add %tmp.30 %tmp.31;
+        lputv %i.3 %tmp.32;
+        symbol [ i %i.3 55 40 41 ];
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_test;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_55_8_61_8_for_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 62 8 ]
+        %tmp.33 = lgetv %arr.1;
+        symbol [ arr %tmp.33 62 8 11 ];
+        symbol [ add %tmp.34 62 12 15 ];
+        %tmp.34 = getv function %tmp.33 :add;
+        %tmp.35 = lgetv %line;
+        symbol [ line %tmp.35 62 16 20 ];
+        invoke %tmp.33 %tmp.34(%tmp.35);
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 63 8 ]
+        %tmp.36 = self;
+        symbol [ put %tmp.37 63 8 11 ];
+        %tmp.37 = getv function %tmp.36 :put;
+        %tmp.38 = lgetv %arr.1;
+        symbol [ arr %tmp.38 63 12 15 ];
+        invoke %tmp.36 %tmp.37(%tmp.38);
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 64 8 ]
+        %tmp.39 = lgetv %arr.1;
+        symbol [ arr %tmp.39 64 15 18 ];
+        symbol [ size %tmp.40 64 19 23 ];
+        %tmp.40 = getv function %tmp.39 :size;
+        %tmp.41 = invoke %tmp.39 %tmp.40();
+        %tmp.42 = 1;
+        %tmp.43 = sub %tmp.41 %tmp.42;
+        ret %tmp.43;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_51_23_65_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 67; @symbol_functiondef = [removeAt,67,13,21]; @symbol_param<0> = [i,67,22,23]; ]
+    function removeAt(i) {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_67_25_77_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 68 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_67_25_77_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_67_25_77_4_stop" ]
+        %arr.1 = local;
+        symbol [ arr %arr.1 68 12 15 ];
+        %tmp.1 = self;
+        symbol [ list %tmp.2 68 18 22 ];
+        %tmp.2 = getv function %tmp.1 :list;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %arr.1 %tmp.3;
+        symbol [ arr %arr.1 68 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 69 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_8_69_48_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_12_69_35_begin:
+        %tmp.4 = lgetv %i;
+        symbol [ i %tmp.4 69 12 13 ];
+        %tmp.5 = 0;
+        %tmp.6 = lt %tmp.4 %tmp.5;
+        bt %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_8_69_48_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_21_69_35_false:
+        %tmp.7 = lgetv %i;
+        symbol [ i %tmp.7 69 21 22 ];
+        %tmp.8 = lgetv %arr.1;
+        symbol [ arr %tmp.8 69 26 29 ];
+        symbol [ size %tmp.9 69 30 34 ];
+        %tmp.9 = getv function %tmp.8 :size;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        %tmp.11 = gte %tmp.7 %tmp.10;
+        push %tmp.11;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_21_69_35_end:
+        %tmp.12 = phi [%tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_12_69_35_begin] [%tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_21_69_35_false] [%tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_21_69_35_end];
+        bf %tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_8_69_48_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_8_69_48_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_38_69_48_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 69 40 ]
+        ret ?;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_38_69_48_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_8_69_48_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_69_8_69_48_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 70 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_67_25_77_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_67_25_77_4_stop" ]
+        %out.2 = local;
+        symbol [ out %out.2 70 12 15 ];
+        %tmp.13 = newa 0;
+        lputv %out.2 %tmp.13;
+        symbol [ out %out.2 70 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 71 8 ]
+        for @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_test @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_incr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_init:
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_begin" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_end" ]
+        %k.3 = local;
+        symbol [ k %k.3 71 17 18 ];
+        %tmp.14 = 0;
+        lputv %k.3 %tmp.14;
+        symbol [ k %k.3 71 17 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_test:
+        %tmp.15 = lgetv %k.3;
+        symbol [ k %tmp.15 71 24 25 ];
+        %tmp.16 = lgetv %arr.1;
+        symbol [ arr %tmp.16 71 28 31 ];
+        symbol [ size %tmp.17 71 32 36 ];
+        %tmp.17 = getv function %tmp.16 :size;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        %tmp.19 = lt %tmp.15 %tmp.18;
+        bf %tmp.19 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_48_73_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 72 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_72_12_72_43_if_stmt:
+        %tmp.20 = lgetv %k.3;
+        symbol [ k %tmp.20 72 16 17 ];
+        %tmp.21 = lgetv %i;
+        symbol [ i %tmp.21 72 21 22 ];
+        %tmp.22 = ne %tmp.20 %tmp.21;
+        bf %tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_72_12_72_43_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_72_12_72_43_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_72_24_72_43_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 72 26 ]
+        %tmp.23 = lgetv %out.2;
+        symbol [ out %tmp.23 72 26 29 ];
+        symbol [ add %tmp.24 72 30 33 ];
+        %tmp.24 = getv function %tmp.23 :add;
+        %tmp.25 = lgetv %arr.1;
+        symbol [ arr %tmp.25 72 34 37 ];
+        %tmp.26 = lgetv %k.3;
+        symbol [ k %tmp.26 72 38 39 ];
+        %tmp.27 = agetv %tmp.25 %tmp.26;
+        invoke %tmp.23 %tmp.24(%tmp.27);
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_72_24_72_43_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_72_12_72_43_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_72_12_72_43_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_48_73_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_incr:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 71 ]
+        %tmp.28 = lgetv %k.3;
+        symbol [ k %tmp.28 71 40 41 ];
+        %tmp.29 = 1;
+        %tmp.30 = add %tmp.28 %tmp.29;
+        lputv %k.3 %tmp.30;
+        symbol [ k %k.3 71 40 41 ];
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_test;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_71_8_73_8_for_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 74 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_74_8_74_53_if_stmt:
+        %tmp.31 = lgetv %out.2;
+        symbol [ out %tmp.31 74 12 15 ];
+        symbol [ size %tmp.32 74 16 20 ];
+        %tmp.32 = getv function %tmp.31 :size;
+        %tmp.33 = invoke %tmp.31 %tmp.32();
+        %tmp.34 = 0;
+        %tmp.35 = eq %tmp.33 %tmp.34;
+        bf %tmp.35 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_74_8_74_53_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_74_8_74_53_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_74_29_74_53_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 74 31 ]
+        symbol [ DEFAULT_TIMERS %tmp.37 74 37 51 ];
+        %tmp.37 = getv ? :DEFAULT_TIMERS;
+        lputv %out.2 %tmp.37;
+        symbol [ out %out.2 74 31 34 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_74_29_74_53_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_74_8_74_53_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_74_8_74_53_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 75 8 ]
+        %tmp.38 = self;
+        symbol [ put %tmp.39 75 8 11 ];
+        %tmp.39 = getv function %tmp.38 :put;
+        %tmp.40 = lgetv %out.2;
+        symbol [ out %tmp.40 75 12 15 ];
+        invoke %tmp.38 %tmp.39(%tmp.40);
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 76 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_76_8_76_58_if_stmt:
+        %tmp.41 = self;
+        symbol [ lastIndex %tmp.42 76 12 21 ];
+        %tmp.42 = getv function %tmp.41 :lastIndex;
+        %tmp.43 = invoke %tmp.41 %tmp.42();
+        %tmp.44 = lgetv %out.2;
+        symbol [ out %tmp.44 76 27 30 ];
+        symbol [ size %tmp.45 76 31 35 ];
+        %tmp.45 = getv function %tmp.44 :size;
+        %tmp.46 = invoke %tmp.44 %tmp.45();
+        %tmp.47 = gte %tmp.43 %tmp.46;
+        bf %tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_76_8_76_58_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_76_8_76_58_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_76_39_76_58_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 76 41 ]
+        %tmp.48 = self;
+        symbol [ setLastIndex %tmp.49 76 41 53 ];
+        %tmp.49 = getv function %tmp.48 :setLastIndex;
+        %tmp.50 = 0;
+        invoke %tmp.48 %tmp.49(%tmp.50);
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_76_39_76_58_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_76_8_76_58_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_76_8_76_58_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_67_25_77_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 79; @symbol_functiondef = [nameOf,79,13,19]; @symbol_param<0> = [line,79,20,24]; @symbol_param<0>_type<0> = [Lang,79,28,32]; @symbol_param<0>_type<1> = [String,79,33,39]; @symbol_return<0> = [Lang,79,44,48]; @symbol_return<1> = [String,79,49,55]; ]
+    function nameOf(line as Lang.String) as Lang.String {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_79_56_82_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 80 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_79_56_82_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_79_56_82_4_stop" ]
+        %bar.1 = local;
+        symbol [ bar %bar.1 80 12 15 ];
+        symbol [ Model %tmp.2 80 18 23 ];
+        %tmp.2 = getv ? :Model;
+        symbol [ indexOf %tmp.3 80 24 31 ];
+        %tmp.3 = getv function %tmp.2 :indexOf;
+        %tmp.4 = lgetv %line;
+        symbol [ line %tmp.4 80 32 36 ];
+        %tmp.5 = "|";
+        %tmp.6 = 0;
+        %tmp.7 = invoke %tmp.2 %tmp.3(%tmp.4, %tmp.5, %tmp.6);
+        lputv %bar.1 %tmp.7;
+        symbol [ bar %bar.1 80 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 81 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_begin:
+        %tmp.8 = lgetv %bar.1;
+        symbol [ bar %tmp.8 81 16 19 ];
+        %tmp.9 = null;
+        %tmp.10 = eq %tmp.8 %tmp.9;
+        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_true:
+        %tmp.11 = lgetv %line;
+        symbol [ line %tmp.11 81 31 35 ];
+        push %tmp.11;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_else_false:
+        %tmp.12 = lgetv %line;
+        symbol [ line %tmp.12 81 38 42 ];
+        symbol [ substring %tmp.13 81 43 52 ];
+        %tmp.13 = getv function %tmp.12 :substring;
+        %tmp.14 = 0;
+        %tmp.15 = lgetv %bar.1;
+        symbol [ bar %tmp.15 81 56 59 ];
+        %tmp.16 = as %tmp.15 { (!Null) };
+        %tmp.17 = invoke %tmp.12 %tmp.13(%tmp.14, %tmp.16);
+        push %tmp.17;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_end:
+        %tmp.18 = phi [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_begin] [%tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_true] [%tmp.17 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_else_false] [%tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_81_15_81_59_end];
+        ret %tmp.18;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_79_56_82_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 85; @symbol_functiondef = [importInbox,85,13,24]; ]
+    function importInbox() {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_85_27_113_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 86 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_85_27_113_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_85_27_113_4_stop" ]
+        %raw.1 = local;
+        symbol [ raw %raw.1 86 12 15 ];
+        %tmp.1 = null;
+        lputv %raw.1 %tmp.1;
+        symbol [ raw %raw.1 86 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 87 8 ]
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_beginTry:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_12_89_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 88 12 ]
+        symbol [ Properties %tmp.2 88 18 28 ];
+        %tmp.2 = getm $.Toybox.Application.Properties;
+        symbol [ getValue %tmp.3 88 29 37 ];
+        %tmp.3 = getv function %tmp.2 :getValue;
+        %tmp.4 = "cfg";
+        %tmp.5 = invoke %tmp.2 %tmp.3(%tmp.4);
+        lputv %raw.1 %tmp.5;
+        symbol [ raw %raw.1 88 12 15 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_12_89_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_endTry:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_catch:
+        %tmp.6 = exception;
+        push %tmp.6;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 89 10 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_89_10_91_8_end" ]
+        %e.2 = local;
+        symbol [ e %e.2 89 17 18 ];
+        %tmp.7 = dup %tmp.6;
+        lputv %e.2 %tmp.7;
+        symbol [ e %e.2 89 17 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_89_20_91_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 90 12 ]
+        pop;
+        %tmp.8 = 0;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_finally;
+        ret %tmp.8;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_89_20_91_8_stop:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_finally;
+        pop;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_89_10_91_8_end:
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_89_10_91_8_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_89_10_91_8_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_finally;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_finally;
+        throw %tmp.6;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_finally:
+        jsrret;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_87_8_91_8_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 92 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_8_92_57_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_12_92_42_begin:
+        %tmp.9 = lgetv %raw.1;
+        symbol [ raw %tmp.9 92 12 15 ];
+        %tmp.10 = null;
+        %tmp.11 = eq %tmp.9 %tmp.10;
+        bt %tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_8_92_57_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_27_92_42_false:
+        %tmp.12 = lgetv %raw.1;
+        symbol [ raw %tmp.12 92 27 30 ];
+        %tmp.13 = as %tmp.12 { (!Null) };
+        symbol [ length %tmp.14 92 31 37 ];
+        %tmp.14 = getv function %tmp.13 :length;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        %tmp.16 = 5;
+        %tmp.17 = lt %tmp.15 %tmp.16;
+        push %tmp.17;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_27_92_42_end:
+        %tmp.18 = phi [%tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_12_92_42_begin] [%tmp.17 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_27_92_42_false] [%tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_27_92_42_end];
+        bf %tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_8_92_57_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_8_92_57_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_45_92_57_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 92 47 ]
+        %tmp.19 = 0;
+        ret %tmp.19;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_45_92_57_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_8_92_57_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_92_8_92_57_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 94 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_85_27_113_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_85_27_113_4_stop" ]
+        %added.3 = local;
+        symbol [ added %added.3 94 12 17 ];
+        %tmp.20 = 0;
+        lputv %added.3 %tmp.20;
+        symbol [ added %added.3 94 12 17 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 95 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_85_27_113_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_85_27_113_4_stop" ]
+        %lines.4 = local;
+        symbol [ lines %lines.4 95 12 17 ];
+        symbol [ Model %tmp.22 95 20 25 ];
+        %tmp.22 = getv ? :Model;
+        symbol [ split %tmp.23 95 26 31 ];
+        %tmp.23 = getv function %tmp.22 :split;
+        %tmp.24 = lgetv %raw.1;
+        symbol [ raw %tmp.24 95 32 35 ];
+        %tmp.25 = "~";
+        %tmp.26 = invoke %tmp.22 %tmp.23(%tmp.24, %tmp.25);
+        lputv %lines.4 %tmp.26;
+        symbol [ lines %lines.4 95 12 17 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 96 8 ]
+        for @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_test @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_incr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_init:
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_begin" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_end" ]
+        %i.5 = local;
+        symbol [ i %i.5 96 17 18 ];
+        %tmp.27 = 0;
+        lputv %i.5 %tmp.27;
+        symbol [ i %i.5 96 17 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_test:
+        %tmp.28 = lgetv %i.5;
+        symbol [ i %tmp.28 96 24 25 ];
+        %tmp.29 = lgetv %lines.4;
+        symbol [ lines %tmp.29 96 28 33 ];
+        symbol [ size %tmp.30 96 34 38 ];
+        %tmp.30 = getv function %tmp.29 :size;
+        %tmp.31 = invoke %tmp.29 %tmp.30();
+        %tmp.32 = lt %tmp.28 %tmp.31;
+        bf %tmp.32 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_50_104_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 97 12 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_50_104_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_50_104_8_stop" ]
+        %line.6 = local;
+        symbol [ line %line.6 97 16 20 ];
+        %tmp.33 = lgetv %lines.4;
+        symbol [ lines %tmp.33 97 23 28 ];
+        %tmp.34 = lgetv %i.5;
+        symbol [ i %tmp.34 97 29 30 ];
+        %tmp.35 = agetv %tmp.33 %tmp.34;
+        lputv %line.6 %tmp.35;
+        symbol [ line %line.6 97 16 20 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 98 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_98_12_98_47_if_stmt:
+        %tmp.36 = lgetv %line.6;
+        symbol [ line %tmp.36 98 16 20 ];
+        symbol [ length %tmp.37 98 21 27 ];
+        %tmp.37 = getv function %tmp.36 :length;
+        %tmp.38 = invoke %tmp.36 %tmp.37();
+        %tmp.39 = 5;
+        %tmp.40 = lt %tmp.38 %tmp.39;
+        bf %tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_98_12_98_47_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_98_12_98_47_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_98_35_98_47_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 98 37 ]
+        goto break @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_incr;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_98_35_98_47_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_98_12_98_47_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_98_12_98_47_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 99 12 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_50_104_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_50_104_8_stop" ]
+        %def.7 = local;
+        symbol [ def %def.7 99 16 19 ];
+        symbol [ Model %tmp.42 99 22 27 ];
+        %tmp.42 = getv ? :Model;
+        symbol [ build %tmp.43 99 28 33 ];
+        %tmp.43 = getv function %tmp.42 :build;
+        %tmp.44 = lgetv %line.6;
+        symbol [ line %tmp.44 99 34 38 ];
+        %tmp.45 = invoke %tmp.42 %tmp.43(%tmp.44);
+        lputv %def.7 %tmp.45;
+        symbol [ def %def.7 99 16 19 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 100 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_100_12_103_12_if_stmt:
+        %tmp.46 = lgetv %def.7;
+        symbol [ def %tmp.46 100 17 20 ];
+        symbol [ isEmpty %tmp.47 100 21 28 ];
+        %tmp.47 = getv function %tmp.46 :isEmpty;
+        %tmp.48 = invoke %tmp.46 %tmp.47();
+        %tmp.49 = not %tmp.48;
+        bf %tmp.49 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_100_12_103_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_100_12_103_12_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_100_32_103_12_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 101 16 ]
+        %tmp.50 = self;
+        symbol [ add %tmp.51 101 16 19 ];
+        %tmp.51 = getv function %tmp.50 :add;
+        %tmp.52 = lgetv %line.6;
+        symbol [ line %tmp.52 101 20 24 ];
+        invoke %tmp.50 %tmp.51(%tmp.52);
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 102 16 ]
+        %tmp.53 = lgetv %added.3;
+        symbol [ added %tmp.53 102 16 21 ];
+        %tmp.54 = 1;
+        %tmp.55 = add %tmp.53 %tmp.54;
+        lputv %added.3 %tmp.55;
+        symbol [ added %added.3 102 16 21 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_100_32_103_12_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_100_12_103_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_100_12_103_12_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_50_104_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_incr:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 96 ]
+        %tmp.56 = lgetv %i.5;
+        symbol [ i %tmp.56 96 42 43 ];
+        %tmp.57 = 1;
+        %tmp.58 = add %tmp.56 %tmp.57;
+        lputv %i.5 %tmp.58;
+        symbol [ i %i.5 96 42 43 ];
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_test;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_96_8_104_8_for_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 105 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_105_8_111_8_if_stmt:
+        %tmp.59 = lgetv %added.3;
+        symbol [ added %tmp.59 105 12 17 ];
+        %tmp.60 = 0;
+        %tmp.61 = gt %tmp.59 %tmp.60;
+        bf %tmp.61 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_105_8_111_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_105_8_111_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_105_23_111_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 106 12 ]
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_beginTry:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_16_108_12_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 107 16 ]
+        symbol [ Properties %tmp.62 107 16 26 ];
+        %tmp.62 = getm $.Toybox.Application.Properties;
+        symbol [ setValue %tmp.63 107 27 35 ];
+        %tmp.63 = getv function %tmp.62 :setValue;
+        %tmp.64 = "cfg";
+        %tmp.65 = "";
+        invoke %tmp.62 %tmp.63(%tmp.64, %tmp.65);
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_16_108_12_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_endTry:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_catch:
+        %tmp.66 = exception;
+        push %tmp.66;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 108 14 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_108_14_110_12_end" ]
+        %e.8 = local;
+        symbol [ e %e.8 108 21 22 ];
+        %tmp.67 = dup %tmp.66;
+        lputv %e.8 %tmp.67;
+        symbol [ e %e.8 108 21 22 ];
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_finally;
+        pop;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_108_14_110_12_end:
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_108_14_110_12_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_108_14_110_12_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_finally;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_finally;
+        throw %tmp.66;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_finally:
+        jsrret;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_106_12_110_12_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_105_23_111_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_105_8_111_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_105_8_111_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 112 8 ]
+        %tmp.68 = lgetv %added.3;
+        symbol [ added %tmp.68 112 15 20 ];
+        ret %tmp.68;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Store_mc_85_27_113_4_stop:
+    }
+}
+[ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc"; @line = 1; ]
+<init> {
+}

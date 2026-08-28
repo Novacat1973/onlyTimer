@@ -1,0 +1,5 @@
+<resources>
+    <string id="AppName">Interval</string>
+    <string id="ImportTitle">Timer config string</string>
+    <string id="ImportPrompt">Paste the string from the timer builder page. It is applied and cleared on the next sync.</string>
+</resources>

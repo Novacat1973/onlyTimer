@@ -1,0 +1,26 @@
+{
+  "settings" : [ {
+    "key" : "cfg",
+    "valueType" : "string",
+    "defaultValue" : "",
+    "configTitle" : "ImportTitle",
+    "configPrompt" : "ImportPrompt",
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : 512
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "ImportTitle" : "Timer config string",
+      "ImportPrompt" : "Paste the string from the timer builder page. It is applied and cleared on the next sync.",
+      "AppName" : "Interval"
+    }
+  }
+}

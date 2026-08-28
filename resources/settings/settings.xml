@@ -1,0 +1,5 @@
+<settings>
+    <setting propertyKey="@Properties.cfg" title="@Strings.ImportTitle" prompt="@Strings.ImportPrompt">
+        <settingConfig type="alphaNumeric" maxLength="512"/>
+    </setting>
+</settings>

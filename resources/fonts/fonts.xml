@@ -1,0 +1,4 @@
+<resources>
+    <font id="FontBig" filename="PenStation_80.fnt" filter="0123456789" antialias="true"/>
+    <font id="FontMid" filename="PenStation_50.fnt" filter="0123456789:" antialias="true"/>
+</resources>
