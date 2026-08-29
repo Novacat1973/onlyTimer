@@ -18,9 +18,9 @@
   "supportsLiveValidation" : false,
   "languages" : {
     "valyrian" : {
-      "ImportTitle" : "Timer config string",
-      "ImportPrompt" : "Paste the string from the timer builder page. It is applied and cleared on the next sync.",
-      "AppName" : "Interval"
+      "ImportTitle" : "onlyTimer",
+      "ImportPrompt" : "Paste the string from the onlyTimer string builder page. It is applied and cleared on the next sync.",
+      "AppName" : "onlyTimer"
     }
   }
 }

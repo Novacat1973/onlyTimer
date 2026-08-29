@@ -345,1241 +345,1419 @@ C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_71_15_71_63_end:
         ret %tmp.17;
 C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_69_29_72_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 75; @symbol_functiondef = [counterText,75,13,24]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 77; @symbol_functiondef = [counterText,77,13,24]; ]
     function counterText() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_75_27_82_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 76 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_75_27_82_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_75_27_82_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_27_98_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 78 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_27_98_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_27_98_4_stop" ]
         %b.1 = local;
-        symbol [ b %b.1 76 12 13 ];
+        symbol [ b %b.1 78 12 13 ];
         %tmp.1 = self;
-        symbol [ block %tmp.2 76 16 21 ];
+        symbol [ block %tmp.2 78 16 21 ];
         %tmp.2 = getv function %tmp.1 :block;
         %tmp.3 = invoke %tmp.1 %tmp.2();
         lputv %b.1 %tmp.3;
-        symbol [ b %b.1 76 12 13 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 77 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_8_77_36_if_stmt:
+        symbol [ b %b.1 78 12 13 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 79 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_79_8_79_36_if_stmt:
         %tmp.4 = lgetv %b.1;
-        symbol [ b %tmp.4 77 12 13 ];
+        symbol [ b %tmp.4 79 12 13 ];
         %tmp.5 = null;
         %tmp.6 = eq %tmp.4 %tmp.5;
-        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_8_77_36_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_8_77_36_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_23_77_36_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 77 25 ]
+        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_79_8_79_36_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_79_8_79_36_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_79_23_79_36_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 79 25 ]
         %tmp.7 = "";
         ret %tmp.7;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_23_77_36_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_8_77_36_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_8_77_36_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 78 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_78_8_80_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_79_23_79_36_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_79_8_79_36_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_79_8_79_36_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 80 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_80_8_80_61_if_stmt:
         %tmp.8 = lgetv %b.1;
-        symbol [ b %tmp.8 78 12 13 ];
-        symbol [ Model %tmp.10 78 14 19 ];
+        symbol [ b %tmp.8 80 12 13 ];
+        symbol [ Model %tmp.10 80 14 19 ];
         %tmp.10 = getv ? :Model;
-        symbol [ B_ROUNDS %tmp.11 78 20 28 ];
-        %tmp.11 = getv %tmp.10 :B_ROUNDS;
+        symbol [ B_TYPE %tmp.11 80 20 26 ];
+        %tmp.11 = getv %tmp.10 :B_TYPE;
         %tmp.12 = agetv %tmp.8 %tmp.11;
-        %tmp.13 = 0;
-        %tmp.14 = gt %tmp.12 %tmp.13;
-        bf %tmp.14 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_78_8_80_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_78_8_80_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_78_35_80_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 79 12 ]
-        %tmp.15 = lgetv %b.1;
-        symbol [ b %tmp.15 79 19 20 ];
-        symbol [ Model %tmp.17 79 21 26 ];
-        %tmp.17 = getv ? :Model;
-        symbol [ B_ROUND %tmp.18 79 27 34 ];
-        %tmp.18 = getv %tmp.17 :B_ROUND;
-        %tmp.19 = agetv %tmp.15 %tmp.18;
-        symbol [ toString %tmp.20 79 36 44 ];
-        %tmp.20 = getv function %tmp.19 :toString;
-        %tmp.21 = invoke %tmp.19 %tmp.20();
-        %tmp.22 = "/";
-        %tmp.23 = add %tmp.21 %tmp.22;
-        %tmp.24 = lgetv %b.1;
-        symbol [ b %tmp.24 79 55 56 ];
-        symbol [ Model %tmp.26 79 57 62 ];
-        %tmp.26 = getv ? :Model;
-        symbol [ B_ROUNDS %tmp.27 79 63 71 ];
-        %tmp.27 = getv %tmp.26 :B_ROUNDS;
-        %tmp.28 = agetv %tmp.24 %tmp.27;
-        symbol [ toString %tmp.29 79 73 81 ];
-        %tmp.29 = getv function %tmp.28 :toString;
-        %tmp.30 = invoke %tmp.28 %tmp.29();
-        %tmp.31 = add %tmp.23 %tmp.30;
-        ret %tmp.31;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_78_35_80_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_78_8_80_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_78_8_80_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 81 8 ]
-        symbol [ index %tmp.33 81 16 21 ];
-        %tmp.33 = getv ? :index;
-        %tmp.34 = 1;
-        %tmp.35 = add %tmp.33 %tmp.34;
-        symbol [ toString %tmp.36 81 27 35 ];
-        %tmp.36 = getv function %tmp.35 :toString;
-        %tmp.37 = invoke %tmp.35 %tmp.36();
-        %tmp.38 = "/";
-        %tmp.39 = add %tmp.37 %tmp.38;
-        symbol [ def %tmp.41 81 46 49 ];
-        %tmp.41 = getv ? :def;
-        symbol [ blocks %tmp.42 81 50 56 ];
-        %tmp.42 = getv %tmp.41 :blocks;
-        symbol [ size %tmp.43 81 57 61 ];
-        %tmp.43 = getv function %tmp.42 :size;
-        %tmp.44 = invoke %tmp.42 %tmp.43();
-        symbol [ toString %tmp.45 81 64 72 ];
-        %tmp.45 = getv function %tmp.44 :toString;
-        %tmp.46 = invoke %tmp.44 %tmp.45();
-        %tmp.47 = add %tmp.39 %tmp.46;
-        ret %tmp.47;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_75_27_82_4_stop:
+        symbol [ Model %tmp.14 80 31 36 ];
+        %tmp.14 = getv ? :Model;
+        symbol [ TYPE_PREP %tmp.15 80 37 46 ];
+        %tmp.15 = getv %tmp.14 :TYPE_PREP;
+        %tmp.16 = eq %tmp.12 %tmp.15;
+        bf %tmp.16 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_80_8_80_61_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_80_8_80_61_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_80_48_80_61_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 80 50 ]
+        %tmp.17 = "";
+        ret %tmp.17;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_80_48_80_61_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_80_8_80_61_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_80_8_80_61_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 82 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_82_8_84_8_if_stmt:
+        %tmp.18 = lgetv %b.1;
+        symbol [ b %tmp.18 82 12 13 ];
+        symbol [ Model %tmp.20 82 14 19 ];
+        %tmp.20 = getv ? :Model;
+        symbol [ B_ROUNDS %tmp.21 82 20 28 ];
+        %tmp.21 = getv %tmp.20 :B_ROUNDS;
+        %tmp.22 = agetv %tmp.18 %tmp.21;
+        %tmp.23 = 0;
+        %tmp.24 = gt %tmp.22 %tmp.23;
+        bf %tmp.24 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_82_8_84_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_82_8_84_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_82_35_84_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 83 12 ]
+        %tmp.25 = lgetv %b.1;
+        symbol [ b %tmp.25 83 19 20 ];
+        symbol [ Model %tmp.27 83 21 26 ];
+        %tmp.27 = getv ? :Model;
+        symbol [ B_ROUND %tmp.28 83 27 34 ];
+        %tmp.28 = getv %tmp.27 :B_ROUND;
+        %tmp.29 = agetv %tmp.25 %tmp.28;
+        symbol [ toString %tmp.30 83 36 44 ];
+        %tmp.30 = getv function %tmp.29 :toString;
+        %tmp.31 = invoke %tmp.29 %tmp.30();
+        %tmp.32 = "/";
+        %tmp.33 = add %tmp.31 %tmp.32;
+        %tmp.34 = lgetv %b.1;
+        symbol [ b %tmp.34 83 55 56 ];
+        symbol [ Model %tmp.36 83 57 62 ];
+        %tmp.36 = getv ? :Model;
+        symbol [ B_ROUNDS %tmp.37 83 63 71 ];
+        %tmp.37 = getv %tmp.36 :B_ROUNDS;
+        %tmp.38 = agetv %tmp.34 %tmp.37;
+        symbol [ toString %tmp.39 83 73 81 ];
+        %tmp.39 = getv function %tmp.38 :toString;
+        %tmp.40 = invoke %tmp.38 %tmp.39();
+        %tmp.41 = add %tmp.33 %tmp.40;
+        ret %tmp.41;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_82_35_84_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_82_8_84_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_82_8_84_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 87 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_27_98_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_27_98_4_stop" ]
+        %total.2 = local;
+        symbol [ total %total.2 87 12 17 ];
+        %tmp.42 = 0;
+        lputv %total.2 %tmp.42;
+        symbol [ total %total.2 87 12 17 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 88 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_27_98_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_27_98_4_stop" ]
+        %pos.3 = local;
+        symbol [ pos %pos.3 88 12 15 ];
+        %tmp.43 = 0;
+        lputv %pos.3 %tmp.43;
+        symbol [ pos %pos.3 88 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 89 8 ]
+        for @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_test @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_incr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_init:
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_begin" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_end" ]
+        %i.4 = local;
+        symbol [ i %i.4 89 17 18 ];
+        %tmp.44 = 0;
+        lputv %i.4 %tmp.44;
+        symbol [ i %i.4 89 17 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_test:
+        %tmp.45 = lgetv %i.4;
+        symbol [ i %tmp.45 89 24 25 ];
+        symbol [ def %tmp.47 89 28 31 ];
+        %tmp.47 = getv ? :def;
+        symbol [ blocks %tmp.48 89 32 38 ];
+        %tmp.48 = getv %tmp.47 :blocks;
+        symbol [ size %tmp.49 89 39 43 ];
+        %tmp.49 = getv function %tmp.48 :size;
+        %tmp.50 = invoke %tmp.48 %tmp.49();
+        %tmp.51 = lt %tmp.45 %tmp.50;
+        bf %tmp.51 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_55_95_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 90 12 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_55_95_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_55_95_8_stop" ]
+        %o.5 = local;
+        symbol [ o %o.5 90 16 17 ];
+        symbol [ def %tmp.53 90 20 23 ];
+        %tmp.53 = getv ? :def;
+        symbol [ blocks %tmp.54 90 24 30 ];
+        %tmp.54 = getv %tmp.53 :blocks;
+        %tmp.55 = lgetv %i.4;
+        symbol [ i %tmp.55 90 31 32 ];
+        %tmp.56 = agetv %tmp.54 %tmp.55;
+        lputv %o.5 %tmp.56;
+        symbol [ o %o.5 90 16 17 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 91 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_12_94_12_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_16_91_75_begin:
+        %tmp.57 = lgetv %o.5;
+        symbol [ o %tmp.57 91 16 17 ];
+        symbol [ Model %tmp.59 91 18 23 ];
+        %tmp.59 = getv ? :Model;
+        symbol [ B_TYPE %tmp.60 91 24 30 ];
+        %tmp.60 = getv %tmp.59 :B_TYPE;
+        %tmp.61 = agetv %tmp.57 %tmp.60;
+        symbol [ Model %tmp.63 91 35 40 ];
+        %tmp.63 = getv ? :Model;
+        symbol [ TYPE_PREP %tmp.64 91 41 50 ];
+        %tmp.64 = getv %tmp.63 :TYPE_PREP;
+        %tmp.65 = ne %tmp.61 %tmp.64;
+        bf %tmp.65 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_12_94_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_54_91_75_true:
+        %tmp.66 = lgetv %o.5;
+        symbol [ o %tmp.66 91 54 55 ];
+        symbol [ Model %tmp.68 91 56 61 ];
+        %tmp.68 = getv ? :Model;
+        symbol [ B_ROUNDS %tmp.69 91 62 70 ];
+        %tmp.69 = getv %tmp.68 :B_ROUNDS;
+        %tmp.70 = agetv %tmp.66 %tmp.69;
+        %tmp.71 = 0;
+        %tmp.72 = eq %tmp.70 %tmp.71;
+        push %tmp.72;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_54_91_75_end:
+        %tmp.73 = phi [%tmp.65 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_16_91_75_begin] [%tmp.72 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_54_91_75_true] [%tmp.73 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_54_91_75_end];
+        bf %tmp.73 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_12_94_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_12_94_12_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_78_94_12_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 92 16 ]
+        %tmp.74 = lgetv %total.2;
+        symbol [ total %tmp.74 92 16 21 ];
+        %tmp.75 = 1;
+        %tmp.76 = add %tmp.74 %tmp.75;
+        lputv %total.2 %tmp.76;
+        symbol [ total %total.2 92 16 21 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 93 16 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_93_16_93_47_if_stmt:
+        %tmp.77 = lgetv %i.4;
+        symbol [ i %tmp.77 93 20 21 ];
+        symbol [ index %tmp.79 93 25 30 ];
+        %tmp.79 = getv ? :index;
+        %tmp.80 = lte %tmp.77 %tmp.79;
+        bf %tmp.80 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_93_16_93_47_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_93_16_93_47_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_93_32_93_47_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 93 34 ]
+        %tmp.81 = lgetv %total.2;
+        symbol [ total %tmp.81 93 40 45 ];
+        lputv %pos.3 %tmp.81;
+        symbol [ pos %pos.3 93 34 37 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_93_32_93_47_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_93_16_93_47_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_93_16_93_47_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_78_94_12_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_12_94_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_91_12_94_12_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_55_95_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_incr:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 89 ]
+        %tmp.82 = lgetv %i.4;
+        symbol [ i %tmp.82 89 47 48 ];
+        %tmp.83 = 1;
+        %tmp.84 = add %tmp.82 %tmp.83;
+        lputv %i.4 %tmp.84;
+        symbol [ i %i.4 89 47 48 ];
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_test;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_89_8_95_8_for_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 96 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_96_8_96_36_if_stmt:
+        %tmp.85 = lgetv %total.2;
+        symbol [ total %tmp.85 96 12 17 ];
+        %tmp.86 = 2;
+        %tmp.87 = lt %tmp.85 %tmp.86;
+        bf %tmp.87 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_96_8_96_36_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_96_8_96_36_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_96_23_96_36_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 96 25 ]
+        %tmp.88 = "";
+        ret %tmp.88;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_96_23_96_36_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_96_8_96_36_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_96_8_96_36_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 97 8 ]
+        %tmp.89 = lgetv %pos.3;
+        symbol [ pos %tmp.89 97 15 18 ];
+        symbol [ toString %tmp.90 97 19 27 ];
+        %tmp.90 = getv function %tmp.89 :toString;
+        %tmp.91 = invoke %tmp.89 %tmp.90();
+        %tmp.92 = "/";
+        %tmp.93 = add %tmp.91 %tmp.92;
+        %tmp.94 = lgetv %total.2;
+        symbol [ total %tmp.94 97 38 43 ];
+        symbol [ toString %tmp.95 97 44 52 ];
+        %tmp.95 = getv function %tmp.94 :toString;
+        %tmp.96 = invoke %tmp.94 %tmp.95();
+        %tmp.97 = add %tmp.93 %tmp.96;
+        ret %tmp.97;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_77_27_98_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 84; @symbol_functiondef = [isRunning,84,13,22]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 100; @symbol_functiondef = [isRunning,100,13,22]; ]
     function isRunning() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_84_26_84_56_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 84 28 ]
-        symbol [ state %tmp.2 84 35 40 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_100_26_100_56_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 100 28 ]
+        symbol [ state %tmp.2 100 35 40 ];
         %tmp.2 = getv ? :state;
-        symbol [ ST_RUNNING %tmp.4 84 44 54 ];
+        symbol [ ST_RUNNING %tmp.4 100 44 54 ];
         %tmp.4 = getv ? :ST_RUNNING;
         %tmp.5 = eq %tmp.2 %tmp.4;
         ret %tmp.5;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_84_26_84_56_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_100_26_100_56_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 85; @symbol_functiondef = [isDone,85,13,19]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 101; @symbol_functiondef = [isDone,101,13,19]; ]
     function isDone() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_85_26_85_53_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 85 28 ]
-        symbol [ state %tmp.2 85 35 40 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_26_101_53_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 101 28 ]
+        symbol [ state %tmp.2 101 35 40 ];
         %tmp.2 = getv ? :state;
-        symbol [ ST_DONE %tmp.4 85 44 51 ];
+        symbol [ ST_DONE %tmp.4 101 44 51 ];
         %tmp.4 = getv ? :ST_DONE;
         %tmp.5 = eq %tmp.2 %tmp.4;
         ret %tmp.5;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_85_26_85_53_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_26_101_53_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 86; @symbol_functiondef = [isStarted,86,13,22]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 102; @symbol_functiondef = [isStarted,102,13,22]; ]
     function isStarted() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_86_26_86_54_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 86 28 ]
-        symbol [ state %tmp.2 86 35 40 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_26_102_54_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 102 28 ]
+        symbol [ state %tmp.2 102 35 40 ];
         %tmp.2 = getv ? :state;
-        symbol [ ST_READY %tmp.4 86 44 52 ];
+        symbol [ ST_READY %tmp.4 102 44 52 ];
         %tmp.4 = getv ? :ST_READY;
         %tmp.5 = ne %tmp.2 %tmp.4;
         ret %tmp.5;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_86_26_86_54_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_26_102_54_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 90; @symbol_functiondef = [reset,90,13,18]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 106; @symbol_functiondef = [reset,106,13,18]; ]
     function reset() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_90_21_98_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 91 8 ]
-        symbol [ ST_READY %tmp.2 91 16 24 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_106_21_114_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 107 8 ]
+        symbol [ ST_READY %tmp.2 107 16 24 ];
         %tmp.2 = getv ? :ST_READY;
-        symbol [ state ? 91 8 13 ];
+        symbol [ state ? 107 8 13 ];
         putv self :state %tmp.2;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 92 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 108 8 ]
         %tmp.3 = 0;
-        symbol [ index ? 92 8 13 ];
+        symbol [ index ? 108 8 13 ];
         putv self :index %tmp.3;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 93 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 109 8 ]
         %tmp.4 = 0;
-        symbol [ blockElapsed ? 93 8 20 ];
+        symbol [ blockElapsed ? 109 8 20 ];
         putv self :blockElapsed %tmp.4;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 94 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 110 8 ]
         %tmp.5 = 0;
-        symbol [ priorSecs ? 94 8 17 ];
+        symbol [ priorSecs ? 110 8 17 ];
         putv self :priorSecs %tmp.5;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 95 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 111 8 ]
         %tmp.6 = 0;
-        symbol [ startMs ? 95 8 15 ];
+        symbol [ startMs ? 111 8 15 ];
         putv self :startMs %tmp.6;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 96 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 112 8 ]
         %tmp.7 = -1;
-        symbol [ lastBeepSec ? 96 8 19 ];
+        symbol [ lastBeepSec ? 112 8 19 ];
         putv self :lastBeepSec %tmp.7;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 97 8 ]
-        symbol [ Alerts %tmp.8 97 8 14 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 113 8 ]
+        symbol [ Alerts %tmp.8 113 8 14 ];
         %tmp.8 = getv self :Alerts;
-        symbol [ def %tmp.10 97 23 26 ];
+        symbol [ def %tmp.10 113 23 26 ];
         %tmp.10 = getv ? :def;
-        symbol [ forceAlert %tmp.11 97 27 37 ];
+        symbol [ forceAlert %tmp.11 113 27 37 ];
         %tmp.11 = getv %tmp.10 :forceAlert;
-        symbol [ force ? 97 15 20 ];
+        symbol [ force ? 113 15 20 ];
         putv %tmp.8 :force %tmp.11;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_90_21_98_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_106_21_114_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 100; @symbol_functiondef = [start,100,13,18]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 116; @symbol_functiondef = [start,116,13,18]; ]
     function start() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_100_21_106_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 101 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_8_101_57_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_12_101_38_begin:
-        symbol [ def %tmp.2 101 12 15 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_21_126_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 117 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_8_117_57_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_12_117_38_begin:
+        symbol [ def %tmp.2 117 12 15 ];
         %tmp.2 = getv ? :def;
-        symbol [ isEmpty %tmp.3 101 16 23 ];
+        symbol [ isEmpty %tmp.3 117 16 23 ];
         %tmp.3 = getv function %tmp.2 :isEmpty;
         %tmp.4 = invoke %tmp.2 %tmp.3();
-        bt %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_8_101_57_if_true;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_29_101_38_false:
-        symbol [ state %tmp.6 101 29 34 ];
+        bt %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_8_117_57_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_29_117_38_false:
+        symbol [ state %tmp.6 117 29 34 ];
         %tmp.6 = getv ? :state;
-        symbol [ ST_DONE %tmp.8 101 38 45 ];
+        symbol [ ST_DONE %tmp.8 117 38 45 ];
         %tmp.8 = getv ? :ST_DONE;
         %tmp.9 = eq %tmp.6 %tmp.8;
         push %tmp.9;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_29_101_38_end:
-        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_12_101_38_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_29_101_38_false] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_29_101_38_end];
-        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_8_101_57_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_8_101_57_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_47_101_57_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 101 49 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_29_117_38_end:
+        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_12_117_38_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_29_117_38_false] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_29_117_38_end];
+        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_8_117_57_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_8_117_57_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_47_117_57_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 117 49 ]
         ret ?;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_47_101_57_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_8_101_57_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_101_8_101_57_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 102 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_8_103_45_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_12_102_37_begin:
-        symbol [ state %tmp.12 102 12 17 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_47_117_57_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_8_117_57_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_117_8_117_57_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 118 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_21_126_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_21_126_4_stop" ]
+        %wasReady.1 = local;
+        symbol [ wasReady %wasReady.1 118 12 20 ];
+        symbol [ state %tmp.12 118 24 29 ];
         %tmp.12 = getv ? :state;
-        symbol [ ST_READY %tmp.14 102 21 29 ];
+        symbol [ ST_READY %tmp.14 118 33 41 ];
         %tmp.14 = getv ? :ST_READY;
         %tmp.15 = eq %tmp.12 %tmp.14;
-        bf %tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_8_103_45_if_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_33_102_37_true:
-        symbol [ def %tmp.17 102 33 36 ];
-        %tmp.17 = getv ? :def;
-        symbol [ record %tmp.18 102 37 43 ];
-        %tmp.18 = getv %tmp.17 :record;
-        push %tmp.18;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_33_102_37_end:
-        %tmp.19 = phi [%tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_12_102_37_begin] [%tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_33_102_37_true] [%tmp.19 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_33_102_37_end];
-        bf %tmp.19 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_8_103_45_if_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_8_103_45_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_45_102_59_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 102 47 ]
+        lputv %wasReady.1 %tmp.15;
+        symbol [ wasReady %wasReady.1 118 12 20 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 120 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_120_8_121_55_if_stmt:
+        symbol [ fit %tmp.17 120 12 15 ];
+        %tmp.17 = getv ? :fit;
+        %tmp.18 = null;
+        %tmp.19 = ne %tmp.17 %tmp.18;
+        bf %tmp.19 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_120_8_121_55_if_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_120_8_121_55_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_120_25_120_40_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 120 27 ]
         %tmp.20 = self;
-        symbol [ fitStart %tmp.21 102 47 55 ];
-        %tmp.21 = getv function %tmp.20 :fitStart;
+        symbol [ fitResume %tmp.21 120 27 36 ];
+        %tmp.21 = getv function %tmp.20 :fitResume;
         invoke %tmp.20 %tmp.21();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_45_102_59_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_8_103_45_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_8_103_45_if_false:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 103 13 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_103_13_103_45_if_stmt:
-        symbol [ fit %tmp.23 103 17 20 ];
-        %tmp.23 = getv ? :fit;
-        %tmp.24 = null;
-        %tmp.25 = ne %tmp.23 %tmp.24;
-        bf %tmp.25 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_103_13_103_45_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_103_13_103_45_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_103_30_103_45_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 103 32 ]
-        %tmp.26 = self;
-        symbol [ fitResume %tmp.27 103 32 41 ];
-        %tmp.27 = getv function %tmp.26 :fitResume;
-        invoke %tmp.26 %tmp.27();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_103_30_103_45_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_103_13_103_45_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_103_13_103_45_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_102_8_103_45_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 104 8 ]
-        symbol [ System %tmp.28 104 18 24 ];
-        %tmp.28 = getm $.Toybox.System;
-        symbol [ getTimer %tmp.29 104 25 33 ];
-        %tmp.29 = getv function %tmp.28 :getTimer;
-        %tmp.30 = invoke %tmp.28 %tmp.29();
-        symbol [ startMs ? 104 8 15 ];
-        putv self :startMs %tmp.30;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 105 8 ]
-        symbol [ ST_RUNNING %tmp.32 105 16 26 ];
-        %tmp.32 = getv ? :ST_RUNNING;
-        symbol [ state ? 105 8 13 ];
-        putv self :state %tmp.32;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_100_21_106_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_120_25_120_40_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_120_8_121_55_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_120_8_121_55_if_false:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 121 13 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_13_121_55_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_17_121_33_begin:
+        %tmp.22 = lgetv %wasReady.1;
+        symbol [ wasReady %tmp.22 121 17 25 ];
+        bf %tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_13_121_55_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_29_121_33_true:
+        symbol [ def %tmp.24 121 29 32 ];
+        %tmp.24 = getv ? :def;
+        symbol [ record %tmp.25 121 33 39 ];
+        %tmp.25 = getv %tmp.24 :record;
+        push %tmp.25;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_29_121_33_end:
+        %tmp.26 = phi [%tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_17_121_33_begin] [%tmp.25 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_29_121_33_true] [%tmp.26 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_29_121_33_end];
+        bf %tmp.26 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_13_121_55_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_13_121_55_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_41_121_55_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 121 43 ]
+        %tmp.27 = self;
+        symbol [ fitStart %tmp.28 121 43 51 ];
+        %tmp.28 = getv function %tmp.27 :fitStart;
+        invoke %tmp.27 %tmp.28();
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_41_121_55_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_13_121_55_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_13_121_55_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_120_8_121_55_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 122 8 ]
+        symbol [ System %tmp.29 122 18 24 ];
+        %tmp.29 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.30 122 25 33 ];
+        %tmp.30 = getv function %tmp.29 :getTimer;
+        %tmp.31 = invoke %tmp.29 %tmp.30();
+        symbol [ startMs ? 122 8 15 ];
+        putv self :startMs %tmp.31;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 123 8 ]
+        symbol [ ST_RUNNING %tmp.33 123 16 26 ];
+        %tmp.33 = getv ? :ST_RUNNING;
+        symbol [ state ? 123 8 13 ];
+        putv self :state %tmp.33;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 125 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_125_8_125_36_if_stmt:
+        %tmp.34 = lgetv %wasReady.1;
+        symbol [ wasReady %tmp.34 125 12 20 ];
+        bf %tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_125_8_125_36_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_125_8_125_36_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_125_22_125_36_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 125 24 ]
+        %tmp.35 = self;
+        symbol [ announce %tmp.36 125 24 32 ];
+        %tmp.36 = getv function %tmp.35 :announce;
+        invoke %tmp.35 %tmp.36();
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_125_22_125_36_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_125_8_125_36_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_125_8_125_36_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_21_126_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 108; @symbol_functiondef = [pause,108,13,18]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 128; @symbol_functiondef = [pause,128,13,18]; ]
     function pause() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_108_21_113_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 109 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_109_8_109_43_if_stmt:
-        symbol [ state %tmp.2 109 12 17 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_128_21_133_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 129 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_129_8_129_43_if_stmt:
+        symbol [ state %tmp.2 129 12 17 ];
         %tmp.2 = getv ? :state;
-        symbol [ ST_RUNNING %tmp.4 109 21 31 ];
+        symbol [ ST_RUNNING %tmp.4 129 21 31 ];
         %tmp.4 = getv ? :ST_RUNNING;
         %tmp.5 = ne %tmp.2 %tmp.4;
-        bf %tmp.5 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_109_8_109_43_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_109_8_109_43_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_109_33_109_43_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 109 35 ]
+        bf %tmp.5 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_129_8_129_43_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_129_8_129_43_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_129_33_129_43_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 129 35 ]
         ret ?;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_109_33_109_43_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_109_8_109_43_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_109_8_109_43_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 110 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_129_33_129_43_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_129_8_129_43_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_129_8_129_43_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 130 8 ]
         %tmp.6 = self;
-        symbol [ elapsedMs %tmp.7 110 23 32 ];
+        symbol [ elapsedMs %tmp.7 130 23 32 ];
         %tmp.7 = getv function %tmp.6 :elapsedMs;
         %tmp.8 = invoke %tmp.6 %tmp.7();
-        symbol [ blockElapsed ? 110 8 20 ];
+        symbol [ blockElapsed ? 130 8 20 ];
         putv self :blockElapsed %tmp.8;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 111 8 ]
-        symbol [ ST_PAUSED %tmp.10 111 16 25 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 131 8 ]
+        symbol [ ST_PAUSED %tmp.10 131 16 25 ];
         %tmp.10 = getv ? :ST_PAUSED;
-        symbol [ state ? 111 8 13 ];
+        symbol [ state ? 131 8 13 ];
         putv self :state %tmp.10;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 112 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 132 8 ]
         %tmp.11 = self;
-        symbol [ fitPause %tmp.12 112 8 16 ];
+        symbol [ fitPause %tmp.12 132 8 16 ];
         %tmp.12 = getv function %tmp.11 :fitPause;
         invoke %tmp.11 %tmp.12();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_108_21_113_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_128_21_133_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 115; @symbol_functiondef = [toggle,115,13,19]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 135; @symbol_functiondef = [toggle,135,13,19]; ]
     function toggle() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_115_22_117_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 116 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_8_116_62_if_stmt:
-        symbol [ state %tmp.2 116 12 17 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_135_22_137_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 136 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_8_136_62_if_stmt:
+        symbol [ state %tmp.2 136 12 17 ];
         %tmp.2 = getv ? :state;
-        symbol [ ST_RUNNING %tmp.4 116 21 31 ];
+        symbol [ ST_RUNNING %tmp.4 136 21 31 ];
         %tmp.4 = getv ? :ST_RUNNING;
         %tmp.5 = eq %tmp.2 %tmp.4;
-        bf %tmp.5 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_8_116_62_if_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_8_116_62_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_33_116_44_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 116 35 ]
+        bf %tmp.5 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_8_136_62_if_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_8_136_62_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_33_136_44_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 136 35 ]
         %tmp.6 = self;
-        symbol [ pause %tmp.7 116 35 40 ];
+        symbol [ pause %tmp.7 136 35 40 ];
         %tmp.7 = getv function %tmp.6 :pause;
         invoke %tmp.6 %tmp.7();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_33_116_44_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_8_116_62_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_8_116_62_if_else_false:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_51_116_62_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 116 53 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_33_136_44_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_8_136_62_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_8_136_62_if_else_false:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_51_136_62_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 136 53 ]
         %tmp.8 = self;
-        symbol [ start %tmp.9 116 53 58 ];
+        symbol [ start %tmp.9 136 53 58 ];
         %tmp.9 = getv function %tmp.8 :start;
         invoke %tmp.8 %tmp.9();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_51_116_62_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_116_8_116_62_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_115_22_117_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_51_136_62_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_8_136_62_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_135_22_137_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 119; @symbol_functiondef = [jump,119,13,17]; @symbol_param<0> = [delta,119,18,23]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 139; @symbol_functiondef = [jump,139,13,17]; @symbol_param<0> = [delta,139,18,23]; ]
     function jump(delta) {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_119_25_132_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 120 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_119_25_132_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_119_25_132_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_139_25_153_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 140 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_139_25_153_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_139_25_153_4_stop" ]
         %next.1 = local;
-        symbol [ next %next.1 120 12 16 ];
-        symbol [ index %tmp.2 120 19 24 ];
+        symbol [ next %next.1 140 12 16 ];
+        symbol [ index %tmp.2 140 19 24 ];
         %tmp.2 = getv ? :index;
         %tmp.3 = lgetv %delta;
-        symbol [ delta %tmp.3 120 27 32 ];
+        symbol [ delta %tmp.3 140 27 32 ];
         %tmp.4 = add %tmp.2 %tmp.3;
         lputv %next.1 %tmp.4;
-        symbol [ next %next.1 120 12 16 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 121 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_8_121_61_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_12_121_48_begin:
+        symbol [ next %next.1 140 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 141 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_8_141_61_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_12_141_48_begin:
         %tmp.5 = lgetv %next.1;
-        symbol [ next %tmp.5 121 12 16 ];
+        symbol [ next %tmp.5 141 12 16 ];
         %tmp.6 = 0;
         %tmp.7 = lt %tmp.5 %tmp.6;
-        bt %tmp.7 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_8_121_61_if_true;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_24_121_48_false:
+        bt %tmp.7 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_8_141_61_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_24_141_48_false:
         %tmp.8 = lgetv %next.1;
-        symbol [ next %tmp.8 121 24 28 ];
-        symbol [ def %tmp.10 121 32 35 ];
+        symbol [ next %tmp.8 141 24 28 ];
+        symbol [ def %tmp.10 141 32 35 ];
         %tmp.10 = getv ? :def;
-        symbol [ blocks %tmp.11 121 36 42 ];
+        symbol [ blocks %tmp.11 141 36 42 ];
         %tmp.11 = getv %tmp.10 :blocks;
-        symbol [ size %tmp.12 121 43 47 ];
+        symbol [ size %tmp.12 141 43 47 ];
         %tmp.12 = getv function %tmp.11 :size;
         %tmp.13 = invoke %tmp.11 %tmp.12();
         %tmp.14 = gte %tmp.8 %tmp.13;
         push %tmp.14;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_24_121_48_end:
-        %tmp.15 = phi [%tmp.7 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_12_121_48_begin] [%tmp.14 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_24_121_48_false] [%tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_24_121_48_end];
-        bf %tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_8_121_61_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_8_121_61_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_51_121_61_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 121 53 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_24_141_48_end:
+        %tmp.15 = phi [%tmp.7 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_12_141_48_begin] [%tmp.14 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_24_141_48_false] [%tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_24_141_48_end];
+        bf %tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_8_141_61_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_8_141_61_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_51_141_61_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 141 53 ]
         ret ?;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_51_121_61_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_8_121_61_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_121_8_121_61_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 123 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_51_141_61_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_8_141_61_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_141_8_141_61_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 143 8 ]
         %tmp.16 = 0;
-        symbol [ priorSecs ? 123 8 17 ];
+        symbol [ priorSecs ? 143 8 17 ];
         putv self :priorSecs %tmp.16;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 124 8 ]
-        for @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_test @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_incr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_init:
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_begin" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_end" ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 144 8 ]
+        for @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_test @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_incr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_init:
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_begin" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_end" ]
         %i.2 = local;
-        symbol [ i %i.2 124 17 18 ];
+        symbol [ i %i.2 144 17 18 ];
         %tmp.17 = 0;
         lputv %i.2 %tmp.17;
-        symbol [ i %i.2 124 17 18 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_test:
+        symbol [ i %i.2 144 17 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_test:
         %tmp.18 = lgetv %i.2;
-        symbol [ i %tmp.18 124 24 25 ];
+        symbol [ i %tmp.18 144 24 25 ];
         %tmp.19 = lgetv %next.1;
-        symbol [ next %tmp.19 124 28 32 ];
+        symbol [ next %tmp.19 144 28 32 ];
         %tmp.20 = lt %tmp.18 %tmp.19;
-        bf %tmp.20 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_begin:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_42_126_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 125 12 ]
-        symbol [ priorSecs %tmp.21 125 12 21 ];
+        bf %tmp.20 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_42_146_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 145 12 ]
+        symbol [ priorSecs %tmp.21 145 12 21 ];
         %tmp.21 = getv self :priorSecs;
-        symbol [ def %tmp.23 125 25 28 ];
+        symbol [ def %tmp.23 145 25 28 ];
         %tmp.23 = getv ? :def;
-        symbol [ blocks %tmp.24 125 29 35 ];
+        symbol [ blocks %tmp.24 145 29 35 ];
         %tmp.24 = getv %tmp.23 :blocks;
         %tmp.25 = lgetv %i.2;
-        symbol [ i %tmp.25 125 36 37 ];
+        symbol [ i %tmp.25 145 36 37 ];
         %tmp.26 = agetv %tmp.24 %tmp.25;
-        symbol [ Model %tmp.28 125 39 44 ];
+        symbol [ Model %tmp.28 145 39 44 ];
         %tmp.28 = getv ? :Model;
-        symbol [ B_SECS %tmp.29 125 45 51 ];
+        symbol [ B_SECS %tmp.29 145 45 51 ];
         %tmp.29 = getv %tmp.28 :B_SECS;
         %tmp.30 = agetv %tmp.26 %tmp.29;
         %tmp.31 = add %tmp.21 %tmp.30;
-        symbol [ priorSecs ? 125 12 21 ];
+        symbol [ priorSecs ? 145 12 21 ];
         putv self :priorSecs dup %tmp.31;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_42_126_8_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_incr:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 124 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_42_146_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_incr:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 144 ]
         %tmp.32 = lgetv %i.2;
-        symbol [ i %tmp.32 124 34 35 ];
+        symbol [ i %tmp.32 144 34 35 ];
         %tmp.33 = 1;
         %tmp.34 = add %tmp.32 %tmp.33;
         lputv %i.2 %tmp.34;
-        symbol [ i %i.2 124 34 35 ];
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_test;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_124_8_126_8_for_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 127 8 ]
+        symbol [ i %i.2 144 34 35 ];
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_test;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_144_8_146_8_for_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 147 8 ]
         %tmp.35 = lgetv %next.1;
-        symbol [ next %tmp.35 127 16 20 ];
-        symbol [ index ? 127 8 13 ];
+        symbol [ next %tmp.35 147 16 20 ];
+        symbol [ index ? 147 8 13 ];
         putv self :index %tmp.35;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 128 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 148 8 ]
         %tmp.36 = 0;
-        symbol [ blockElapsed ? 128 8 20 ];
+        symbol [ blockElapsed ? 148 8 20 ];
         putv self :blockElapsed %tmp.36;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 129 8 ]
-        symbol [ System %tmp.37 129 18 24 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 149 8 ]
+        symbol [ System %tmp.37 149 18 24 ];
         %tmp.37 = getm $.Toybox.System;
-        symbol [ getTimer %tmp.38 129 25 33 ];
+        symbol [ getTimer %tmp.38 149 25 33 ];
         %tmp.38 = getv function %tmp.37 :getTimer;
         %tmp.39 = invoke %tmp.37 %tmp.38();
-        symbol [ startMs ? 129 8 15 ];
+        symbol [ startMs ? 149 8 15 ];
         putv self :startMs %tmp.39;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 130 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 150 8 ]
         %tmp.40 = -1;
-        symbol [ lastBeepSec ? 130 8 19 ];
+        symbol [ lastBeepSec ? 150 8 19 ];
         putv self :lastBeepSec %tmp.40;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 131 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 151 8 ]
         %tmp.41 = self;
-        symbol [ fitLap %tmp.42 131 8 14 ];
-        %tmp.42 = getv function %tmp.41 :fitLap;
+        symbol [ announce %tmp.42 151 8 16 ];
+        %tmp.42 = getv function %tmp.41 :announce;
         invoke %tmp.41 %tmp.42();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_119_25_132_4_stop:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 152 8 ]
+        %tmp.43 = self;
+        symbol [ fitLap %tmp.44 152 8 14 ];
+        %tmp.44 = getv function %tmp.43 :fitLap;
+        invoke %tmp.43 %tmp.44();
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_139_25_153_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 136; @symbol_functiondef = [tick,136,13,17]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 157; @symbol_functiondef = [tick,157,13,17]; ]
     function tick() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_20_151_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 137 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_137_8_137_49_if_stmt:
-        symbol [ state %tmp.2 137 12 17 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_157_20_172_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 158 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_158_8_158_49_if_stmt:
+        symbol [ state %tmp.2 158 12 17 ];
         %tmp.2 = getv ? :state;
-        symbol [ ST_RUNNING %tmp.4 137 21 31 ];
+        symbol [ ST_RUNNING %tmp.4 158 21 31 ];
         %tmp.4 = getv ? :ST_RUNNING;
         %tmp.5 = ne %tmp.2 %tmp.4;
-        bf %tmp.5 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_137_8_137_49_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_137_8_137_49_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_137_33_137_49_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 137 35 ]
+        bf %tmp.5 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_158_8_158_49_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_158_8_158_49_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_158_33_158_49_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 158 35 ]
         %tmp.6 = false;
         ret %tmp.6;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_137_33_137_49_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_137_8_137_49_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_137_8_137_49_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 139 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_20_151_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_20_151_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_158_33_158_49_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_158_8_158_49_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_158_8_158_49_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 160 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_157_20_172_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_157_20_172_4_stop" ]
         %remain.1 = local;
-        symbol [ remain %remain.1 139 12 18 ];
+        symbol [ remain %remain.1 160 12 18 ];
         %tmp.7 = self;
-        symbol [ blockRemainingMs %tmp.8 139 21 37 ];
+        symbol [ blockRemainingMs %tmp.8 160 21 37 ];
         %tmp.8 = getv function %tmp.7 :blockRemainingMs;
         %tmp.9 = invoke %tmp.7 %tmp.8();
         lputv %remain.1 %tmp.9;
-        symbol [ remain %remain.1 139 12 18 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 140 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_20_151_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_20_151_4_stop" ]
+        symbol [ remain %remain.1 160 12 18 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 161 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_157_20_172_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_157_20_172_4_stop" ]
         %secsLeft.2 = local;
-        symbol [ secsLeft %secsLeft.2 140 12 20 ];
+        symbol [ secsLeft %secsLeft.2 161 12 20 ];
         %tmp.10 = lgetv %remain.1;
-        symbol [ remain %tmp.10 140 24 30 ];
+        symbol [ remain %tmp.10 161 24 30 ];
         %tmp.11 = 999;
         %tmp.12 = add %tmp.10 %tmp.11;
         %tmp.13 = 1000;
         %tmp.14 = div %tmp.12 %tmp.13;
         lputv %secsLeft.2 %tmp.14;
-        symbol [ secsLeft %secsLeft.2 140 12 20 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 142 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_8_145_8_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_12_142_58_begin:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_12_142_41_begin:
+        symbol [ secsLeft %secsLeft.2 161 12 20 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 163 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_166_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_12_163_58_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_12_163_41_begin:
         %tmp.15 = lgetv %secsLeft.2;
-        symbol [ secsLeft %tmp.15 142 12 20 ];
+        symbol [ secsLeft %tmp.15 163 12 20 ];
         %tmp.16 = 3;
         %tmp.17 = lte %tmp.15 %tmp.16;
-        bf %tmp.17 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_8_145_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_29_142_41_true:
+        bf %tmp.17 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_166_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_29_163_41_true:
         %tmp.18 = lgetv %secsLeft.2;
-        symbol [ secsLeft %tmp.18 142 29 37 ];
+        symbol [ secsLeft %tmp.18 163 29 37 ];
         %tmp.19 = 1;
         %tmp.20 = gte %tmp.18 %tmp.19;
         push %tmp.20;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_29_142_41_end:
-        %tmp.21 = phi [%tmp.17 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_12_142_41_begin] [%tmp.20 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_29_142_41_true] [%tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_29_142_41_end];
-        bf %tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_8_145_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_46_142_58_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_29_163_41_end:
+        %tmp.21 = phi [%tmp.17 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_12_163_41_begin] [%tmp.20 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_29_163_41_true] [%tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_29_163_41_end];
+        bf %tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_166_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_46_163_58_true:
         %tmp.22 = lgetv %secsLeft.2;
-        symbol [ secsLeft %tmp.22 142 46 54 ];
-        symbol [ lastBeepSec %tmp.24 142 58 69 ];
+        symbol [ secsLeft %tmp.22 163 46 54 ];
+        symbol [ lastBeepSec %tmp.24 163 58 69 ];
         %tmp.24 = getv ? :lastBeepSec;
         %tmp.25 = ne %tmp.22 %tmp.24;
         push %tmp.25;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_46_142_58_end:
-        %tmp.26 = phi [%tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_12_142_58_begin] [%tmp.25 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_46_142_58_true] [%tmp.26 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_46_142_58_end];
-        bf %tmp.26 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_8_145_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_8_145_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_71_145_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 143 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_46_163_58_end:
+        %tmp.26 = phi [%tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_12_163_58_begin] [%tmp.25 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_46_163_58_true] [%tmp.26 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_46_163_58_end];
+        bf %tmp.26 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_166_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_166_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_71_166_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 164 12 ]
         %tmp.27 = lgetv %secsLeft.2;
-        symbol [ secsLeft %tmp.27 143 26 34 ];
-        symbol [ lastBeepSec ? 143 12 23 ];
+        symbol [ secsLeft %tmp.27 164 26 34 ];
+        symbol [ lastBeepSec ? 164 12 23 ];
         putv self :lastBeepSec %tmp.27;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 144 12 ]
-        symbol [ Alerts %tmp.29 144 12 18 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 165 12 ]
+        symbol [ Alerts %tmp.29 165 12 18 ];
         %tmp.29 = getv ? :Alerts;
-        symbol [ countdown %tmp.30 144 19 28 ];
+        symbol [ countdown %tmp.30 165 19 28 ];
         %tmp.30 = getv function %tmp.29 :countdown;
         invoke %tmp.29 %tmp.30();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_71_145_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_8_145_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_142_8_145_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 147 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_147_8_149_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_71_166_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_166_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_166_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 168 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_168_8_170_8_if_stmt:
         %tmp.31 = lgetv %remain.1;
-        symbol [ remain %tmp.31 147 12 18 ];
+        symbol [ remain %tmp.31 168 12 18 ];
         %tmp.32 = 0;
         %tmp.33 = lte %tmp.31 %tmp.32;
-        bf %tmp.33 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_147_8_149_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_147_8_149_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_147_25_149_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 148 12 ]
+        bf %tmp.33 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_168_8_170_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_168_8_170_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_168_25_170_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 169 12 ]
         %tmp.34 = self;
-        symbol [ advance %tmp.35 148 12 19 ];
+        symbol [ advance %tmp.35 169 12 19 ];
         %tmp.35 = getv function %tmp.34 :advance;
         invoke %tmp.34 %tmp.35();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_147_25_149_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_147_8_149_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_147_8_149_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 150 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_168_25_170_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_168_8_170_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_168_8_170_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 171 8 ]
         %tmp.36 = true;
         ret %tmp.36;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_136_20_151_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_157_20_172_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 153; @symbol_functiondef = [advance,153,13,20]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 174; @symbol_functiondef = [advance,174,13,20]; ]
     function advance() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_153_23_173_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 154 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_153_23_173_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_153_23_173_4_stop" ]
-        %finished.1 = local;
-        symbol [ finished %finished.1 154 12 20 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_174_23_191_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 175 8 ]
+        symbol [ priorSecs %tmp.1 175 8 17 ];
+        %tmp.1 = getv self :priorSecs;
+        %tmp.2 = self;
+        symbol [ blockSecs %tmp.3 175 21 30 ];
+        %tmp.3 = getv function %tmp.2 :blockSecs;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        %tmp.5 = add %tmp.1 %tmp.4;
+        symbol [ priorSecs ? 175 8 17 ];
+        putv self :priorSecs dup %tmp.5;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 176 8 ]
+        symbol [ index %tmp.6 176 8 13 ];
+        %tmp.6 = getv self :index;
+        %tmp.7 = 1;
+        %tmp.8 = add %tmp.6 %tmp.7;
+        symbol [ index ? 176 8 13 ];
+        putv self :index dup %tmp.8;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 177 8 ]
+        %tmp.9 = 0;
+        symbol [ blockElapsed ? 177 8 20 ];
+        putv self :blockElapsed %tmp.9;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 178 8 ]
+        symbol [ System %tmp.10 178 18 24 ];
+        %tmp.10 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.11 178 25 33 ];
+        %tmp.11 = getv function %tmp.10 :getTimer;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        symbol [ startMs ? 178 8 15 ];
+        putv self :startMs %tmp.12;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 179 8 ]
+        %tmp.13 = -1;
+        symbol [ lastBeepSec ? 179 8 19 ];
+        putv self :lastBeepSec %tmp.13;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 181 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_181_8_188_8_if_stmt:
+        symbol [ index %tmp.15 181 12 17 ];
+        %tmp.15 = getv ? :index;
+        symbol [ def %tmp.17 181 21 24 ];
+        %tmp.17 = getv ? :def;
+        symbol [ blocks %tmp.18 181 25 31 ];
+        %tmp.18 = getv %tmp.17 :blocks;
+        symbol [ size %tmp.19 181 32 36 ];
+        %tmp.19 = getv function %tmp.18 :size;
+        %tmp.20 = invoke %tmp.18 %tmp.19();
+        %tmp.21 = gte %tmp.15 %tmp.20;
+        bf %tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_181_8_188_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_181_8_188_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_181_40_188_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 182 12 ]
+        symbol [ def %tmp.23 182 20 23 ];
+        %tmp.23 = getv ? :def;
+        symbol [ blocks %tmp.24 182 24 30 ];
+        %tmp.24 = getv %tmp.23 :blocks;
+        symbol [ size %tmp.25 182 31 35 ];
+        %tmp.25 = getv function %tmp.24 :size;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        %tmp.27 = 1;
+        %tmp.28 = sub %tmp.26 %tmp.27;
+        symbol [ index ? 182 12 17 ];
+        putv self :index %tmp.28;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 183 12 ]
+        %tmp.29 = self;
+        symbol [ blockSecs %tmp.30 183 27 36 ];
+        %tmp.30 = getv function %tmp.29 :blockSecs;
+        %tmp.31 = invoke %tmp.29 %tmp.30();
+        %tmp.32 = 1000;
+        %tmp.33 = mul %tmp.31 %tmp.32;
+        symbol [ blockElapsed ? 183 12 24 ];
+        putv self :blockElapsed %tmp.33;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 184 12 ]
+        symbol [ ST_DONE %tmp.35 184 20 27 ];
+        %tmp.35 = getv ? :ST_DONE;
+        symbol [ state ? 184 12 17 ];
+        putv self :state %tmp.35;
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 185 12 ]
+        symbol [ Alerts %tmp.37 185 12 18 ];
+        %tmp.37 = getv ? :Alerts;
+        symbol [ sessionEnd %tmp.38 185 19 29 ];
+        %tmp.38 = getv function %tmp.37 :sessionEnd;
+        invoke %tmp.37 %tmp.38();
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 186 12 ]
+        %tmp.39 = self;
+        symbol [ fitStop %tmp.40 186 12 19 ];
+        %tmp.40 = getv function %tmp.39 :fitStop;
+        invoke %tmp.39 %tmp.40();
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 187 12 ]
+        ret ?;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_181_40_188_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_181_8_188_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_181_8_188_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 189 8 ]
+        %tmp.41 = self;
+        symbol [ announce %tmp.42 189 8 16 ];
+        %tmp.42 = getv function %tmp.41 :announce;
+        invoke %tmp.41 %tmp.42();
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 190 8 ]
+        %tmp.43 = self;
+        symbol [ fitLap %tmp.44 190 8 14 ];
+        %tmp.44 = getv function %tmp.43 :fitLap;
+        invoke %tmp.43 %tmp.44();
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_174_23_191_4_stop:
+    }
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 196; @symbol_functiondef = [announce,196,13,21]; ]
+    function announce() {
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_196_24_200_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 197 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_196_24_200_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_196_24_200_4_stop" ]
+        %b.1 = local;
+        symbol [ b %b.1 197 12 13 ];
         %tmp.1 = self;
-        symbol [ block %tmp.2 154 23 28 ];
+        symbol [ block %tmp.2 197 16 21 ];
         %tmp.2 = getv function %tmp.1 :block;
         %tmp.3 = invoke %tmp.1 %tmp.2();
-        lputv %finished.1 %tmp.3;
-        symbol [ finished %finished.1 154 12 20 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 155 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_153_23_173_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_153_23_173_4_stop" ]
-        %wasRest.2 = local;
-        symbol [ wasRest %wasRest.2 155 12 19 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_155_22_155_86_begin:
-        %tmp.4 = lgetv %finished.1;
-        symbol [ finished %tmp.4 155 23 31 ];
+        lputv %b.1 %tmp.3;
+        symbol [ b %b.1 197 12 13 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 198 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_198_8_198_33_if_stmt:
+        %tmp.4 = lgetv %b.1;
+        symbol [ b %tmp.4 198 12 13 ];
         %tmp.5 = null;
-        %tmp.6 = ne %tmp.4 %tmp.5;
-        %tmp.7 = dup %tmp.6;
-        bf %tmp.7 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_155_44_155_86_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_155_44_155_86_true:
-        %tmp.8 = lgetv %finished.1;
-        symbol [ finished %tmp.8 155 45 53 ];
-        %tmp.9 = as %tmp.8 { (!Null) };
-        symbol [ Model %tmp.11 155 54 59 ];
-        %tmp.11 = getv ? :Model;
-        symbol [ B_TYPE %tmp.12 155 60 66 ];
-        %tmp.12 = getv %tmp.11 :B_TYPE;
-        %tmp.13 = agetv %tmp.9 %tmp.12;
-        symbol [ Model %tmp.15 155 71 76 ];
-        %tmp.15 = getv ? :Model;
-        symbol [ TYPE_REST %tmp.16 155 77 86 ];
-        %tmp.16 = getv %tmp.15 :TYPE_REST;
-        %tmp.17 = eq %tmp.13 %tmp.16;
-        %tmp.18 = and %tmp.6 %tmp.17;
-        push %tmp.18;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_155_44_155_86_end:
-        %tmp.19 = phi [%tmp.7 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_155_22_155_86_begin] [%tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_155_44_155_86_true] [%tmp.19 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_155_44_155_86_end];
-        lputv %wasRest.2 %tmp.19;
-        symbol [ wasRest %wasRest.2 155 12 19 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 157 8 ]
-        symbol [ priorSecs %tmp.20 157 8 17 ];
-        %tmp.20 = getv self :priorSecs;
-        %tmp.21 = self;
-        symbol [ blockSecs %tmp.22 157 21 30 ];
-        %tmp.22 = getv function %tmp.21 :blockSecs;
-        %tmp.23 = invoke %tmp.21 %tmp.22();
-        %tmp.24 = add %tmp.20 %tmp.23;
-        symbol [ priorSecs ? 157 8 17 ];
-        putv self :priorSecs dup %tmp.24;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 158 8 ]
-        symbol [ index %tmp.25 158 8 13 ];
-        %tmp.25 = getv self :index;
-        %tmp.26 = 1;
-        %tmp.27 = add %tmp.25 %tmp.26;
-        symbol [ index ? 158 8 13 ];
-        putv self :index dup %tmp.27;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 159 8 ]
-        %tmp.28 = 0;
-        symbol [ blockElapsed ? 159 8 20 ];
-        putv self :blockElapsed %tmp.28;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 160 8 ]
-        symbol [ System %tmp.29 160 18 24 ];
-        %tmp.29 = getm $.Toybox.System;
-        symbol [ getTimer %tmp.30 160 25 33 ];
-        %tmp.30 = getv function %tmp.29 :getTimer;
-        %tmp.31 = invoke %tmp.29 %tmp.30();
-        symbol [ startMs ? 160 8 15 ];
-        putv self :startMs %tmp.31;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 161 8 ]
-        %tmp.32 = -1;
-        symbol [ lastBeepSec ? 161 8 19 ];
-        putv self :lastBeepSec %tmp.32;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 163 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_170_8_if_stmt:
-        symbol [ index %tmp.34 163 12 17 ];
-        %tmp.34 = getv ? :index;
-        symbol [ def %tmp.36 163 21 24 ];
-        %tmp.36 = getv ? :def;
-        symbol [ blocks %tmp.37 163 25 31 ];
-        %tmp.37 = getv %tmp.36 :blocks;
-        symbol [ size %tmp.38 163 32 36 ];
-        %tmp.38 = getv function %tmp.37 :size;
-        %tmp.39 = invoke %tmp.37 %tmp.38();
-        %tmp.40 = gte %tmp.34 %tmp.39;
-        bf %tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_170_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_170_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_40_170_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 164 12 ]
-        symbol [ def %tmp.42 164 20 23 ];
-        %tmp.42 = getv ? :def;
-        symbol [ blocks %tmp.43 164 24 30 ];
-        %tmp.43 = getv %tmp.42 :blocks;
-        symbol [ size %tmp.44 164 31 35 ];
-        %tmp.44 = getv function %tmp.43 :size;
-        %tmp.45 = invoke %tmp.43 %tmp.44();
-        %tmp.46 = 1;
-        %tmp.47 = sub %tmp.45 %tmp.46;
-        symbol [ index ? 164 12 17 ];
-        putv self :index %tmp.47;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 165 12 ]
-        %tmp.48 = self;
-        symbol [ blockSecs %tmp.49 165 27 36 ];
-        %tmp.49 = getv function %tmp.48 :blockSecs;
-        %tmp.50 = invoke %tmp.48 %tmp.49();
-        %tmp.51 = 1000;
-        %tmp.52 = mul %tmp.50 %tmp.51;
-        symbol [ blockElapsed ? 165 12 24 ];
-        putv self :blockElapsed %tmp.52;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 166 12 ]
-        symbol [ ST_DONE %tmp.54 166 20 27 ];
-        %tmp.54 = getv ? :ST_DONE;
-        symbol [ state ? 166 12 17 ];
-        putv self :state %tmp.54;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 167 12 ]
-        symbol [ Alerts %tmp.56 167 12 18 ];
-        %tmp.56 = getv ? :Alerts;
-        symbol [ sessionEnd %tmp.57 167 19 29 ];
-        %tmp.57 = getv function %tmp.56 :sessionEnd;
-        invoke %tmp.56 %tmp.57();
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 168 12 ]
-        %tmp.58 = self;
-        symbol [ fitStop %tmp.59 168 12 19 ];
-        %tmp.59 = getv function %tmp.58 :fitStop;
-        invoke %tmp.58 %tmp.59();
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 169 12 ]
+        %tmp.6 = eq %tmp.4 %tmp.5;
+        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_198_8_198_33_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_198_8_198_33_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_198_23_198_33_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 198 25 ]
         ret ?;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_40_170_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_170_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_163_8_170_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 171 8 ]
-        symbol [ Alerts %tmp.61 171 8 14 ];
-        %tmp.61 = getv ? :Alerts;
-        symbol [ blockEnd %tmp.62 171 15 23 ];
-        %tmp.62 = getv function %tmp.61 :blockEnd;
-        %tmp.63 = lgetv %wasRest.2;
-        symbol [ wasRest %tmp.63 171 24 31 ];
-        invoke %tmp.61 %tmp.62(%tmp.63);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 172 8 ]
-        %tmp.64 = self;
-        symbol [ fitLap %tmp.65 172 8 14 ];
-        %tmp.65 = getv function %tmp.64 :fitLap;
-        invoke %tmp.64 %tmp.65();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_153_23_173_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_198_23_198_33_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_198_8_198_33_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_198_8_198_33_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 199 8 ]
+        symbol [ Alerts %tmp.8 199 8 14 ];
+        %tmp.8 = getv ? :Alerts;
+        symbol [ blockStart %tmp.9 199 15 25 ];
+        %tmp.9 = getv function %tmp.8 :blockStart;
+        %tmp.10 = lgetv %b.1;
+        symbol [ b %tmp.10 199 26 27 ];
+        symbol [ Model %tmp.12 199 28 33 ];
+        %tmp.12 = getv ? :Model;
+        symbol [ B_TYPE %tmp.13 199 34 40 ];
+        %tmp.13 = getv %tmp.12 :B_TYPE;
+        %tmp.14 = agetv %tmp.10 %tmp.13;
+        invoke %tmp.8 %tmp.9(%tmp.14);
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_196_24_200_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 177; @symbol_functiondef = [fitStart,177,13,21]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 204; @symbol_functiondef = [fitStart,204,13,21]; ]
     function fitStart() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_177_24_206_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 178 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_178_8_178_56_if_stmt:
-        symbol [ Toybox %tmp.2 178 14 20 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_204_24_233_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 205 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_205_8_205_56_if_stmt:
+        symbol [ Toybox %tmp.2 205 14 20 ];
         %tmp.2 = getv ? :Toybox;
         %tmp.4 = const :ActivityRecording;
-        symbol [ ActivityRecording %tmp.4 178 26 43 const ];
+        symbol [ ActivityRecording %tmp.4 205 26 43 const ];
         %tmp.5 = canhazplz %tmp.2 %tmp.4;
         %tmp.6 = not %tmp.5;
-        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_178_8_178_56_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_178_8_178_56_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_178_46_178_56_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 178 48 ]
+        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_205_8_205_56_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_205_8_205_56_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_205_46_205_56_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 205 48 ]
         ret ?;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_178_46_178_56_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_178_8_178_56_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_178_8_178_56_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 183 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_177_24_206_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_177_24_206_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_205_46_205_56_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_205_8_205_56_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_205_8_205_56_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 210 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_204_24_233_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_204_24_233_4_stop" ]
         %opts.1 = local;
-        symbol [ opts %opts.1 183 12 16 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 184 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_184_8_198_8_if_stmt:
-        symbol [ Activity %tmp.7 184 12 20 ];
+        symbol [ opts %opts.1 210 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 211 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_211_8_225_8_if_stmt:
+        symbol [ Activity %tmp.7 211 12 20 ];
         %tmp.7 = getm $.Toybox.Activity;
         %tmp.9 = const :SPORT_GENERIC;
-        symbol [ SPORT_GENERIC %tmp.9 184 26 39 const ];
+        symbol [ SPORT_GENERIC %tmp.9 211 26 39 const ];
         %tmp.10 = canhazplz %tmp.7 %tmp.9;
-        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_184_8_198_8_if_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_184_8_198_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_184_41_190_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 185 12 ]
+        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_211_8_225_8_if_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_211_8_225_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_211_41_217_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 212 12 ]
         %tmp.11 = newd 3;
         %tmp.13 = const :name;
-        symbol [ name %tmp.13 186 17 21 const ];
-        symbol [ def %tmp.15 186 29 32 ];
+        symbol [ name %tmp.13 213 17 21 const ];
+        symbol [ def %tmp.15 213 29 32 ];
         %tmp.15 = getv ? :def;
-        symbol [ name %tmp.16 186 33 37 ];
+        symbol [ name %tmp.16 213 33 37 ];
         %tmp.16 = getv %tmp.15 :name;
         %tmp.17 = dup %tmp.11;
         %tmp.18 = aputv %tmp.17 %tmp.13 %tmp.16;
         %tmp.20 = const :sport;
-        symbol [ sport %tmp.20 187 17 22 const ];
-        symbol [ Activity %tmp.21 187 29 37 ];
+        symbol [ sport %tmp.20 214 17 22 const ];
+        symbol [ Activity %tmp.21 214 29 37 ];
         %tmp.21 = getm $.Toybox.Activity;
-        symbol [ SPORT_GENERIC %tmp.22 187 38 51 ];
+        symbol [ SPORT_GENERIC %tmp.22 214 38 51 ];
         %tmp.22 = getv %tmp.21 :SPORT_GENERIC;
         %tmp.23 = dup %tmp.18;
         %tmp.24 = aputv %tmp.23 %tmp.20 %tmp.22;
         %tmp.26 = const :subSport;
-        symbol [ subSport %tmp.26 188 17 25 const ];
-        symbol [ Activity %tmp.27 188 29 37 ];
+        symbol [ subSport %tmp.26 215 17 25 const ];
+        symbol [ Activity %tmp.27 215 29 37 ];
         %tmp.27 = getm $.Toybox.Activity;
-        symbol [ SUB_SPORT_GENERIC %tmp.28 188 38 55 ];
+        symbol [ SUB_SPORT_GENERIC %tmp.28 215 38 55 ];
         %tmp.28 = getv %tmp.27 :SUB_SPORT_GENERIC;
         %tmp.29 = dup %tmp.24;
         %tmp.30 = aputv %tmp.29 %tmp.26 %tmp.28;
         lputv %opts.1 %tmp.30;
-        symbol [ opts %opts.1 185 12 16 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_184_41_190_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_184_8_198_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_184_8_198_8_if_false:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 190 15 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_190_15_198_8_if_stmt:
-        symbol [ ActivityRecording %tmp.31 190 19 36 ];
+        symbol [ opts %opts.1 212 12 16 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_211_41_217_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_211_8_225_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_211_8_225_8_if_false:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 217 15 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_217_15_225_8_if_stmt:
+        symbol [ ActivityRecording %tmp.31 217 19 36 ];
         %tmp.31 = getm $.Toybox.ActivityRecording;
         %tmp.33 = const :SPORT_GENERIC;
-        symbol [ SPORT_GENERIC %tmp.33 190 42 55 const ];
+        symbol [ SPORT_GENERIC %tmp.33 217 42 55 const ];
         %tmp.34 = canhazplz %tmp.31 %tmp.33;
-        bf %tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_190_15_198_8_if_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_190_15_198_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_190_57_196_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 191 12 ]
+        bf %tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_217_15_225_8_if_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_217_15_225_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_217_57_223_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 218 12 ]
         %tmp.35 = newd 3;
         %tmp.37 = const :name;
-        symbol [ name %tmp.37 192 17 21 const ];
-        symbol [ def %tmp.39 192 29 32 ];
+        symbol [ name %tmp.37 219 17 21 const ];
+        symbol [ def %tmp.39 219 29 32 ];
         %tmp.39 = getv ? :def;
-        symbol [ name %tmp.40 192 33 37 ];
+        symbol [ name %tmp.40 219 33 37 ];
         %tmp.40 = getv %tmp.39 :name;
         %tmp.41 = dup %tmp.35;
         %tmp.42 = aputv %tmp.41 %tmp.37 %tmp.40;
         %tmp.44 = const :sport;
-        symbol [ sport %tmp.44 193 17 22 const ];
-        symbol [ ActivityRecording %tmp.45 193 29 46 ];
+        symbol [ sport %tmp.44 220 17 22 const ];
+        symbol [ ActivityRecording %tmp.45 220 29 46 ];
         %tmp.45 = getm $.Toybox.ActivityRecording;
-        symbol [ SPORT_GENERIC %tmp.46 193 47 60 ];
+        symbol [ SPORT_GENERIC %tmp.46 220 47 60 ];
         %tmp.46 = getv %tmp.45 :SPORT_GENERIC;
         %tmp.47 = dup %tmp.42;
         %tmp.48 = aputv %tmp.47 %tmp.44 %tmp.46;
         %tmp.50 = const :subSport;
-        symbol [ subSport %tmp.50 194 17 25 const ];
-        symbol [ ActivityRecording %tmp.51 194 29 46 ];
+        symbol [ subSport %tmp.50 221 17 25 const ];
+        symbol [ ActivityRecording %tmp.51 221 29 46 ];
         %tmp.51 = getm $.Toybox.ActivityRecording;
-        symbol [ SUB_SPORT_GENERIC %tmp.52 194 47 64 ];
+        symbol [ SUB_SPORT_GENERIC %tmp.52 221 47 64 ];
         %tmp.52 = getv %tmp.51 :SUB_SPORT_GENERIC;
         %tmp.53 = dup %tmp.48;
         %tmp.54 = aputv %tmp.53 %tmp.50 %tmp.52;
         lputv %opts.1 %tmp.54;
-        symbol [ opts %opts.1 191 12 16 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_190_57_196_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_190_15_198_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_190_15_198_8_if_else_false:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_196_15_198_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 197 12 ]
+        symbol [ opts %opts.1 218 12 16 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_217_57_223_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_217_15_225_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_217_15_225_8_if_else_false:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_223_15_225_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 224 12 ]
         %tmp.55 = newd 1;
         %tmp.57 = const :name;
-        symbol [ name %tmp.57 197 21 25 const ];
-        symbol [ def %tmp.59 197 29 32 ];
+        symbol [ name %tmp.57 224 21 25 const ];
+        symbol [ def %tmp.59 224 29 32 ];
         %tmp.59 = getv ? :def;
-        symbol [ name %tmp.60 197 33 37 ];
+        symbol [ name %tmp.60 224 33 37 ];
         %tmp.60 = getv %tmp.59 :name;
         %tmp.61 = dup %tmp.55;
         %tmp.62 = aputv %tmp.61 %tmp.57 %tmp.60;
         lputv %opts.1 %tmp.62;
-        symbol [ opts %opts.1 197 12 16 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_196_15_198_8_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_190_15_198_8_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_184_8_198_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 200 8 ]
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_finally;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_beginTry:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_12_203_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 201 12 ]
-        symbol [ ActivityRecording %tmp.63 201 18 35 ];
+        symbol [ opts %opts.1 224 12 16 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_223_15_225_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_217_15_225_8_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_211_8_225_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 227 8 ]
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_beginTry:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_12_230_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 228 12 ]
+        symbol [ ActivityRecording %tmp.63 228 18 35 ];
         %tmp.63 = getm $.Toybox.ActivityRecording;
-        symbol [ createSession %tmp.64 201 36 49 ];
+        symbol [ createSession %tmp.64 228 36 49 ];
         %tmp.64 = getv function %tmp.63 :createSession;
         %tmp.65 = lgetv %opts.1;
-        symbol [ opts %tmp.65 201 50 54 ];
+        symbol [ opts %tmp.65 228 50 54 ];
         %tmp.66 = invoke %tmp.63 %tmp.64(%tmp.65);
-        symbol [ fit ? 201 12 15 ];
+        symbol [ fit ? 228 12 15 ];
         putv self :fit %tmp.66;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 202 12 ]
-        symbol [ fit %tmp.68 202 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 229 12 ]
+        symbol [ fit %tmp.68 229 12 15 ];
         %tmp.68 = getv ? :fit;
-        symbol [ start %tmp.69 202 16 21 ];
+        symbol [ start %tmp.69 229 16 21 ];
         %tmp.69 = getv function %tmp.68 :start;
         invoke %tmp.68 %tmp.69();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_12_203_8_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_endTry:
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_finally;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_catch:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_12_230_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_endTry:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_catch:
         %tmp.70 = exception;
         push %tmp.70;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 203 10 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_203_10_205_8_end" ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 230 10 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_230_10_232_8_end" ]
         %e.2 = local;
-        symbol [ e %e.2 203 17 18 ];
+        symbol [ e %e.2 230 17 18 ];
         %tmp.71 = dup %tmp.70;
         lputv %e.2 %tmp.71;
-        symbol [ e %e.2 203 17 18 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_203_20_205_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 204 12 ]
+        symbol [ e %e.2 230 17 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_230_20_232_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 231 12 ]
         %tmp.72 = null;
-        symbol [ fit ? 204 12 15 ];
+        symbol [ fit ? 231 12 15 ];
         putv self :fit %tmp.72;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_203_20_205_8_stop:
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_230_20_232_8_stop:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_finally;
         pop;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_203_10_205_8_end:
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_203_10_205_8_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_203_10_205_8_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_finally;
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_230_10_232_8_end:
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_230_10_232_8_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_230_10_232_8_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_finally;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_finally;
         throw %tmp.70;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_finally:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_finally:
         jsrret;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_200_8_205_8_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_177_24_206_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_232_8_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_204_24_233_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 208; @symbol_functiondef = [fitResume,208,13,22]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 235; @symbol_functiondef = [fitResume,235,13,22]; ]
     function fitResume() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_208_25_212_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 209 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_8_211_8_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_12_209_44_begin:
-        symbol [ fit %tmp.2 209 12 15 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_235_25_239_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 236 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_8_238_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_12_236_44_begin:
+        symbol [ fit %tmp.2 236 12 15 ];
         %tmp.2 = getv ? :fit;
         %tmp.3 = null;
         %tmp.4 = ne %tmp.2 %tmp.3;
-        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_8_211_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_27_209_44_true:
-        symbol [ fit %tmp.6 209 28 31 ];
+        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_8_238_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_27_236_44_true:
+        symbol [ fit %tmp.6 236 28 31 ];
         %tmp.6 = getv ? :fit;
         %tmp.7 = as %tmp.6 { (!Null) };
-        symbol [ isRecording %tmp.8 209 32 43 ];
+        symbol [ isRecording %tmp.8 236 32 43 ];
         %tmp.8 = getv function %tmp.7 :isRecording;
         %tmp.9 = invoke %tmp.7 %tmp.8();
         %tmp.10 = not %tmp.9;
         push %tmp.10;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_27_209_44_end:
-        %tmp.11 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_12_209_44_begin] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_27_209_44_true] [%tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_27_209_44_end];
-        bf %tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_8_211_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_8_211_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_47_211_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 210 12 ]
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_finally;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_beginTry:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_16_210_31_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 210 18 ]
-        symbol [ fit %tmp.13 210 18 21 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_27_236_44_end:
+        %tmp.11 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_12_236_44_begin] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_27_236_44_true] [%tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_27_236_44_end];
+        bf %tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_8_238_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_8_238_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_47_238_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 237 12 ]
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_beginTry:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_16_237_31_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 237 18 ]
+        symbol [ fit %tmp.13 237 18 21 ];
         %tmp.13 = getv ? :fit;
-        symbol [ start %tmp.14 210 22 27 ];
+        symbol [ start %tmp.14 237 22 27 ];
         %tmp.14 = getv function %tmp.13 :start;
         invoke %tmp.13 %tmp.14();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_16_210_31_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_endTry:
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_finally;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_catch:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_16_237_31_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_endTry:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_catch:
         %tmp.15 = exception;
         push %tmp.15;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 210 33 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_33_210_45_end" ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 237 33 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_33_237_45_end" ]
         %e.1 = local;
-        symbol [ e %e.1 210 40 41 ];
+        symbol [ e %e.1 237 40 41 ];
         %tmp.16 = dup %tmp.15;
         lputv %e.1 %tmp.16;
-        symbol [ e %e.1 210 40 41 ];
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_finally;
+        symbol [ e %e.1 237 40 41 ];
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_finally;
         pop;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_33_210_45_end:
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_33_210_45_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_33_210_45_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_finally;
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_33_237_45_end:
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_33_237_45_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_33_237_45_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_finally;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_finally;
         throw %tmp.15;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_finally:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_finally:
         jsrret;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_210_12_210_45_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_47_211_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_8_211_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_209_8_211_8_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_208_25_212_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_12_237_45_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_47_238_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_8_238_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_8_238_8_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_235_25_239_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 214; @symbol_functiondef = [fitPause,214,13,21]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 241; @symbol_functiondef = [fitPause,241,13,21]; ]
     function fitPause() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_214_24_218_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 215 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_8_217_8_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_12_215_43_begin:
-        symbol [ fit %tmp.2 215 12 15 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_241_24_245_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 242 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_8_244_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_12_242_43_begin:
+        symbol [ fit %tmp.2 242 12 15 ];
         %tmp.2 = getv ? :fit;
         %tmp.3 = null;
         %tmp.4 = ne %tmp.2 %tmp.3;
-        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_8_217_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_27_215_43_true:
-        symbol [ fit %tmp.6 215 27 30 ];
+        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_8_244_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_27_242_43_true:
+        symbol [ fit %tmp.6 242 27 30 ];
         %tmp.6 = getv ? :fit;
         %tmp.7 = as %tmp.6 { (!Null) };
-        symbol [ isRecording %tmp.8 215 31 42 ];
+        symbol [ isRecording %tmp.8 242 31 42 ];
         %tmp.8 = getv function %tmp.7 :isRecording;
         %tmp.9 = invoke %tmp.7 %tmp.8();
         push %tmp.9;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_27_215_43_end:
-        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_12_215_43_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_27_215_43_true] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_27_215_43_end];
-        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_8_217_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_8_217_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_46_217_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 216 12 ]
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_finally;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_beginTry:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_16_216_30_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 216 18 ]
-        symbol [ fit %tmp.12 216 18 21 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_27_242_43_end:
+        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_12_242_43_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_27_242_43_true] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_27_242_43_end];
+        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_8_244_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_8_244_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_46_244_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 243 12 ]
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_beginTry:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_16_243_30_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 243 18 ]
+        symbol [ fit %tmp.12 243 18 21 ];
         %tmp.12 = getv ? :fit;
-        symbol [ stop %tmp.13 216 22 26 ];
+        symbol [ stop %tmp.13 243 22 26 ];
         %tmp.13 = getv function %tmp.12 :stop;
         invoke %tmp.12 %tmp.13();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_16_216_30_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_endTry:
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_finally;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_catch:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_16_243_30_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_endTry:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_catch:
         %tmp.14 = exception;
         push %tmp.14;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 216 32 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_32_216_44_end" ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 243 32 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_32_243_44_end" ]
         %e.1 = local;
-        symbol [ e %e.1 216 39 40 ];
+        symbol [ e %e.1 243 39 40 ];
         %tmp.15 = dup %tmp.14;
         lputv %e.1 %tmp.15;
-        symbol [ e %e.1 216 39 40 ];
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_finally;
+        symbol [ e %e.1 243 39 40 ];
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_finally;
         pop;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_32_216_44_end:
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_32_216_44_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_32_216_44_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_finally;
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_32_243_44_end:
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_32_243_44_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_32_243_44_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_finally;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_finally;
         throw %tmp.14;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_finally:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_finally:
         jsrret;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_216_12_216_44_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_46_217_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_8_217_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_215_8_217_8_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_214_24_218_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_243_12_243_44_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_46_244_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_8_244_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_242_8_244_8_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_241_24_245_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 220; @symbol_functiondef = [fitLap,220,13,19]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 247; @symbol_functiondef = [fitLap,247,13,19]; ]
     function fitLap() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_220_22_224_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 221 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_8_223_8_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_12_221_57_begin:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_12_221_43_begin:
-        symbol [ fit %tmp.2 221 12 15 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_247_22_251_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 248 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_8_250_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_12_248_57_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_12_248_43_begin:
+        symbol [ fit %tmp.2 248 12 15 ];
         %tmp.2 = getv ? :fit;
         %tmp.3 = null;
         %tmp.4 = ne %tmp.2 %tmp.3;
-        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_8_223_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_27_221_43_true:
-        symbol [ fit %tmp.6 221 27 30 ];
+        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_8_250_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_27_248_43_true:
+        symbol [ fit %tmp.6 248 27 30 ];
         %tmp.6 = getv ? :fit;
         %tmp.7 = as %tmp.6 { (!Null) };
-        symbol [ isRecording %tmp.8 221 31 42 ];
+        symbol [ isRecording %tmp.8 248 31 42 ];
         %tmp.8 = getv function %tmp.7 :isRecording;
         %tmp.9 = invoke %tmp.7 %tmp.8();
         push %tmp.9;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_27_221_43_end:
-        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_12_221_43_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_27_221_43_true] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_27_221_43_end];
-        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_8_223_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_48_221_57_true:
-        symbol [ fit %tmp.12 221 48 51 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_27_248_43_end:
+        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_12_248_43_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_27_248_43_true] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_27_248_43_end];
+        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_8_250_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_48_248_57_true:
+        symbol [ fit %tmp.12 248 48 51 ];
         %tmp.12 = getv ? :fit;
         %tmp.14 = const :addLap;
-        symbol [ addLap %tmp.14 221 57 63 const ];
+        symbol [ addLap %tmp.14 248 57 63 const ];
         %tmp.15 = canhazplz %tmp.12 %tmp.14;
         push %tmp.15;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_48_221_57_end:
-        %tmp.16 = phi [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_12_221_57_begin] [%tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_48_221_57_true] [%tmp.16 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_48_221_57_end];
-        bf %tmp.16 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_8_223_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_8_223_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_65_223_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 222 12 ]
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_finally;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_beginTry:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_16_222_32_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 222 18 ]
-        symbol [ fit %tmp.18 222 18 21 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_48_248_57_end:
+        %tmp.16 = phi [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_12_248_57_begin] [%tmp.15 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_48_248_57_true] [%tmp.16 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_48_248_57_end];
+        bf %tmp.16 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_8_250_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_8_250_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_65_250_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 249 12 ]
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_beginTry:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_16_249_32_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 249 18 ]
+        symbol [ fit %tmp.18 249 18 21 ];
         %tmp.18 = getv ? :fit;
         %tmp.19 = as %tmp.18 { (interface { var addLap; }) };
-        symbol [ addLap %tmp.20 222 22 28 ];
+        symbol [ addLap %tmp.20 249 22 28 ];
         %tmp.20 = getv function %tmp.19 :addLap;
         invoke %tmp.19 %tmp.20();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_16_222_32_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_endTry:
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_finally;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_catch:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_16_249_32_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_endTry:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_catch:
         %tmp.21 = exception;
         push %tmp.21;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 222 34 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_34_222_46_end" ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 249 34 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_34_249_46_end" ]
         %e.1 = local;
-        symbol [ e %e.1 222 41 42 ];
+        symbol [ e %e.1 249 41 42 ];
         %tmp.22 = dup %tmp.21;
         lputv %e.1 %tmp.22;
-        symbol [ e %e.1 222 41 42 ];
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_finally;
+        symbol [ e %e.1 249 41 42 ];
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_finally;
         pop;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_34_222_46_end:
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_34_222_46_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_34_222_46_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_finally;
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_34_249_46_end:
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_34_249_46_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_34_249_46_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_finally;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_finally;
         throw %tmp.21;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_finally:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_finally:
         jsrret;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_222_12_222_46_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_65_223_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_8_223_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_221_8_223_8_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_220_22_224_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_249_12_249_46_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_65_250_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_8_250_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_248_8_250_8_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_247_22_251_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 226; @symbol_functiondef = [fitStop,226,13,20]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 253; @symbol_functiondef = [fitStop,253,13,20]; ]
     function fitStop() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_226_23_230_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 227 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_229_8_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_12_227_43_begin:
-        symbol [ fit %tmp.2 227 12 15 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_253_23_257_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 254 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_8_256_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_12_254_43_begin:
+        symbol [ fit %tmp.2 254 12 15 ];
         %tmp.2 = getv ? :fit;
         %tmp.3 = null;
         %tmp.4 = ne %tmp.2 %tmp.3;
-        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_229_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_27_227_43_true:
-        symbol [ fit %tmp.6 227 27 30 ];
+        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_8_256_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_27_254_43_true:
+        symbol [ fit %tmp.6 254 27 30 ];
         %tmp.6 = getv ? :fit;
         %tmp.7 = as %tmp.6 { (!Null) };
-        symbol [ isRecording %tmp.8 227 31 42 ];
+        symbol [ isRecording %tmp.8 254 31 42 ];
         %tmp.8 = getv function %tmp.7 :isRecording;
         %tmp.9 = invoke %tmp.7 %tmp.8();
         push %tmp.9;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_27_227_43_end:
-        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_12_227_43_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_27_227_43_true] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_27_227_43_end];
-        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_229_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_229_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_46_229_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 228 12 ]
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_finally;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_beginTry:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_16_228_30_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 228 18 ]
-        symbol [ fit %tmp.12 228 18 21 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_27_254_43_end:
+        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_12_254_43_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_27_254_43_true] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_27_254_43_end];
+        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_8_256_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_8_256_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_46_256_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 255 12 ]
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_beginTry:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_16_255_30_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 255 18 ]
+        symbol [ fit %tmp.12 255 18 21 ];
         %tmp.12 = getv ? :fit;
-        symbol [ stop %tmp.13 228 22 26 ];
+        symbol [ stop %tmp.13 255 22 26 ];
         %tmp.13 = getv function %tmp.12 :stop;
         invoke %tmp.12 %tmp.13();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_16_228_30_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_endTry:
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_finally;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_catch:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_16_255_30_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_endTry:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_catch:
         %tmp.14 = exception;
         push %tmp.14;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 228 32 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_32_228_44_end" ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 255 32 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_32_255_44_end" ]
         %e.1 = local;
-        symbol [ e %e.1 228 39 40 ];
+        symbol [ e %e.1 255 39 40 ];
         %tmp.15 = dup %tmp.14;
         lputv %e.1 %tmp.15;
-        symbol [ e %e.1 228 39 40 ];
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_finally;
+        symbol [ e %e.1 255 39 40 ];
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_finally;
         pop;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_32_228_44_end:
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_32_228_44_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_32_228_44_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_finally;
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_32_255_44_end:
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_32_255_44_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_32_255_44_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_finally;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_finally;
         throw %tmp.14;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_finally:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_finally:
         jsrret;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_228_12_228_44_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_46_229_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_229_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_227_8_229_8_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_226_23_230_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_255_12_255_44_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_46_256_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_8_256_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_254_8_256_8_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_253_23_257_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 232; @symbol_functiondef = [isRecording,232,13,24]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 259; @symbol_functiondef = [isRecording,259,13,24]; ]
     function isRecording() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_232_27_234_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 233 8 ]
-        symbol [ fit %tmp.2 233 15 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_259_27_261_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 260 8 ]
+        symbol [ fit %tmp.2 260 15 18 ];
         %tmp.2 = getv ? :fit;
         %tmp.3 = null;
         %tmp.4 = ne %tmp.2 %tmp.3;
         ret %tmp.4;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_232_27_234_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_259_27_261_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 236; @symbol_functiondef = [finish,236,13,19]; @symbol_param<0> = [save,236,20,24]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 263; @symbol_functiondef = [finish,263,13,19]; @symbol_param<0> = [save,263,20,24]; ]
     function finish(save) {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_26_243_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 237 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_8_237_35_if_stmt:
-        symbol [ fit %tmp.2 237 12 15 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_263_26_270_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 264 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_264_8_264_35_if_stmt:
+        symbol [ fit %tmp.2 264 12 15 ];
         %tmp.2 = getv ? :fit;
         %tmp.3 = null;
         %tmp.4 = eq %tmp.2 %tmp.3;
-        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_8_237_35_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_8_237_35_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_25_237_35_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 237 27 ]
+        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_264_8_264_35_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_264_8_264_35_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_264_25_264_35_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 264 27 ]
         ret ?;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_25_237_35_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_8_237_35_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_237_8_237_35_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 238 8 ]
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_finally;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_beginTry:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_12_241_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 239 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_264_25_264_35_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_264_8_264_35_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_264_8_264_35_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 265 8 ]
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_beginTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_endTry @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_finally;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_beginTry:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_12_268_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 266 12 ]
         %tmp.5 = self;
-        symbol [ fitStop %tmp.6 239 12 19 ];
+        symbol [ fitStop %tmp.6 266 12 19 ];
         %tmp.6 = getv function %tmp.5 :fitStop;
         invoke %tmp.5 %tmp.6();
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 240 12 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_12_240_60_if_stmt:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 267 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_12_267_60_if_stmt:
         %tmp.7 = lgetv %save;
-        symbol [ save %tmp.7 240 16 20 ];
-        bf %tmp.7 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_12_240_60_if_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_12_240_60_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_22_240_36_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 240 24 ]
-        symbol [ fit %tmp.9 240 24 27 ];
+        symbol [ save %tmp.7 267 16 20 ];
+        bf %tmp.7 @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_12_267_60_if_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_12_267_60_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_22_267_36_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 267 24 ]
+        symbol [ fit %tmp.9 267 24 27 ];
         %tmp.9 = getv ? :fit;
-        symbol [ save %tmp.10 240 28 32 ];
+        symbol [ save %tmp.10 267 28 32 ];
         %tmp.10 = getv function %tmp.9 :save;
         invoke %tmp.9 %tmp.10();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_22_240_36_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_12_240_60_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_12_240_60_if_else_false:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_43_240_60_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 240 45 ]
-        symbol [ fit %tmp.12 240 45 48 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_22_267_36_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_12_267_60_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_12_267_60_if_else_false:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_43_267_60_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 267 45 ]
+        symbol [ fit %tmp.12 267 45 48 ];
         %tmp.12 = getv ? :fit;
-        symbol [ discard %tmp.13 240 49 56 ];
+        symbol [ discard %tmp.13 267 49 56 ];
         %tmp.13 = getv function %tmp.12 :discard;
         invoke %tmp.12 %tmp.13();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_43_240_60_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_240_12_240_60_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_12_241_8_stop:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_endTry:
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_finally;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_catch:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_43_267_60_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_267_12_267_60_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_12_268_8_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_endTry:
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_catch:
         %tmp.14 = exception;
         push %tmp.14;
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 241 10 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_241_10_241_22_end" ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 268 10 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_catch" "C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_268_10_268_22_end" ]
         %e.1 = local;
-        symbol [ e %e.1 241 17 18 ];
+        symbol [ e %e.1 268 17 18 ];
         %tmp.15 = dup %tmp.14;
         lputv %e.1 %tmp.15;
-        symbol [ e %e.1 241 17 18 ];
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_finally;
+        symbol [ e %e.1 268 17 18 ];
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_finally;
         pop;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_241_10_241_22_end:
-        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_241_10_241_22_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_241_10_241_22_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_finally;
-        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_finally;
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_268_10_268_22_end:
+        try @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_catch @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_268_10_268_22_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_268_10_268_22_end @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_finally;
+        jsr @C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_finally;
         throw %tmp.14;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_finally:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_finally:
         jsrret;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_238_8_241_22_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 242 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_265_8_268_22_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc" 269 8 ]
         %tmp.16 = null;
-        symbol [ fit ? 242 8 11 ];
+        symbol [ fit ? 269 8 11 ];
         putv self :fit %tmp.16;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_236_26_243_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_Session_mc_263_26_270_4_stop:
     }
 }
 [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Session.mc"; @line = 1; ]

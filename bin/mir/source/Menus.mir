@@ -414,9 +414,9 @@ C__Users_Papa_Garmin_Projects_onlyTimer_source_Menus_mc_62_36_66_8_start:
         symbol [ getApp %tmp.8 63 24 30 ];
         %tmp.8 = getv function %tmp.7 :getApp;
         %tmp.9 = invoke %tmp.7 %tmp.8();
-        symbol [ loadTimer %tmp.10 63 33 42 ];
-        %tmp.10 = getv function %tmp.9 :loadTimer;
-        symbol [ index %tmp.12 63 43 48 ];
+        symbol [ loadAndStart %tmp.10 63 33 45 ];
+        %tmp.10 = getv function %tmp.9 :loadAndStart;
+        symbol [ index %tmp.12 63 46 51 ];
         %tmp.12 = getv ? :index;
         invoke %tmp.9 %tmp.10(%tmp.12);
 [ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Menus.mc" 64 12 ]

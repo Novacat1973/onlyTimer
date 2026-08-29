@@ -237,112 +237,112 @@ C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_43_8_45_8_if_
         invoke %tmp.37 %tmp.38(%tmp.39);
 C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_38_33_48_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc"; @line = 51; @symbol_functiondef = [loadAndStart,51,13,25]; @symbol_param<0> = [index,51,26,31]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc"; @line = 52; @symbol_functiondef = [loadAndStart,52,13,25]; @symbol_param<0> = [index,52,26,31]; ]
     function loadAndStart(index) {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_51_33_55_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 52 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_52_33_56_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 53 8 ]
         %tmp.1 = self;
-        symbol [ loadTimer %tmp.2 52 8 17 ];
+        symbol [ loadTimer %tmp.2 53 8 17 ];
         %tmp.2 = getv function %tmp.1 :loadTimer;
         %tmp.3 = lgetv %index;
-        symbol [ index %tmp.3 52 18 23 ];
+        symbol [ index %tmp.3 53 18 23 ];
         invoke %tmp.1 %tmp.2(%tmp.3);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 53 8 ]
-        symbol [ session %tmp.5 53 8 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 54 8 ]
+        symbol [ session %tmp.5 54 8 15 ];
         %tmp.5 = getv ? :session;
-        symbol [ start %tmp.6 53 16 21 ];
+        symbol [ start %tmp.6 54 16 21 ];
         %tmp.6 = getv function %tmp.5 :start;
         invoke %tmp.5 %tmp.6();
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 54 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_54_8_54_49_if_stmt:
-        symbol [ view %tmp.8 54 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 55 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_55_8_55_49_if_stmt:
+        symbol [ view %tmp.8 55 12 16 ];
         %tmp.8 = getv ? :view;
         %tmp.9 = null;
         %tmp.10 = ne %tmp.8 %tmp.9;
-        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_54_8_54_49_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_54_8_54_49_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_54_26_54_49_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 54 28 ]
-        symbol [ view %tmp.12 54 28 32 ];
+        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_55_8_55_49_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_55_8_55_49_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_55_26_55_49_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 55 28 ]
+        symbol [ view %tmp.12 55 28 32 ];
         %tmp.12 = getv ? :view;
         %tmp.13 = as %tmp.12 { (!Null) };
-        symbol [ restartTimer %tmp.14 54 33 45 ];
+        symbol [ restartTimer %tmp.14 55 33 45 ];
         %tmp.14 = getv function %tmp.13 :restartTimer;
         invoke %tmp.13 %tmp.14();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_54_26_54_49_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_54_8_54_49_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_54_8_54_49_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_51_33_55_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_55_26_55_49_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_55_8_55_49_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_55_8_55_49_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_52_33_56_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc"; @line = 57; @symbol_functiondef = [loadTimer,57,13,22]; @symbol_param<0> = [index,57,23,28]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc"; @line = 58; @symbol_functiondef = [loadTimer,58,13,22]; @symbol_param<0> = [index,58,23,28]; ]
     function loadTimer(index) {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_57_30_66_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 58 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_8_60_8_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_12_58_51_begin:
-        symbol [ session %tmp.2 58 12 19 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_30_67_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 59 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_8_61_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_12_59_51_begin:
+        symbol [ session %tmp.2 59 12 19 ];
         %tmp.2 = getv ? :session;
         %tmp.3 = null;
         %tmp.4 = ne %tmp.2 %tmp.3;
-        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_8_60_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_31_58_51_true:
-        symbol [ session %tmp.6 58 31 38 ];
+        bf %tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_8_61_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_31_59_51_true:
+        symbol [ session %tmp.6 59 31 38 ];
         %tmp.6 = getv ? :session;
         %tmp.7 = as %tmp.6 { (!Null) };
-        symbol [ isRecording %tmp.8 58 39 50 ];
+        symbol [ isRecording %tmp.8 59 39 50 ];
         %tmp.8 = getv function %tmp.7 :isRecording;
         %tmp.9 = invoke %tmp.7 %tmp.8();
         push %tmp.9;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_31_58_51_end:
-        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_12_58_51_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_31_58_51_true] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_31_58_51_end];
-        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_8_60_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_8_60_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_54_60_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 59 12 ]
-        symbol [ session %tmp.12 59 12 19 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_31_59_51_end:
+        %tmp.10 = phi [%tmp.4 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_12_59_51_begin] [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_31_59_51_true] [%tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_31_59_51_end];
+        bf %tmp.10 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_8_61_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_8_61_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_54_61_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 60 12 ]
+        symbol [ session %tmp.12 60 12 19 ];
         %tmp.12 = getv ? :session;
-        symbol [ finish %tmp.13 59 20 26 ];
+        symbol [ finish %tmp.13 60 20 26 ];
         %tmp.13 = getv function %tmp.12 :finish;
         %tmp.14 = true;
         invoke %tmp.12 %tmp.13(%tmp.14);
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_54_60_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_8_60_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_8_60_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 61 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_54_61_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_8_61_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_59_8_61_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 62 8 ]
         %tmp.15 = self;
-        symbol [ buildSession %tmp.16 61 8 20 ];
+        symbol [ buildSession %tmp.16 62 8 20 ];
         %tmp.16 = getv function %tmp.15 :buildSession;
         %tmp.17 = lgetv %index;
-        symbol [ index %tmp.17 61 21 26 ];
+        symbol [ index %tmp.17 62 21 26 ];
         invoke %tmp.15 %tmp.16(%tmp.17);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 62 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_62_8_65_8_if_stmt:
-        symbol [ view %tmp.19 62 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 63 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_63_8_66_8_if_stmt:
+        symbol [ view %tmp.19 63 12 16 ];
         %tmp.19 = getv ? :view;
         %tmp.20 = null;
         %tmp.21 = ne %tmp.19 %tmp.20;
-        bf %tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_62_8_65_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_62_8_65_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_62_26_65_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 63 12 ]
-        symbol [ view %tmp.23 63 12 16 ];
+        bf %tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_63_8_66_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_63_8_66_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_63_26_66_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 64 12 ]
+        symbol [ view %tmp.23 64 12 16 ];
         %tmp.23 = getv ? :view;
         %tmp.24 = as %tmp.23 { (!Null) };
-        symbol [ setSession %tmp.25 63 17 27 ];
+        symbol [ setSession %tmp.25 64 17 27 ];
         %tmp.25 = getv function %tmp.24 :setSession;
-        symbol [ session %tmp.27 63 28 35 ];
+        symbol [ session %tmp.27 64 28 35 ];
         %tmp.27 = getv ? :session;
         invoke %tmp.24 %tmp.25(%tmp.27);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 64 12 ]
-        symbol [ view %tmp.29 64 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc" 65 12 ]
+        symbol [ view %tmp.29 65 12 16 ];
         %tmp.29 = getv ? :view;
-        symbol [ restartTimer %tmp.30 64 17 29 ];
+        symbol [ restartTimer %tmp.30 65 17 29 ];
         %tmp.30 = getv function %tmp.29 :restartTimer;
         invoke %tmp.29 %tmp.30();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_62_26_65_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_62_8_65_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_62_8_65_8_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_57_30_66_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_63_26_66_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_63_8_66_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_63_8_66_8_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_IntervalTimerApp_mc_58_30_67_4_stop:
     }
 }
 [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\IntervalTimerApp.mc"; @line = 1; ]

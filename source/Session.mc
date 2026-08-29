@@ -71,14 +71,30 @@ class Session {
         return (t <= 0) ? 0.0 : totalRemainingMs().toFloat() / t;
     }
 
-    // "3/8" inside a repeat group, otherwise block position in the whole timer
+    // "3/8" for a block inside a repeat group. Warm-up and cool-down get no
+    // counter at all, and they are excluded from the count for standalone
+    // blocks too, so an 8-round session never reads 1/18.
     function counterText() {
         var b = block();
         if (b == null) { return ""; }
+        if (b[Model.B_TYPE] == Model.TYPE_PREP) { return ""; }
+
         if (b[Model.B_ROUNDS] > 0) {
             return b[Model.B_ROUND].toString() + "/" + b[Model.B_ROUNDS].toString();
         }
-        return (index + 1).toString() + "/" + def.blocks.size().toString();
+
+        // standalone work/rest block: position among the other standalone ones
+        var total = 0;
+        var pos = 0;
+        for (var i = 0; i < def.blocks.size(); i += 1) {
+            var o = def.blocks[i];
+            if (o[Model.B_TYPE] != Model.TYPE_PREP && o[Model.B_ROUNDS] == 0) {
+                total += 1;
+                if (i <= index) { pos = total; }
+            }
+        }
+        if (total < 2) { return ""; }
+        return pos.toString() + "/" + total.toString();
     }
 
     function isRunning()  { return state == ST_RUNNING; }
@@ -99,10 +115,14 @@ class Session {
 
     function start() {
         if (def.isEmpty() || state == ST_DONE) { return; }
-        if (state == ST_READY && def.record) { fitStart(); }
-        else if (fit != null) { fitResume(); }
+        var wasReady = (state == ST_READY);
+        // Resume an open session in preference to opening a second one.
+        if (fit != null) { fitResume(); }
+        else if (wasReady && def.record) { fitStart(); }
         startMs = System.getTimer();
         state = ST_RUNNING;
+        // the opening block announces itself like any other
+        if (wasReady) { announce(); }
     }
 
     function pause() {
@@ -128,6 +148,7 @@ class Session {
         blockElapsed = 0;
         startMs = System.getTimer();
         lastBeepSec = -1;
+        announce();
         fitLap();
     }
 
@@ -151,9 +172,6 @@ class Session {
     }
 
     function advance() {
-        var finished = block();
-        var wasRest = (finished != null) && (finished[Model.B_TYPE] == Model.TYPE_REST);
-
         priorSecs += blockSecs();
         index += 1;
         blockElapsed = 0;
@@ -168,8 +186,17 @@ class Session {
             fitStop();
             return;
         }
-        Alerts.blockEnd(wasRest);
+        announce();
         fitLap();
+    }
+
+    // Pitch is set by the block that is starting: high for work, low for rest
+    // and prep. Combined with the mid countdown beeps, prep -> work reads as a
+    // rise and work -> rest as a fall.
+    function announce() {
+        var b = block();
+        if (b == null) { return; }
+        Alerts.blockStart(b[Model.B_TYPE]);
     }
 
     // -- FIT recording -------------------------------------------------------

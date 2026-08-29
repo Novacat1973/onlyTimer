@@ -21,18 +21,30 @@ Everything is scaled from a 240 px reference by `dc.getWidth()`, so fenix 5 and
 
 | Band | y (240 px) | Content |
 |---|---|---|
-| Clock | 36 | `HH:MM`, follows the device 12/24h setting |
-| Header | 66 | `3/8` plus the block name, one line, in the block colour |
+| Clock | 42 | `HH:MM`, always 24h regardless of the device setting |
+| Header | 66 | round counter plus the block name, one line, in the block colour |
 | Digits | 120 | remaining time, custom font |
 | Total | 174 | session remaining — doubles as the blinking `PAUSED` indicator |
-| Heart rate | 204 | blinking heart plus bpm |
+| Heart rate | 198 | blinking heart plus bpm |
 
-The bands are symmetric about the centre: clock and heart rate at ±84, header
+The bands are symmetric about the centre: clock and heart rate at ±78, header
 and total at ±54.
 
 Rings: session ring blue at r = 114, block ring in the block colour at r = 105,
 both pen 7, leaving 2 px of black between them. Both deplete clockwise from
 twelve o'clock. Usable radius is ~99.5 px, which is what sets the font sizes.
+
+No track is drawn behind either arc — the spent portion is background, because
+a grey remainder is hard to distinguish from the lit portion on a MIP panel in
+poor light.
+
+### Round counter
+
+Prep blocks never show a counter, and they are excluded from the count for
+standalone blocks, so an eight-round Tabata with a warm-up and a cool-down reads
+`1/8` rather than `1/18`. A block inside a repeat group shows its round; a
+standalone work or rest block shows its position among the other standalone
+non-prep blocks, and nothing at all if it is the only one.
 
 ### Simple layout
 
@@ -57,12 +69,24 @@ python3 tools/make_fonts.py /path/to/source resources/fonts
 
 | Resource | Size | Glyphs | Widest string |
 |---|---|---|---|
-| `FontBig` | 80 px | `0-9` | `59` = 130 px |
+| `FontBig` | 64 px | `0-9` | `59` = 104 px |
 | `FontMid` | 50 px | `0-9:` | `59:59` = 184 px |
 
-Under a minute the view uses the native 80 px cut for the two-digit seconds;
-past a minute it drops to the 50 px cut so `MM:SS` clears the rings by 3 px.
-Past an hour it falls back to `FONT_NUMBER_MEDIUM`.
+Under a minute the view uses the 64 px cut for the two-digit seconds; past a
+minute it drops to the 50 px cut so `MM:SS` clears the rings. Past an hour it
+falls back to `FONT_NUMBER_MEDIUM`.
+
+The big cut is 64 px rather than the source font's native 80 px because 80 px
+digits leave only 1 px above and 4 px below against the header and total bands.
+At 64 px those gaps are 9 px and 12 px, against 16 px and 19 px for `MM:SS`.
+Change the scale in `make_fonts.py` if you want a different balance — 0.625
+would make both cuts the same size and drop the adaptive mode entirely.
+
+Both cuts get symmetric side bearings. The source font puts a 55 px glyph at
+`xoffset=-1` inside a 65 px advance, which renders a lone digit 6 px left of
+centre under `TEXT_JUSTIFY_CENTER`; `make_fonts.py` re-centres the ink in its
+own advance, which fixes single-digit strings without changing multi-digit
+widths.
 
 The source font has no colon. `make_fonts.py` synthesises one by stacking two
 mirrored copies of the `.` wedge, which preserves the hatched look. If you can
@@ -97,6 +121,9 @@ Separate several timers with `~` in one paste.
 
 Open `tools/timer-builder.html` in any browser to build the string visually. It
 is a single file with no dependencies, so it works offline or on GitHub Pages.
+Editing a field only updates the model — press **Generate string** to rebuild
+the preview and the output, or just hit Copy, which generates first if there are
+pending edits.
 
 The settings property behaves as an inbox: it is parsed, merged into the stored
 list, then cleared. A timer whose name already exists is replaced rather than
@@ -107,28 +134,41 @@ duplicated, so timers created on the watch survive a phone sync.
 | Button | Action |
 |---|---|
 | START/STOP | start / pause |
-| BACK/LAP | reset while running, exit while paused |
+| BACK/LAP | first press resets, second press exits |
 | UP long | timer list |
 | DOWN / UP | next / previous block |
 
-A reset more than five seconds into a session asks for confirmation — BACK is
-also the LAP button, and a misfire otherwise throws the session away. Exiting
-with a recording in progress prompts save or discard; being killed by the system
-saves. The FIT is written as a generic "Other" activity.
+BACK is a two-press exit. From running, paused or done it winds the timer back
+to the start; only from the start does it leave the app. If a recording is open
+when the reset happens, a save/discard prompt appears first — that is the one
+case where data would otherwise be destroyed with no way back. Being killed by
+the system saves.
+
+Selecting **Start** in the timer menu, or confirming the quick timer, begins
+counting immediately. Both come from a button press that already meant "go". The FIT is written as a generic "Other" activity.
 
 ## Alerts
 
-Three beeps and vibration pulses over the last three seconds, then a longer
-alert at zero: descending when a work block ends, ascending when a rest block
-ends. Blocks shorter than three seconds simply get fewer beeps.
+Three pitches, no swept tones:
 
-Direction comes from the block **type**, not the name — the app cannot know that
-"SPRINT" means work. Set `W`/`R` correctly in the config.
+| Event | Pitch |
+|---|---|
+| last 3 s of any block, one per second | mid |
+| a **work** block starts | high |
+| a **rest** or **prep** block starts | low |
 
-`Attention.ToneProfile` is a fēnix 6X Pro-generation API and fenix 5 will almost
-certainly report it missing, in which case the swept tones degrade to
-`TONE_ALERT_HI` / `TONE_ALERT_LO`. The ToneProfile path stays in the build so
-newer devices get the real thing from the same source.
+So prep → work plays mid, mid, mid, **high** — a rise — and work → rest plays
+mid, mid, mid, **low** — a fall. The opening block announces itself when START
+is first pressed, and skipping with UP/DOWN announces the block you land on.
+Blocks shorter than three seconds simply get fewer countdown beeps.
+
+Pitch comes from the block **type**, not the name — the app cannot know that
+"SPRINT" means work. Set `W`/`R`/`P` correctly in the config.
+
+`Attention.ToneProfile` is a fēnix 6X Pro-generation API that fenix 5 reports
+missing, so the three pitches degrade to `TONE_ALERT_LO` / `TONE_LOUD_BEEP` /
+`TONE_ALERT_HI`. The ToneProfile path stays in the build so newer devices play
+the real frequencies (1500 / 2600 / 4200 Hz) from the same source.
 
 ## Things to verify in the simulator first
 

@@ -5,13 +5,11 @@ using Toybox.Lang;
 
 // fenix 5 mapping:
 //   START/STOP  -> onSelect()        start / pause
-//   BACK/LAP    -> onBack()          reset while running, exit while paused
+//   BACK/LAP    -> onBack()          first press resets, second press exits
 //   UP long     -> onMenu()          timer list
 //   DOWN / UP   -> next / previous block
 
 class TimerDelegate extends WatchUi.BehaviorDelegate {
-
-    const RESET_CONFIRM_MS = 5000;   // below this, a reset is obviously a misfire
 
     function initialize() {
         BehaviorDelegate.initialize();
@@ -28,20 +26,22 @@ class TimerDelegate extends WatchUi.BehaviorDelegate {
         return true;
     }
 
+    // First press winds the timer back to the start, from running, paused or
+    // done. Only once it is sitting at the start does a press leave the app.
     function onBack() {
         var s = app().session;
 
-        if (s.isRunning()) {
-            // Destructive and the button is shared with LAP, so anything past a
-            // few seconds of real work asks first.
-            if (s.elapsedMs() + s.priorSecs * 1000 > RESET_CONFIRM_MS) {
+        if (s.isStarted()) {
+            // The one thing worth interrupting for: a reset would otherwise
+            // throw away a recording with no way to get it back.
+            if (s.isRecording()) {
                 WatchUi.pushView(
-                    new WatchUi.Confirmation("Reset timer?"),
-                    new ResetConfirmDelegate(),
+                    new WatchUi.Confirmation("Save activity?"),
+                    new SaveConfirmDelegate(),
                     WatchUi.SLIDE_UP);
-            } else {
-                Actions.doReset();
+                return true;
             }
+            Actions.doReset();
             return true;
         }
 
@@ -80,29 +80,19 @@ module Actions {
 
     function exitApp() {
         var s = Application.getApp().session;
-        if (s.isRecording()) {
-            WatchUi.pushView(
-                new WatchUi.Confirmation("Save activity?"),
-                new SaveConfirmDelegate(),
-                WatchUi.SLIDE_UP);
-            return;
-        }
+        // A reset always closes the recording first, so this is belt and
+        // braces rather than the normal path.
+        if (s.isRecording()) { s.finish(true); }
         System.exit();
-    }
-}
-
-class ResetConfirmDelegate extends WatchUi.ConfirmationDelegate {
-    function initialize() { ConfirmationDelegate.initialize(); }
-    function onResponse(value) as Lang.Boolean {
-        if (value == WatchUi.CONFIRM_YES) { Actions.doReset(); }
-        return true;
     }
 }
 
 class SaveConfirmDelegate extends WatchUi.ConfirmationDelegate {
     function initialize() { ConfirmationDelegate.initialize(); }
     function onResponse(value) as Lang.Boolean {
+        // Either way the recording is closed out, then the reset proceeds.
         Application.getApp().session.finish(value == WatchUi.CONFIRM_YES);
-        System.exit();   // never returns, so no trailing return here
+        Actions.doReset();
+        return true;
     }
 }

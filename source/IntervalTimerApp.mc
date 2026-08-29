@@ -47,7 +47,8 @@ class IntervalTimerApp extends Application.AppBase {
         Store.setLastIndex(index);
     }
 
-    // Used by the quick timer, where START already means "go".
+    // Used by the quick timer and the menu Start item: in both places the
+    // user already pressed a button that means "go".
     function loadAndStart(index) {
         loadTimer(index);
         session.start();

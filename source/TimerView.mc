@@ -19,14 +19,13 @@ class TimerView extends WatchUi.View {
     const R_INNER_INSET = 15;   // 2 px of black between the rings
     const PEN_INNER     = 7;
 
-    // Symmetric about the centre: clock/HR at +-84, header/total at +-54.
-    const Y_CLOCK   = 36;
+    // Symmetric about the centre: clock/HR at +-78, header/total at +-54.
+    const Y_CLOCK   = 42;
     const Y_HEADER  = 66;
     const Y_DIGITS  = 120;
     const Y_TOTAL   = 174;
-    const Y_HR      = 204;
+    const Y_HR      = 198;
 
-    const COLOR_TRACK   = Graphics.COLOR_DK_GRAY;
     const COLOR_DIM     = Graphics.COLOR_LT_GRAY;
     const COLOR_SESSION = Graphics.COLOR_BLUE;
 
@@ -124,12 +123,12 @@ class TimerView extends WatchUi.View {
         arc(dc, rInner, px(PEN_INNER), accent, session.blockFraction());
     }
 
+    // No track is drawn behind the arc: on a MIP panel in poor light a grey
+    // remainder is hard to tell apart from the lit portion, so the spent part
+    // of each ring is simply background.
     function arc(dc, radius, pen, color, frac) {
-        dc.setPenWidth(pen);
-        dc.setColor(COLOR_TRACK, Graphics.COLOR_TRANSPARENT);
-        dc.drawCircle(cx, cy, radius);
-
         if (frac <= 0.002) { return; }
+        dc.setPenWidth(pen);
         dc.setColor(color, Graphics.COLOR_TRANSPARENT);
         if (frac >= 0.998) {
             dc.drawCircle(cx, cy, radius);
@@ -143,15 +142,11 @@ class TimerView extends WatchUi.View {
     }
 
     function drawClock(dc) {
+        // Always 24h, regardless of the device setting.
         var now = System.getClockTime();
-        var hour = now.hour;
-        if (!System.getDeviceSettings().is24Hour) {
-            hour = hour % 12;
-            if (hour == 0) { hour = 12; }
-        }
         dc.setColor(COLOR_DIM, Graphics.COLOR_TRANSPARENT);
         dc.drawText(cx, px(Y_CLOCK), Graphics.FONT_XTINY,
-            Lang.format("$1$:$2$", [hour, now.min.format("%02d")]),
+            Lang.format("$1$:$2$", [now.hour.format("%02d"), now.min.format("%02d")]),
             Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
     }
 
@@ -173,7 +168,7 @@ class TimerView extends WatchUi.View {
         var wc = dc.getTextWidthInPixels(ctr, Graphics.FONT_XTINY);
         var wn = (name.length() == 0)
             ? 0 : dc.getTextWidthInPixels(name, Graphics.FONT_SMALL);
-        var gap = (wn > 0) ? px(7) : 0;
+        var gap = (wc > 0 && wn > 0) ? px(7) : 0;
         var x = cx - (wc + gap + wn) / 2;
 
         dc.setColor(COLOR_DIM, Graphics.COLOR_TRANSPARENT);

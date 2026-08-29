@@ -1,12 +1,26 @@
 using Toybox.Attention;
 using Toybox.System;
 
-// fenix 5 almost certainly reports `Attention has :ToneProfile == false`, so the
-// ascending / descending end-of-block tones fall back to the fixed TONE_ALERT_HI
-// and TONE_ALERT_LO constants. The ToneProfile path is kept behind the `has`
-// check so a 6X Pro or newer gets the real swept tone from the same build.
+// Three pitches. A block announces itself when it starts -- high for work, low
+// for rest and prep -- and the last three seconds of every block beep at mid
+// pitch. So prep -> work is mid, mid, mid, HIGH (a rise) and work -> rest is
+// mid, mid, mid, LOW (a fall), without needing a swept tone.
+//
+// fenix 5 reports `Attention has :ToneProfile == false`, so the three pitches
+// degrade to the fixed TONE_ALERT_LO / TONE_LOUD_BEEP / TONE_ALERT_HI
+// constants. The ToneProfile path stays behind the `has` check so a newer
+// device plays the real frequencies from the same build.
 
 module Alerts {
+
+    enum {
+        PITCH_LOW  = 0,
+        PITCH_MID  = 1,
+        PITCH_HIGH = 2
+    }
+
+    const FREQ = [1500, 2600, 4200];   // Hz, only used where ToneProfile exists
+    const TONE_MS = 220;
 
     var force = false;   // set per timer: alert even when the device is muted
 
@@ -28,22 +42,22 @@ module Alerts {
         try { Attention.playTone(t); } catch (e) { }
     }
 
-    function sweep(rising) {
+    function pitch(level) {
         if (!tonesAllowed()) { return; }
+
         if (Attention has :ToneProfile) {
-            var p = rising
-                ? [new Attention.ToneProfile(2000, 120),
-                   new Attention.ToneProfile(3000, 120),
-                   new Attention.ToneProfile(4500, 220)]
-                : [new Attention.ToneProfile(4500, 120),
-                   new Attention.ToneProfile(3000, 120),
-                   new Attention.ToneProfile(2000, 220)];
             try {
-                Attention.playTone({:toneProfile => p, :repeatCount => 1});
+                Attention.playTone({
+                    :toneProfile => [new Attention.ToneProfile(FREQ[level], TONE_MS)],
+                    :repeatCount => 1
+                });
                 return;
             } catch (e) { }
         }
-        tone(rising ? Attention.TONE_ALERT_HI : Attention.TONE_ALERT_LO);
+
+        if (level == PITCH_HIGH)     { tone(Attention.TONE_ALERT_HI); }
+        else if (level == PITCH_LOW) { tone(Attention.TONE_ALERT_LO); }
+        else                         { tone(Attention.TONE_LOUD_BEEP); }
     }
 
     function vibe(profile) {
@@ -52,15 +66,16 @@ module Alerts {
         try { Attention.vibrate(profile); } catch (e) { }
     }
 
-    // one beep + pulse per second over the last three seconds
+    // one mid beep + pulse per second over the last three seconds of a block
     function countdown() {
-        tone(Attention.TONE_LOUD_BEEP);
+        pitch(PITCH_MID);
         vibe([new Attention.VibeProfile(50, 150)]);
     }
 
-    // zero: a longer "ring", direction set by the block that just finished
-    function blockEnd(wasRest) {
-        sweep(wasRest);                 // rest ends -> ascending, work ends -> descending
+    // fired as a block begins; the pitch is what makes the transition read as
+    // a rise or a fall
+    function blockStart(type) {
+        pitch(type == Model.TYPE_WORK ? PITCH_HIGH : PITCH_LOW);
         vibe([new Attention.VibeProfile(100, 350),
               new Attention.VibeProfile(0, 120),
               new Attention.VibeProfile(100, 350)]);

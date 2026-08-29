@@ -60,7 +60,7 @@ class ActionMenuDelegate extends WatchUi.Menu2InputDelegate {
 
     function onSelect(item) {
         if (item.getId() == :start) {
-            Application.getApp().loadTimer(index);
+            Application.getApp().loadAndStart(index);
             Menus.popToTimer(2);
             return;
         }

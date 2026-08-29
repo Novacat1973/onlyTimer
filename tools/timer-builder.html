@@ -30,7 +30,7 @@ button.icon{padding:4px 9px;font-size:13px;color:var(--dim)}
 .item .head{display:flex;gap:8px;align-items:center;margin-bottom:8px}
 .item .head .grow{flex:1;font-size:13px;color:var(--dim)}
 .blk{display:flex;gap:6px;align-items:center;margin-bottom:6px;flex-wrap:wrap}
-.blk input[type=text]{flex:1;min-width:110px}
+.blk input[type=text]{flex:1;min-width:110px;text-transform:uppercase}
 .sw{width:24px;height:24px;border-radius:5px;border:2px solid transparent;cursor:pointer;padding:0}
 .sw.on{border-color:#fff}
 .swatches{display:flex;gap:4px}
@@ -40,6 +40,7 @@ textarea{width:100%;height:88px;background:#0f0f0b;color:var(--acc);border:1px s
      border-radius:6px;padding:10px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
 .count{font-size:12px;color:var(--dim);margin-top:6px}
 .count.over{color:#e05a4a}
+.stale{font-size:13px;color:var(--acc);margin:-8px 0 14px;min-height:20px}
 .steps{font-size:13px;color:var(--dim);margin-top:8px}
 .steps li{margin-bottom:3px}
 </style>
@@ -51,11 +52,11 @@ textarea{width:100%;height:88px;background:#0f0f0b;color:var(--acc);border:1px s
 
 <div class="panel">
   <label for="tname">Timer name</label>
-  <input type="text" id="tname" maxlength="10" value="TABATA" oninput="render()">
+  <input type="text" id="tname" maxlength="10" value="TABATA">
   <div class="flags">
-    <label><input type="checkbox" id="f_a" checked onchange="render()"> Record FIT activity</label>
-    <label><input type="checkbox" id="f_h" checked onchange="render()"> Show heart rate</label>
-    <label><input type="checkbox" id="f_o" onchange="render()"> Ignore mute</label>
+    <label><input type="checkbox" id="f_a" checked> Record FIT activity</label>
+    <label><input type="checkbox" id="f_h" checked> Show heart rate</label>
+    <label><input type="checkbox" id="f_o"> Ignore mute</label>
   </div>
 </div>
 
@@ -64,7 +65,10 @@ textarea{width:100%;height:88px;background:#0f0f0b;color:var(--acc);border:1px s
 <div class="row" style="margin-bottom:18px">
   <button onclick="addBlock()">+ Block</button>
   <button onclick="addGroup()">+ Repeat group</button>
+  <span style="flex:1"></span>
+  <button class="primary" onclick="generate()">Generate string</button>
 </div>
+<div class="stale" id="stale"></div>
 
 <div class="panel">
   <label>Expanded sequence</label>
@@ -76,7 +80,8 @@ textarea{width:100%;height:88px;background:#0f0f0b;color:var(--acc);border:1px s
   <textarea id="out" readonly></textarea>
   <div class="count" id="count"></div>
   <div class="row" style="margin-top:10px">
-    <button class="primary" onclick="copyOut()">Copy</button>
+    <button class="primary" onclick="generate()">Generate string</button>
+    <button onclick="copyOut()">Copy</button>
     <span id="copied" style="color:var(--acc);font-size:13px"></span>
   </div>
   <ol class="steps">
@@ -103,26 +108,58 @@ var items = [
 function el(tag, cls, html){var e=document.createElement(tag); if(cls)e.className=cls;
   if(html!=null)e.innerHTML=html; return e;}
 
-function blockRow(b, onChange, onRemove){
+// Editing a field must never rebuild the DOM -- that is what was stealing focus
+// mid-word. Field handlers write to the model and mark the output stale;
+// only structural changes (add, remove, reorder) re-render the list.
+var dirty = true;
+
+function markDirty(){
+  dirty = true;
+  document.getElementById("stale").textContent =
+    "\u25cf unsaved edits \u2014 press Generate string";
+}
+
+function generate(){
+  dirty = false;
+  document.getElementById("stale").textContent = "";
+  renderPreview();
+  renderOutput();
+}
+
+function intVal(input, min, fallback){
+  var v = parseInt(input.value, 10);
+  if (isNaN(v) || v < min) { return fallback; }
+  return v;
+}
+
+function blockRow(b, onRemove){
   var row = el("div","blk");
+
   var sel = el("select");
   TYPES.forEach(function(t){
     var o=el("option",null,t[1]); o.value=t[0]; if(t[0]===b.type)o.selected=true; sel.appendChild(o);
   });
   sel.style.width="88px";
-  sel.onchange=function(){b.type=sel.value; onChange();};
+  sel.onchange=function(){b.type=sel.value; markDirty();};
 
+  // stored raw, upper-cased at generate time; the field only *looks* uppercase
+  // via CSS, so the caret is never repositioned
   var name = el("input"); name.type="text"; name.maxLength=10; name.value=b.name;
-  name.oninput=function(){b.name=name.value.toUpperCase().slice(0,10); onChange();};
+  name.oninput=function(){b.name=name.value; markDirty();};
 
   var secs = el("input"); secs.type="number"; secs.min=1; secs.max=5999; secs.value=b.secs;
-  secs.oninput=function(){b.secs=Math.max(1,parseInt(secs.value||1,10)); onChange();};
+  secs.oninput=function(){b.secs=intVal(secs,1,1); markDirty();};
 
   var sw = el("div","swatches");
   PALETTE.forEach(function(c,i){
     var s=el("button","sw"+(i===b.color?" on":"")); s.style.background=c;
     s.title="colour "+i;
-    s.onclick=function(){b.color=i; onChange();};
+    s.onclick=function(){
+      b.color=i;
+      var all=sw.childNodes;
+      for(var k=0;k<all.length;k++){all[k].className="sw"+(k===i?" on":"");}
+      markDirty();
+    };
     sw.appendChild(s);
   });
 
@@ -144,42 +181,51 @@ function render(){
     if(it.kind==="group"){
       head.appendChild(el("span",null,"Repeat"));
       var n = el("input"); n.type="number"; n.min=1; n.max=99; n.value=it.rounds; n.style.width="64px";
-      n.oninput=function(){it.rounds=Math.max(1,parseInt(n.value||1,10)); render();};
+      var lbl = el("span","grow","rounds &times; "+it.blocks.length+" block(s)");
+      n.oninput=function(){
+        it.rounds=intVal(n,1,1);
+        lbl.innerHTML="rounds &times; "+it.blocks.length+" block(s)";
+        markDirty();
+      };
       head.appendChild(n);
-      head.appendChild(el("span","grow","rounds &times; "+it.blocks.length+" block(s)"));
+      head.appendChild(lbl);
     } else {
       head.appendChild(el("span","grow","Single block"));
     }
 
     var up = el("button","icon","\u2191");
-    up.onclick=function(){if(idx>0){items.splice(idx-1,0,items.splice(idx,1)[0]); render();}};
+    up.onclick=function(){if(idx>0){items.splice(idx-1,0,items.splice(idx,1)[0]); render(); markDirty();}};
     var dn = el("button","icon","\u2193");
-    dn.onclick=function(){if(idx<items.length-1){items.splice(idx+1,0,items.splice(idx,1)[0]); render();}};
+    dn.onclick=function(){if(idx<items.length-1){items.splice(idx+1,0,items.splice(idx,1)[0]); render(); markDirty();}};
     var rm = el("button","icon","\u2715");
-    rm.onclick=function(){items.splice(idx,1); render();};
+    rm.onclick=function(){items.splice(idx,1); render(); markDirty();};
     [up,dn,rm].forEach(function(n){head.appendChild(n);});
     card.appendChild(head);
 
     if(it.kind==="group"){
       it.blocks.forEach(function(b,bi){
-        card.appendChild(blockRow(b, render, function(){it.blocks.splice(bi,1); render();}));
+        card.appendChild(blockRow(b, function(){it.blocks.splice(bi,1); render(); markDirty();}));
       });
       var add = el("button",null,"+ block in group");
-      add.onclick=function(){it.blocks.push({type:"W",name:"WORK",secs:30,color:4}); render();};
+      add.onclick=function(){
+        it.blocks.push({type:"W",name:"WORK",secs:30,color:4}); render(); markDirty();
+      };
       card.appendChild(add);
     } else {
-      card.appendChild(blockRow(it, render, function(){items.splice(idx,1); render();}));
+      card.appendChild(blockRow(it, function(){items.splice(idx,1); render(); markDirty();}));
     }
     host.appendChild(card);
   });
-
-  renderPreview();
-  renderOutput();
 }
 
-function addBlock(){items.push({kind:"block",type:"W",name:"WORK",secs:60,color:4}); render();}
-function addGroup(){items.push({kind:"group",rounds:4,
-  blocks:[{type:"W",name:"WORK",secs:40,color:3},{type:"R",name:"REST",secs:20,color:1}]}); render();}
+function addBlock(){
+  items.push({kind:"block",type:"W",name:"WORK",secs:60,color:4}); render(); markDirty();
+}
+function addGroup(){
+  items.push({kind:"group",rounds:4,
+    blocks:[{type:"W",name:"WORK",secs:40,color:3},{type:"R",name:"REST",secs:20,color:1}]});
+  render(); markDirty();
+}
 
 function expand(){
   var out=[];
@@ -200,7 +246,8 @@ function renderPreview(){
   host.innerHTML="";
   seq.forEach(function(e){
     total+=e.b.secs;
-    var c=el("span","chip", (e.b.name||"?")+" "+mmss(e.b.secs)+(e.n?" &middot; "+e.r+"/"+e.n:""));
+    var nm=(e.b.name||"?").toUpperCase();
+    var c=el("span","chip", nm+" "+mmss(e.b.secs)+(e.n?" &middot; "+e.r+"/"+e.n:""));
     c.style.background=PALETTE[e.b.color];
     host.appendChild(c);
   });
@@ -214,7 +261,8 @@ function buildString(){
   if(document.getElementById("f_h").checked)flags+="h";
   if(document.getElementById("f_o").checked)flags+="o";
 
-  var name=(document.getElementById("tname").value||"TIMER").toUpperCase().slice(0,10);
+  var name=(document.getElementById("tname").value||"TIMER")
+             .toUpperCase().replace(/[|;:\[\]~*]/g,"").slice(0,10);
   var parts=items.map(function(it){
     if(it.kind==="group"){
       return it.rounds+"*["+it.blocks.map(fmtBlock).join(";")+"]";
@@ -238,6 +286,7 @@ function renderOutput(){
 }
 
 function copyOut(){
+  if(dirty){ generate(); }
   var t=document.getElementById("out");
   t.select(); t.setSelectionRange(0,99999);
   try{document.execCommand("copy");}catch(e){}
@@ -248,6 +297,7 @@ function copyOut(){
 }
 
 render();
+generate();
 </script>
 </body>
 </html>
