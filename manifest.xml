@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
-    <iq:application id="bbb26fab48394431abf0f8c10bff3d13" type="watch-app" name="@Strings.AppName" entry="IntervalTimerApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.0.0">
+    <iq:application id="15b546ef-6717-43fb-bfad-27d3b5328056" type="watch-app" name="@Strings.AppName" entry="IntervalTimerApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.0.0">
         <iq:products>
             <iq:product id="fenix5"/>
             <iq:product id="fenix5plus"/>
@@ -16,7 +16,6 @@
             <iq:product id="fenix7"/>
             <iq:product id="fenix7s"/>
             <iq:product id="fenix7spro"/>
-            <iq:product id="fenix7system6preview"/>
             <iq:product id="fenix7x"/>
             <iq:product id="fenix7xpro"/>
             <iq:product id="fenix7xpronowifi"/>
