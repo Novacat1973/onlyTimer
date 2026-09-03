@@ -7,6 +7,7 @@ using Toybox.Lang;
 //   <name>|<flags>|<item>;<item>;...
 //
 //   flags : a = record FIT activity, h = show heart rate,
+//           t = show temperature,
 //           o = alert even when device tones/vibe are muted
 //   item  : <block>                        a single block
 //         | <n>*[<block>;<block>;...]      a repeat group, n rounds
@@ -117,6 +118,7 @@ module Model {
         var name;
         var record;     // record a FIT activity
         var showHr;
+        var showTemp;
         var forceAlert; // alert even when the device is muted
         var blocks as Lang.Array<Lang.Array>;   // repeat groups already expanded
         var totalSecs;
@@ -125,6 +127,7 @@ module Model {
             name = "TIMER";
             record = false;
             showHr = false;
+            showTemp = false;
             forceAlert = false;
             blocks = [];
             totalSecs = 0;
@@ -140,6 +143,7 @@ module Model {
             var flags = parts[1];
             record = contains(flags, "a");
             showHr = contains(flags, "h");
+            showTemp = contains(flags, "t");
             forceAlert = contains(flags, "o");
 
             expand(parts[2]);
@@ -220,18 +224,60 @@ module Model {
         // One block means the counter reads 1/1 and the session total equals
         // the block total — both redundant, so the view drops them.
         function isSimple() as Lang.Boolean { return blocks.size() <= 1; }
+    }
 
-        // "8x(20/10) 12:30" — what the menu shows under the timer name.
-        function summary() {
-            var rounds = 0;
-            for (var i = 0; i < blocks.size(); i += 1) {
-                if (blocks[i][B_ROUNDS] > rounds) { rounds = blocks[i][B_ROUNDS]; }
+    // "300/8[20/10]/180" -- the shape of a timer at a glance. Read off the raw
+    // config string rather than the expanded block list, because expansion is
+    // exactly what discards the structure this needs. Also means the menu can
+    // label a list of timers without building a Def for each one.
+    function summarize(line as Lang.String) as Lang.String {
+        var parts = split(line, "|");
+        if (parts.size() < 3) { return ""; }
+
+        var body = parts[2];
+        var out = "";
+        var i = 0;
+        var len = body.length();
+
+        while (i < len) {
+            var open = indexOf(body, "[", i);
+            var star = (open == null) ? null : indexOf(body, "*", i);
+
+            if (open == null || star == null || star > open) {
+                return addSecs(out, body.substring(i, len));
             }
-            var head = (rounds > 0)
-                ? rounds.toString() + "x rounds  "
-                : blocks.size().toString() + " blocks  ";
-            return head + fmtClock(totalSecs);
+
+            var d = star;
+            while (d > i && body.substring(d - 1, d).toNumber() != null) {
+                d -= 1;
+            }
+            out = addSecs(out, body.substring(i, d));
+
+            var close = indexOf(body, "]", open);
+            if (close == null) { close = len; }
+
+            var inner = addSecs("", body.substring(open + 1, close));
+            out = slash(out, toInt(body.substring(d, star), 1).toString() +
+                             "[" + inner + "]");
+            i = close + 1;
         }
+        return out;
+    }
+
+    function slash(acc as Lang.String, part as Lang.String) as Lang.String {
+        return (acc.length() == 0) ? part : acc + "/" + part;
+    }
+
+    function addSecs(acc as Lang.String, chunk as Lang.String) as Lang.String {
+        var items = split(chunk, ";");
+        for (var k = 0; k < items.size(); k += 1) {
+            var f = split(items[k], ":");
+            if (f.size() < 3) { continue; }
+            var secs = toInt(f[2], 0);
+            if (secs < 1) { continue; }
+            acc = slash(acc, secs.toString());
+        }
+        return acc;
     }
 
     // mm:ss, or h:mm:ss past an hour

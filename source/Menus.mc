@@ -9,16 +9,17 @@ module Menus {
 
         var arr = Store.list();
         for (var i = 0; i < arr.size(); i += 1) {
-            var def = Model.build(arr[i]);
-            menu.addItem(new WatchUi.MenuItem(def.name, def.summary(), i, {}));
+            menu.addItem(new WatchUi.MenuItem(
+                Model.clip(Store.nameOf(arr[i])),
+                Model.summarize(arr[i]), i, {}));
         }
         return menu;
     }
 
     function buildActions(index) {
-        var def = Model.build(Store.at(index));
-        var menu = new WatchUi.Menu2({:title => def.name});
-        menu.addItem(new WatchUi.MenuItem("Start", def.summary(), :start, {}));
+        var line = Store.at(index);
+        var menu = new WatchUi.Menu2({:title => Model.clip(Store.nameOf(line))});
+        menu.addItem(new WatchUi.MenuItem("Start", Model.summarize(line), :start, {}));
         menu.addItem(new WatchUi.MenuItem("Delete", null, :delete, {}));
         return menu;
     }

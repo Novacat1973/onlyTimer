@@ -14,7 +14,7 @@ module Store {
     <init> {
 [ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\Store.mc" 17 10 ]
         %tmp.1 = newa 2;
-        %tmp.2 = "TABATA|ah|P:WARM UP:300:6;8*[W:WORK:20:3;R:REST:10:1];P:COOL:180:5";
+        %tmp.2 = "TABATA|aht|P:WARM UP:300:6;8*[W:WORK:20:3;R:REST:10:1];P:COOL:180:5";
         %tmp.3 = dup %tmp.1;
         %tmp.4 = aputv %tmp.3 0 %tmp.2;
         %tmp.5 = "EMOM 10|a|10*[W:WORK:60:4]";

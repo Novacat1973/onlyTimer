@@ -24,6 +24,10 @@ module Quick {
 
 class QuickTimerView extends WatchUi.View {
 
+    // Hint sits 29 px below the digits, matching the 29 px above them.
+    const Y_LABEL = 56;
+    const Y_HINT  = 184;
+
     var font;
     var w, h, cx, cy, scale;
 
@@ -54,7 +58,7 @@ class QuickTimerView extends WatchUi.View {
         dc.clear();
 
         dc.setColor(Graphics.COLOR_LT_GRAY, Graphics.COLOR_TRANSPARENT);
-        dc.drawText(cx, px(56), Graphics.FONT_XTINY, "QUICK TIMER",
+        dc.drawText(cx, px(Y_LABEL), Graphics.FONT_XTINY, "QUICK TIMER",
             Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
 
         var text = Lang.format("$1$:$2$", [Quick.mins.format("%02d"), Quick.secs.format("%02d")]);
@@ -75,8 +79,8 @@ class QuickTimerView extends WatchUi.View {
         dc.drawLine(x1, y, x2, y);
 
         dc.setColor(Graphics.COLOR_LT_GRAY, Graphics.COLOR_TRANSPARENT);
-        dc.drawText(cx, h - px(34), Graphics.FONT_XTINY,
-            (Quick.field == 0) ? "START = seconds" : "START = go",
+        dc.drawText(cx, px(Y_HINT), Graphics.FONT_XTINY,
+            (Quick.field == 0) ? "START = SECONDS" : "START = GO",
             Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
     }
 

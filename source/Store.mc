@@ -15,7 +15,7 @@ module Store {
     const KEY_LAST   = "l";
 
     const DEFAULT_TIMERS as Lang.Array<Lang.String> = [
-        "TABATA|ah|P:WARM UP:300:6;8*[W:WORK:20:3;R:REST:10:1];P:COOL:180:5",
+        "TABATA|aht|P:WARM UP:300:6;8*[W:WORK:20:3;R:REST:10:1];P:COOL:180:5",
         "EMOM 10|a|10*[W:WORK:60:4]"
     ];
 
