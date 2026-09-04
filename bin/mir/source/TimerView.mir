@@ -503,23 +503,12 @@ C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_106_8_106_67_if_end:
         symbol [ simple %tmp.53 116 22 28 ];
         invoke %tmp.50 %tmp.51(%tmp.52, %tmp.53);
 [ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 117 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_117_8_117_40_if_stmt:
-        %tmp.54 = lgetv %simple.3;
-        symbol [ simple %tmp.54 117 13 19 ];
-        %tmp.55 = not %tmp.54;
-        bf %tmp.55 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_117_8_117_40_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_117_8_117_40_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_117_21_117_40_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 117 23 ]
-        %tmp.56 = self;
-        symbol [ drawSensors %tmp.57 117 23 34 ];
-        %tmp.57 = getv function %tmp.56 :drawSensors;
-        %tmp.58 = lgetv %dc;
-        symbol [ dc %tmp.58 117 35 37 ];
-        invoke %tmp.56 %tmp.57(%tmp.58);
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_117_21_117_40_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_117_8_117_40_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_117_8_117_40_if_end:
+        %tmp.54 = self;
+        symbol [ drawSensors %tmp.55 117 8 19 ];
+        %tmp.55 = getv function %tmp.54 :drawSensors;
+        %tmp.56 = lgetv %dc;
+        symbol [ dc %tmp.56 117 20 22 ];
+        invoke %tmp.54 %tmp.55(%tmp.56);
 C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_100_26_118_4_stop:
     }
     [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 120; @symbol_functiondef = [drawRings,120,13,22]; @symbol_param<0> = [dc,120,23,25]; @symbol_param<1> = [accent,120,27,33]; @symbol_param<2> = [simple,120,35,41]; ]
@@ -1482,821 +1471,821 @@ C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_222_8_234_8_if_end:
         invoke %tmp.42 %tmp.43(%tmp.45, %tmp.50, %tmp.52, %tmp.53, %tmp.58);
 C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_218_35_239_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 244; @symbol_functiondef = [drawSensors,244,13,24]; @symbol_param<0> = [dc,244,25,27]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 242; @symbol_functiondef = [drawSensors,242,13,24]; @symbol_param<0> = [dc,242,25,27]; ]
     function drawSensors(dc) {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 245 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 243 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %y.1 = local;
-        symbol [ y %y.1 245 12 13 ];
+        symbol [ y %y.1 243 12 13 ];
         %tmp.1 = self;
-        symbol [ px %tmp.2 245 16 18 ];
+        symbol [ px %tmp.2 243 16 18 ];
         %tmp.2 = getv function %tmp.1 :px;
-        symbol [ Y_SENSORS %tmp.4 245 19 28 ];
+        symbol [ Y_SENSORS %tmp.4 243 19 28 ];
         %tmp.4 = getv ? :Y_SENSORS;
         %tmp.5 = invoke %tmp.1 %tmp.2(%tmp.4);
         lputv %y.1 %tmp.5;
-        symbol [ y %y.1 245 12 13 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 246 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+        symbol [ y %y.1 243 12 13 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 244 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %bpm.2 = local;
-        symbol [ bpm %bpm.2 246 12 15 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_begin:
-        symbol [ session %tmp.7 246 18 25 ];
+        symbol [ bpm %bpm.2 244 12 15 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_begin:
+        symbol [ session %tmp.7 244 18 25 ];
         %tmp.7 = getv ? :session;
-        symbol [ def %tmp.8 246 26 29 ];
+        symbol [ def %tmp.8 244 26 29 ];
         %tmp.8 = getv %tmp.7 :def;
-        symbol [ showHr %tmp.9 246 30 36 ];
+        symbol [ showHr %tmp.9 244 30 36 ];
         %tmp.9 = getv %tmp.8 :showHr;
-        bf %tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_true:
+        bf %tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_true:
         %tmp.10 = self;
-        symbol [ currentHr %tmp.11 246 39 48 ];
+        symbol [ currentHr %tmp.11 244 39 48 ];
         %tmp.11 = getv function %tmp.10 :currentHr;
         %tmp.12 = invoke %tmp.10 %tmp.11();
         push %tmp.12;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_else_false:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_else_false:
         %tmp.13 = null;
         push %tmp.13;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_end:
-        %tmp.14 = phi [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_begin] [%tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_true] [%tmp.13 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_else_false] [%tmp.14 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_246_18_246_53_end];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_end:
+        %tmp.14 = phi [%tmp.9 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_begin] [%tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_true] [%tmp.13 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_else_false] [%tmp.14 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_18_244_53_end];
         lputv %bpm.2 %tmp.14;
-        symbol [ bpm %bpm.2 246 12 15 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 247 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+        symbol [ bpm %bpm.2 244 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 245 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %temp.3 = local;
-        symbol [ temp %temp.3 247 12 16 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_begin:
-        symbol [ session %tmp.16 247 19 26 ];
+        symbol [ temp %temp.3 245 12 16 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_begin:
+        symbol [ session %tmp.16 245 19 26 ];
         %tmp.16 = getv ? :session;
-        symbol [ def %tmp.17 247 27 30 ];
+        symbol [ def %tmp.17 245 27 30 ];
         %tmp.17 = getv %tmp.16 :def;
-        symbol [ showTemp %tmp.18 247 31 39 ];
+        symbol [ showTemp %tmp.18 245 31 39 ];
         %tmp.18 = getv %tmp.17 :showTemp;
-        bf %tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_true:
+        bf %tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_true:
         %tmp.19 = self;
-        symbol [ currentTemp %tmp.20 247 42 53 ];
+        symbol [ currentTemp %tmp.20 245 42 53 ];
         %tmp.20 = getv function %tmp.19 :currentTemp;
         %tmp.21 = invoke %tmp.19 %tmp.20();
         push %tmp.21;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_else_false:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_else_false:
         %tmp.22 = null;
         push %tmp.22;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_end:
-        %tmp.23 = phi [%tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_begin] [%tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_true] [%tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_else_false] [%tmp.23 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_247_19_247_58_end];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_end:
+        %tmp.23 = phi [%tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_begin] [%tmp.21 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_true] [%tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_else_false] [%tmp.23 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_245_19_245_58_end];
         lputv %temp.3 %tmp.23;
-        symbol [ temp %temp.3 247 12 16 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 249 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+        symbol [ temp %temp.3 245 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 247 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %heartW.4 = local;
-        symbol [ heartW %heartW.4 249 12 18 ];
+        symbol [ heartW %heartW.4 247 12 18 ];
         %tmp.24 = self;
-        symbol [ px %tmp.25 249 21 23 ];
+        symbol [ px %tmp.25 247 21 23 ];
         %tmp.25 = getv function %tmp.24 :px;
         %tmp.26 = 15;
         %tmp.27 = invoke %tmp.24 %tmp.25(%tmp.26);
         lputv %heartW.4 %tmp.27;
-        symbol [ heartW %heartW.4 249 12 18 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 250 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+        symbol [ heartW %heartW.4 247 12 18 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 248 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %thermoW.5 = local;
-        symbol [ thermoW %thermoW.5 250 12 19 ];
+        symbol [ thermoW %thermoW.5 248 12 19 ];
         %tmp.28 = self;
-        symbol [ px %tmp.29 250 22 24 ];
+        symbol [ px %tmp.29 248 22 24 ];
         %tmp.29 = getv function %tmp.28 :px;
         %tmp.30 = 11;
         %tmp.31 = invoke %tmp.28 %tmp.29(%tmp.30);
         lputv %thermoW.5 %tmp.31;
-        symbol [ thermoW %thermoW.5 250 12 19 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 251 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+        symbol [ thermoW %thermoW.5 248 12 19 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 249 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %bpmLabel.6 = local;
-        symbol [ bpmLabel %bpmLabel.6 251 12 20 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_begin:
+        symbol [ bpmLabel %bpmLabel.6 249 12 20 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_begin:
         %tmp.32 = lgetv %bpm.2;
-        symbol [ bpm %tmp.32 251 24 27 ];
+        symbol [ bpm %tmp.32 249 24 27 ];
         %tmp.33 = null;
         %tmp.34 = eq %tmp.32 %tmp.33;
-        bf %tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_true:
+        bf %tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_true:
         %tmp.35 = null;
         push %tmp.35;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_else_false:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_else_false:
         %tmp.36 = lgetv %bpm.2;
-        symbol [ bpm %tmp.36 251 46 49 ];
+        symbol [ bpm %tmp.36 249 46 49 ];
         %tmp.37 = as %tmp.36 { (!Null) };
-        symbol [ toString %tmp.38 251 50 58 ];
+        symbol [ toString %tmp.38 249 50 58 ];
         %tmp.38 = getv function %tmp.37 :toString;
         %tmp.39 = invoke %tmp.37 %tmp.38();
         push %tmp.39;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_end:
-        %tmp.40 = phi [%tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_begin] [%tmp.35 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_true] [%tmp.39 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_else_false] [%tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_251_23_251_59_end];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_end:
+        %tmp.40 = phi [%tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_begin] [%tmp.35 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_true] [%tmp.39 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_else_false] [%tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_249_23_249_59_end];
         lputv %bpmLabel.6 %tmp.40;
-        symbol [ bpmLabel %bpmLabel.6 251 12 20 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 253 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+        symbol [ bpmLabel %bpmLabel.6 249 12 20 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 251 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %hrBlock.7 = local;
-        symbol [ hrBlock %hrBlock.7 253 12 19 ];
+        symbol [ hrBlock %hrBlock.7 251 12 19 ];
         %tmp.41 = 0;
         lputv %hrBlock.7 %tmp.41;
-        symbol [ hrBlock %hrBlock.7 253 12 19 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 254 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_254_8_256_8_if_stmt:
+        symbol [ hrBlock %hrBlock.7 251 12 19 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 252 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_252_8_254_8_if_stmt:
         %tmp.42 = lgetv %bpmLabel.6;
-        symbol [ bpmLabel %tmp.42 254 12 20 ];
+        symbol [ bpmLabel %tmp.42 252 12 20 ];
         %tmp.43 = null;
         %tmp.44 = ne %tmp.42 %tmp.43;
-        bf %tmp.44 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_254_8_256_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_254_8_256_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_254_30_256_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 255 12 ]
+        bf %tmp.44 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_252_8_254_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_252_8_254_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_252_30_254_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 253 12 ]
         %tmp.45 = lgetv %heartW.4;
-        symbol [ heartW %tmp.45 255 22 28 ];
+        symbol [ heartW %tmp.45 253 22 28 ];
         %tmp.46 = self;
-        symbol [ px %tmp.47 255 31 33 ];
+        symbol [ px %tmp.47 253 31 33 ];
         %tmp.47 = getv function %tmp.46 :px;
         %tmp.48 = 5;
         %tmp.49 = invoke %tmp.46 %tmp.47(%tmp.48);
         %tmp.50 = add %tmp.45 %tmp.49;
         %tmp.51 = lgetv %dc;
-        symbol [ dc %tmp.51 255 39 41 ];
-        symbol [ getTextWidthInPixels %tmp.52 255 42 62 ];
+        symbol [ dc %tmp.51 253 39 41 ];
+        symbol [ getTextWidthInPixels %tmp.52 253 42 62 ];
         %tmp.52 = getv function %tmp.51 :getTextWidthInPixels;
         %tmp.53 = lgetv %bpmLabel.6;
-        symbol [ bpmLabel %tmp.53 255 63 71 ];
+        symbol [ bpmLabel %tmp.53 253 63 71 ];
         %tmp.54 = as %tmp.53 { (!Null) };
-        symbol [ Graphics %tmp.55 255 73 81 ];
+        symbol [ Graphics %tmp.55 253 73 81 ];
         %tmp.55 = getm $.Toybox.Graphics;
-        symbol [ FONT_XTINY %tmp.56 255 82 92 ];
+        symbol [ FONT_XTINY %tmp.56 253 82 92 ];
         %tmp.56 = getv %tmp.55 :FONT_XTINY;
         %tmp.57 = invoke %tmp.51 %tmp.52(%tmp.54, %tmp.56);
         %tmp.58 = add %tmp.50 %tmp.57;
         lputv %hrBlock.7 %tmp.58;
-        symbol [ hrBlock %hrBlock.7 255 12 19 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_254_30_256_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_254_8_256_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_254_8_256_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 257 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+        symbol [ hrBlock %hrBlock.7 253 12 19 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_252_30_254_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_252_8_254_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_252_8_254_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 255 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %tBlock.8 = local;
-        symbol [ tBlock %tBlock.8 257 12 18 ];
+        symbol [ tBlock %tBlock.8 255 12 18 ];
         %tmp.59 = 0;
         lputv %tBlock.8 %tmp.59;
-        symbol [ tBlock %tBlock.8 257 12 18 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 258 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_258_8_260_8_if_stmt:
+        symbol [ tBlock %tBlock.8 255 12 18 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 256 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_256_8_258_8_if_stmt:
         %tmp.60 = lgetv %temp.3;
-        symbol [ temp %tmp.60 258 12 16 ];
+        symbol [ temp %tmp.60 256 12 16 ];
         %tmp.61 = null;
         %tmp.62 = ne %tmp.60 %tmp.61;
-        bf %tmp.62 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_258_8_260_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_258_8_260_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_258_26_260_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 259 12 ]
+        bf %tmp.62 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_256_8_258_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_256_8_258_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_256_26_258_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 257 12 ]
         %tmp.63 = lgetv %thermoW.5;
-        symbol [ thermoW %tmp.63 259 21 28 ];
+        symbol [ thermoW %tmp.63 257 21 28 ];
         %tmp.64 = self;
-        symbol [ px %tmp.65 259 31 33 ];
+        symbol [ px %tmp.65 257 31 33 ];
         %tmp.65 = getv function %tmp.64 :px;
         %tmp.66 = 4;
         %tmp.67 = invoke %tmp.64 %tmp.65(%tmp.66);
         %tmp.68 = add %tmp.63 %tmp.67;
         %tmp.69 = lgetv %dc;
-        symbol [ dc %tmp.69 259 39 41 ];
-        symbol [ getTextWidthInPixels %tmp.70 259 42 62 ];
+        symbol [ dc %tmp.69 257 39 41 ];
+        symbol [ getTextWidthInPixels %tmp.70 257 42 62 ];
         %tmp.70 = getv function %tmp.69 :getTextWidthInPixels;
         %tmp.71 = lgetv %temp.3;
-        symbol [ temp %tmp.71 259 63 67 ];
+        symbol [ temp %tmp.71 257 63 67 ];
         %tmp.72 = as %tmp.71 { (!Null) };
-        symbol [ Graphics %tmp.73 259 69 77 ];
+        symbol [ Graphics %tmp.73 257 69 77 ];
         %tmp.73 = getm $.Toybox.Graphics;
-        symbol [ FONT_XTINY %tmp.74 259 78 88 ];
+        symbol [ FONT_XTINY %tmp.74 257 78 88 ];
         %tmp.74 = getv %tmp.73 :FONT_XTINY;
         %tmp.75 = invoke %tmp.69 %tmp.70(%tmp.72, %tmp.74);
         %tmp.76 = add %tmp.68 %tmp.75;
         lputv %tBlock.8 %tmp.76;
-        symbol [ tBlock %tBlock.8 259 12 18 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_258_26_260_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_258_8_260_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_258_8_260_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 261 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_8_261_51_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_12_261_38_begin:
+        symbol [ tBlock %tBlock.8 257 12 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_256_26_258_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_256_8_258_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_256_8_258_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 259 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_8_259_51_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_12_259_38_begin:
         %tmp.77 = lgetv %hrBlock.7;
-        symbol [ hrBlock %tmp.77 261 12 19 ];
+        symbol [ hrBlock %tmp.77 259 12 19 ];
         %tmp.78 = 0;
         %tmp.79 = eq %tmp.77 %tmp.78;
-        bf %tmp.79 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_8_261_51_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_28_261_38_true:
+        bf %tmp.79 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_8_259_51_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_28_259_38_true:
         %tmp.80 = lgetv %tBlock.8;
-        symbol [ tBlock %tmp.80 261 28 34 ];
+        symbol [ tBlock %tmp.80 259 28 34 ];
         %tmp.81 = 0;
         %tmp.82 = eq %tmp.80 %tmp.81;
         push %tmp.82;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_28_261_38_end:
-        %tmp.83 = phi [%tmp.79 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_12_261_38_begin] [%tmp.82 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_28_261_38_true] [%tmp.83 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_28_261_38_end];
-        bf %tmp.83 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_8_261_51_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_8_261_51_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_41_261_51_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 261 43 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_28_259_38_end:
+        %tmp.83 = phi [%tmp.79 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_12_259_38_begin] [%tmp.82 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_28_259_38_true] [%tmp.83 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_28_259_38_end];
+        bf %tmp.83 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_8_259_51_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_8_259_51_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_41_259_51_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 259 43 ]
         ret ?;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_41_261_51_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_8_261_51_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_261_8_261_51_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 265 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_41_259_51_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_8_259_51_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_259_8_259_51_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 263 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %both.9 = local;
-        symbol [ both %both.9 265 12 16 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_265_20_265_44_begin:
+        symbol [ both %both.9 263 12 16 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_263_20_263_44_begin:
         %tmp.84 = lgetv %hrBlock.7;
-        symbol [ hrBlock %tmp.84 265 20 27 ];
+        symbol [ hrBlock %tmp.84 263 20 27 ];
         %tmp.85 = 0;
         %tmp.86 = gt %tmp.84 %tmp.85;
         %tmp.87 = dup %tmp.86;
-        bf %tmp.87 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_265_35_265_44_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_265_35_265_44_true:
+        bf %tmp.87 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_263_35_263_44_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_263_35_263_44_true:
         %tmp.88 = lgetv %tBlock.8;
-        symbol [ tBlock %tmp.88 265 35 41 ];
+        symbol [ tBlock %tmp.88 263 35 41 ];
         %tmp.89 = 0;
         %tmp.90 = gt %tmp.88 %tmp.89;
         %tmp.91 = and %tmp.86 %tmp.90;
         push %tmp.91;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_265_35_265_44_end:
-        %tmp.92 = phi [%tmp.87 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_265_20_265_44_begin] [%tmp.91 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_265_35_265_44_true] [%tmp.92 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_265_35_265_44_end];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_263_35_263_44_end:
+        %tmp.92 = phi [%tmp.87 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_263_20_263_44_begin] [%tmp.91 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_263_35_263_44_true] [%tmp.92 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_263_35_263_44_end];
         lputv %both.9 %tmp.92;
-        symbol [ both %both.9 265 12 16 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 266 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop" ]
+        symbol [ both %both.9 263 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 264 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop" ]
         %half.10 = local;
-        symbol [ half %half.10 266 12 16 ];
+        symbol [ half %half.10 264 12 16 ];
         %tmp.93 = self;
-        symbol [ px %tmp.94 266 19 21 ];
+        symbol [ px %tmp.94 264 19 21 ];
         %tmp.94 = getv function %tmp.93 :px;
-        symbol [ SENSOR_GAP %tmp.96 266 22 32 ];
+        symbol [ SENSOR_GAP %tmp.96 264 22 32 ];
         %tmp.96 = getv ? :SENSOR_GAP;
         %tmp.97 = invoke %tmp.93 %tmp.94(%tmp.96);
         %tmp.98 = 2;
         %tmp.99 = div %tmp.97 %tmp.98;
         lputv %half.10 %tmp.99;
-        symbol [ half %half.10 266 12 16 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 268 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_8_274_8_if_stmt:
+        symbol [ half %half.10 264 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 266 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_8_272_8_if_stmt:
         %tmp.100 = lgetv %hrBlock.7;
-        symbol [ hrBlock %tmp.100 268 12 19 ];
+        symbol [ hrBlock %tmp.100 266 12 19 ];
         %tmp.101 = 0;
         %tmp.102 = gt %tmp.100 %tmp.101;
-        bf %tmp.102 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_8_274_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_8_274_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_25_274_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 269 12 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_25_274_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_25_274_8_stop" ]
+        bf %tmp.102 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_8_272_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_8_272_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_25_272_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 267 12 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_25_272_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_25_272_8_stop" ]
         %hx.11 = local;
-        symbol [ hx %hx.11 269 16 18 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_begin:
+        symbol [ hx %hx.11 267 16 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_begin:
         %tmp.103 = lgetv %both.9;
-        symbol [ both %tmp.103 269 21 25 ];
-        bf %tmp.103 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_true:
-        symbol [ cx %tmp.105 269 29 31 ];
+        symbol [ both %tmp.103 267 21 25 ];
+        bf %tmp.103 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_true:
+        symbol [ cx %tmp.105 267 29 31 ];
         %tmp.105 = getv ? :cx;
         %tmp.106 = lgetv %half.10;
-        symbol [ half %tmp.106 269 34 38 ];
+        symbol [ half %tmp.106 267 34 38 ];
         %tmp.107 = sub %tmp.105 %tmp.106;
         %tmp.108 = lgetv %hrBlock.7;
-        symbol [ hrBlock %tmp.108 269 41 48 ];
+        symbol [ hrBlock %tmp.108 267 41 48 ];
         %tmp.109 = sub %tmp.107 %tmp.108;
         push %tmp.109;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_else_false:
-        symbol [ cx %tmp.111 269 53 55 ];
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_else_false:
+        symbol [ cx %tmp.111 267 53 55 ];
         %tmp.111 = getv ? :cx;
         %tmp.112 = lgetv %hrBlock.7;
-        symbol [ hrBlock %tmp.112 269 58 65 ];
+        symbol [ hrBlock %tmp.112 267 58 65 ];
         %tmp.113 = 2;
         %tmp.114 = div %tmp.112 %tmp.113;
         %tmp.115 = sub %tmp.111 %tmp.114;
         push %tmp.115;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_end:
-        %tmp.116 = phi [%tmp.103 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_begin] [%tmp.109 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_true] [%tmp.115 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_else_false] [%tmp.116 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_269_21_269_69_end];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_end:
+        %tmp.116 = phi [%tmp.103 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_begin] [%tmp.109 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_true] [%tmp.115 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_else_false] [%tmp.116 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_267_21_267_69_end];
         lputv %hx.11 %tmp.116;
-        symbol [ hx %hx.11 269 16 18 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 270 12 ]
+        symbol [ hx %hx.11 267 16 18 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 268 12 ]
         %tmp.117 = self;
-        symbol [ drawHeart %tmp.118 270 12 21 ];
+        symbol [ drawHeart %tmp.118 268 12 21 ];
         %tmp.118 = getv function %tmp.117 :drawHeart;
         %tmp.119 = lgetv %dc;
-        symbol [ dc %tmp.119 270 22 24 ];
+        symbol [ dc %tmp.119 268 22 24 ];
         %tmp.120 = lgetv %hx.11;
-        symbol [ hx %tmp.120 270 26 28 ];
+        symbol [ hx %tmp.120 268 26 28 ];
         %tmp.121 = lgetv %y.1;
-        symbol [ y %tmp.121 270 30 31 ];
+        symbol [ y %tmp.121 268 30 31 ];
         %tmp.122 = lgetv %heartW.4;
-        symbol [ heartW %tmp.122 270 33 39 ];
+        symbol [ heartW %tmp.122 268 33 39 ];
         invoke %tmp.117 %tmp.118(%tmp.119, %tmp.120, %tmp.121, %tmp.122);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 271 12 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 269 12 ]
         %tmp.123 = lgetv %dc;
-        symbol [ dc %tmp.123 271 12 14 ];
-        symbol [ setColor %tmp.124 271 15 23 ];
+        symbol [ dc %tmp.123 269 12 14 ];
+        symbol [ setColor %tmp.124 269 15 23 ];
         %tmp.124 = getv function %tmp.123 :setColor;
-        symbol [ Graphics %tmp.125 271 24 32 ];
+        symbol [ Graphics %tmp.125 269 24 32 ];
         %tmp.125 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.126 271 33 44 ];
+        symbol [ COLOR_WHITE %tmp.126 269 33 44 ];
         %tmp.126 = getv %tmp.125 :COLOR_WHITE;
-        symbol [ Graphics %tmp.127 271 46 54 ];
+        symbol [ Graphics %tmp.127 269 46 54 ];
         %tmp.127 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.128 271 55 72 ];
+        symbol [ COLOR_TRANSPARENT %tmp.128 269 55 72 ];
         %tmp.128 = getv %tmp.127 :COLOR_TRANSPARENT;
         invoke %tmp.123 %tmp.124(%tmp.126, %tmp.128);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 272 12 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 270 12 ]
         %tmp.129 = lgetv %dc;
-        symbol [ dc %tmp.129 272 12 14 ];
-        symbol [ drawText %tmp.130 272 15 23 ];
+        symbol [ dc %tmp.129 270 12 14 ];
+        symbol [ drawText %tmp.130 270 15 23 ];
         %tmp.130 = getv function %tmp.129 :drawText;
         %tmp.131 = lgetv %hx.11;
-        symbol [ hx %tmp.131 272 24 26 ];
+        symbol [ hx %tmp.131 270 24 26 ];
         %tmp.132 = lgetv %heartW.4;
-        symbol [ heartW %tmp.132 272 29 35 ];
+        symbol [ heartW %tmp.132 270 29 35 ];
         %tmp.133 = add %tmp.131 %tmp.132;
         %tmp.134 = self;
-        symbol [ px %tmp.135 272 38 40 ];
+        symbol [ px %tmp.135 270 38 40 ];
         %tmp.135 = getv function %tmp.134 :px;
         %tmp.136 = 5;
         %tmp.137 = invoke %tmp.134 %tmp.135(%tmp.136);
         %tmp.138 = add %tmp.133 %tmp.137;
         %tmp.139 = lgetv %y.1;
-        symbol [ y %tmp.139 272 45 46 ];
-        symbol [ Graphics %tmp.140 272 48 56 ];
+        symbol [ y %tmp.139 270 45 46 ];
+        symbol [ Graphics %tmp.140 270 48 56 ];
         %tmp.140 = getm $.Toybox.Graphics;
-        symbol [ FONT_XTINY %tmp.141 272 57 67 ];
+        symbol [ FONT_XTINY %tmp.141 270 57 67 ];
         %tmp.141 = getv %tmp.140 :FONT_XTINY;
         %tmp.142 = lgetv %bpmLabel.6;
-        symbol [ bpmLabel %tmp.142 272 69 77 ];
-        symbol [ Graphics %tmp.143 273 16 24 ];
+        symbol [ bpmLabel %tmp.142 270 69 77 ];
+        symbol [ Graphics %tmp.143 271 16 24 ];
         %tmp.143 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_LEFT %tmp.144 273 25 42 ];
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.144 271 25 42 ];
         %tmp.144 = getv %tmp.143 :TEXT_JUSTIFY_LEFT;
-        symbol [ Graphics %tmp.145 273 45 53 ];
+        symbol [ Graphics %tmp.145 271 45 53 ];
         %tmp.145 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_VCENTER %tmp.146 273 54 74 ];
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.146 271 54 74 ];
         %tmp.146 = getv %tmp.145 :TEXT_JUSTIFY_VCENTER;
         %tmp.147 = bitor %tmp.144 %tmp.146;
         invoke %tmp.129 %tmp.130(%tmp.138, %tmp.139, %tmp.141, %tmp.142, %tmp.147);
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_25_274_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_8_274_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_268_8_274_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 276 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_8_282_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_25_272_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_8_272_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_266_8_272_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 274 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_8_280_8_if_stmt:
         %tmp.148 = lgetv %tBlock.8;
-        symbol [ tBlock %tmp.148 276 12 18 ];
+        symbol [ tBlock %tmp.148 274 12 18 ];
         %tmp.149 = 0;
         %tmp.150 = gt %tmp.148 %tmp.149;
-        bf %tmp.150 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_8_282_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_8_282_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_24_282_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 277 12 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_24_282_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_24_282_8_stop" ]
+        bf %tmp.150 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_8_280_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_8_280_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_24_280_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 275 12 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_24_280_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_24_280_8_stop" ]
         %tx.12 = local;
-        symbol [ tx %tx.12 277 16 18 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_begin:
+        symbol [ tx %tx.12 275 16 18 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_begin:
         %tmp.151 = lgetv %both.9;
-        symbol [ both %tmp.151 277 21 25 ];
-        bf %tmp.151 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_true:
-        symbol [ cx %tmp.153 277 29 31 ];
+        symbol [ both %tmp.151 275 21 25 ];
+        bf %tmp.151 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_else_false;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_true:
+        symbol [ cx %tmp.153 275 29 31 ];
         %tmp.153 = getv ? :cx;
         %tmp.154 = lgetv %half.10;
-        symbol [ half %tmp.154 277 34 38 ];
+        symbol [ half %tmp.154 275 34 38 ];
         %tmp.155 = add %tmp.153 %tmp.154;
         push %tmp.155;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_else_false:
-        symbol [ cx %tmp.157 277 43 45 ];
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_else_false:
+        symbol [ cx %tmp.157 275 43 45 ];
         %tmp.157 = getv ? :cx;
         %tmp.158 = lgetv %tBlock.8;
-        symbol [ tBlock %tmp.158 277 48 54 ];
+        symbol [ tBlock %tmp.158 275 48 54 ];
         %tmp.159 = 2;
         %tmp.160 = div %tmp.158 %tmp.159;
         %tmp.161 = sub %tmp.157 %tmp.160;
         push %tmp.161;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_end:
-        %tmp.162 = phi [%tmp.151 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_begin] [%tmp.155 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_true] [%tmp.161 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_else_false] [%tmp.162 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_277_21_277_58_end];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_end:
+        %tmp.162 = phi [%tmp.151 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_begin] [%tmp.155 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_true] [%tmp.161 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_else_false] [%tmp.162 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_275_21_275_58_end];
         lputv %tx.12 %tmp.162;
-        symbol [ tx %tx.12 277 16 18 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 278 12 ]
+        symbol [ tx %tx.12 275 16 18 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 276 12 ]
         %tmp.163 = self;
-        symbol [ drawThermo %tmp.164 278 12 22 ];
+        symbol [ drawThermo %tmp.164 276 12 22 ];
         %tmp.164 = getv function %tmp.163 :drawThermo;
         %tmp.165 = lgetv %dc;
-        symbol [ dc %tmp.165 278 23 25 ];
+        symbol [ dc %tmp.165 276 23 25 ];
         %tmp.166 = lgetv %tx.12;
-        symbol [ tx %tmp.166 278 27 29 ];
+        symbol [ tx %tmp.166 276 27 29 ];
         %tmp.167 = lgetv %y.1;
-        symbol [ y %tmp.167 278 31 32 ];
+        symbol [ y %tmp.167 276 31 32 ];
         %tmp.168 = lgetv %thermoW.5;
-        symbol [ thermoW %tmp.168 278 34 41 ];
+        symbol [ thermoW %tmp.168 276 34 41 ];
         %tmp.169 = self;
-        symbol [ px %tmp.170 278 43 45 ];
+        symbol [ px %tmp.170 276 43 45 ];
         %tmp.170 = getv function %tmp.169 :px;
         %tmp.171 = 17;
         %tmp.172 = invoke %tmp.169 %tmp.170(%tmp.171);
         invoke %tmp.163 %tmp.164(%tmp.165, %tmp.166, %tmp.167, %tmp.168, %tmp.172);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 279 12 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 277 12 ]
         %tmp.173 = lgetv %dc;
-        symbol [ dc %tmp.173 279 12 14 ];
-        symbol [ setColor %tmp.174 279 15 23 ];
+        symbol [ dc %tmp.173 277 12 14 ];
+        symbol [ setColor %tmp.174 277 15 23 ];
         %tmp.174 = getv function %tmp.173 :setColor;
-        symbol [ Graphics %tmp.175 279 24 32 ];
+        symbol [ Graphics %tmp.175 277 24 32 ];
         %tmp.175 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.176 279 33 44 ];
+        symbol [ COLOR_WHITE %tmp.176 277 33 44 ];
         %tmp.176 = getv %tmp.175 :COLOR_WHITE;
-        symbol [ Graphics %tmp.177 279 46 54 ];
+        symbol [ Graphics %tmp.177 277 46 54 ];
         %tmp.177 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.178 279 55 72 ];
+        symbol [ COLOR_TRANSPARENT %tmp.178 277 55 72 ];
         %tmp.178 = getv %tmp.177 :COLOR_TRANSPARENT;
         invoke %tmp.173 %tmp.174(%tmp.176, %tmp.178);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 280 12 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 278 12 ]
         %tmp.179 = lgetv %dc;
-        symbol [ dc %tmp.179 280 12 14 ];
-        symbol [ drawText %tmp.180 280 15 23 ];
+        symbol [ dc %tmp.179 278 12 14 ];
+        symbol [ drawText %tmp.180 278 15 23 ];
         %tmp.180 = getv function %tmp.179 :drawText;
         %tmp.181 = lgetv %tx.12;
-        symbol [ tx %tmp.181 280 24 26 ];
+        symbol [ tx %tmp.181 278 24 26 ];
         %tmp.182 = lgetv %thermoW.5;
-        symbol [ thermoW %tmp.182 280 29 36 ];
+        symbol [ thermoW %tmp.182 278 29 36 ];
         %tmp.183 = add %tmp.181 %tmp.182;
         %tmp.184 = self;
-        symbol [ px %tmp.185 280 39 41 ];
+        symbol [ px %tmp.185 278 39 41 ];
         %tmp.185 = getv function %tmp.184 :px;
         %tmp.186 = 4;
         %tmp.187 = invoke %tmp.184 %tmp.185(%tmp.186);
         %tmp.188 = add %tmp.183 %tmp.187;
         %tmp.189 = lgetv %y.1;
-        symbol [ y %tmp.189 280 46 47 ];
-        symbol [ Graphics %tmp.190 280 49 57 ];
+        symbol [ y %tmp.189 278 46 47 ];
+        symbol [ Graphics %tmp.190 278 49 57 ];
         %tmp.190 = getm $.Toybox.Graphics;
-        symbol [ FONT_XTINY %tmp.191 280 58 68 ];
+        symbol [ FONT_XTINY %tmp.191 278 58 68 ];
         %tmp.191 = getv %tmp.190 :FONT_XTINY;
         %tmp.192 = lgetv %temp.3;
-        symbol [ temp %tmp.192 280 70 74 ];
-        symbol [ Graphics %tmp.193 281 16 24 ];
+        symbol [ temp %tmp.192 278 70 74 ];
+        symbol [ Graphics %tmp.193 279 16 24 ];
         %tmp.193 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_LEFT %tmp.194 281 25 42 ];
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.194 279 25 42 ];
         %tmp.194 = getv %tmp.193 :TEXT_JUSTIFY_LEFT;
-        symbol [ Graphics %tmp.195 281 45 53 ];
+        symbol [ Graphics %tmp.195 279 45 53 ];
         %tmp.195 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_VCENTER %tmp.196 281 54 74 ];
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.196 279 54 74 ];
         %tmp.196 = getv %tmp.195 :TEXT_JUSTIFY_VCENTER;
         %tmp.197 = bitor %tmp.194 %tmp.196;
         invoke %tmp.179 %tmp.180(%tmp.188, %tmp.189, %tmp.191, %tmp.192, %tmp.197);
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_24_282_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_8_282_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_276_8_282_8_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_244_29_283_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_24_280_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_8_280_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_274_8_280_8_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_242_29_281_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 289; @symbol_functiondef = [drawThermo,289,13,23]; @symbol_param<0> = [dc,289,24,26]; @symbol_param<1> = [x,289,28,29]; @symbol_param<2> = [y,289,31,32]; @symbol_param<3> = [w,289,34,35]; @symbol_param<4> = [h,289,37,38]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 287; @symbol_functiondef = [drawThermo,287,13,23]; @symbol_param<0> = [dc,287,24,26]; @symbol_param<1> = [x,287,28,29]; @symbol_param<2> = [y,287,31,32]; @symbol_param<3> = [w,287,34,35]; @symbol_param<4> = [h,287,37,38]; ]
     function drawThermo(dc, x, y, w, h) {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 290 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 288 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_stop" ]
         %r.1 = local;
-        symbol [ r %r.1 290 12 13 ];
+        symbol [ r %r.1 288 12 13 ];
         %tmp.1 = lgetv %w;
-        symbol [ w %tmp.1 290 17 18 ];
+        symbol [ w %tmp.1 288 17 18 ];
         %tmp.2 = 4;
         %tmp.3 = mul %tmp.1 %tmp.2;
         %tmp.4 = 11;
         %tmp.5 = div %tmp.3 %tmp.4;
         lputv %r.1 %tmp.5;
-        symbol [ r %r.1 290 12 13 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 291 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_stop" ]
+        symbol [ r %r.1 288 12 13 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 289 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_stop" ]
         %stem.2 = local;
-        symbol [ stem %stem.2 291 12 16 ];
+        symbol [ stem %stem.2 289 12 16 ];
         %tmp.6 = lgetv %w;
-        symbol [ w %tmp.6 291 20 21 ];
+        symbol [ w %tmp.6 289 20 21 ];
         %tmp.7 = 5;
         %tmp.8 = mul %tmp.6 %tmp.7;
         %tmp.9 = 11;
         %tmp.10 = div %tmp.8 %tmp.9;
         lputv %stem.2 %tmp.10;
-        symbol [ stem %stem.2 291 12 16 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 292 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_stop" ]
+        symbol [ stem %stem.2 289 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 290 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_stop" ]
         %fluid.3 = local;
-        symbol [ fluid %fluid.3 292 12 17 ];
+        symbol [ fluid %fluid.3 290 12 17 ];
         %tmp.11 = lgetv %w;
-        symbol [ w %tmp.11 292 21 22 ];
+        symbol [ w %tmp.11 290 21 22 ];
         %tmp.12 = 3;
         %tmp.13 = mul %tmp.11 %tmp.12;
         %tmp.14 = 11;
         %tmp.15 = div %tmp.13 %tmp.14;
         lputv %fluid.3 %tmp.15;
-        symbol [ fluid %fluid.3 292 12 17 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 293 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_34_if_stmt:
+        symbol [ fluid %fluid.3 290 12 17 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 291 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_291_8_291_34_if_stmt:
         %tmp.16 = lgetv %stem.2;
-        symbol [ stem %tmp.16 293 12 16 ];
+        symbol [ stem %tmp.16 291 12 16 ];
         %tmp.17 = 3;
         %tmp.18 = lt %tmp.16 %tmp.17;
-        bf %tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_34_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_34_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_22_293_34_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 293 24 ]
+        bf %tmp.18 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_291_8_291_34_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_291_8_291_34_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_291_22_291_34_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 291 24 ]
         %tmp.19 = 3;
         lputv %stem.2 %tmp.19;
-        symbol [ stem %stem.2 293 24 28 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_22_293_34_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_34_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_34_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 294 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_294_8_294_36_if_stmt:
+        symbol [ stem %stem.2 291 24 28 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_291_22_291_34_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_291_8_291_34_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_291_8_291_34_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 292 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_292_8_292_36_if_stmt:
         %tmp.20 = lgetv %fluid.3;
-        symbol [ fluid %tmp.20 294 12 17 ];
+        symbol [ fluid %tmp.20 292 12 17 ];
         %tmp.21 = 1;
         %tmp.22 = lt %tmp.20 %tmp.21;
-        bf %tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_294_8_294_36_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_294_8_294_36_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_294_23_294_36_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 294 25 ]
+        bf %tmp.22 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_292_8_292_36_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_292_8_292_36_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_292_23_292_36_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 292 25 ]
         %tmp.23 = 1;
         lputv %fluid.3 %tmp.23;
-        symbol [ fluid %fluid.3 294 25 30 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_294_23_294_36_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_294_8_294_36_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_294_8_294_36_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 295 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_295_8_295_28_if_stmt:
+        symbol [ fluid %fluid.3 292 25 30 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_292_23_292_36_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_292_8_292_36_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_292_8_292_36_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 293 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_28_if_stmt:
         %tmp.24 = lgetv %r.1;
-        symbol [ r %tmp.24 295 12 13 ];
+        symbol [ r %tmp.24 293 12 13 ];
         %tmp.25 = 2;
         %tmp.26 = lt %tmp.24 %tmp.25;
-        bf %tmp.26 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_295_8_295_28_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_295_8_295_28_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_295_19_295_28_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 295 21 ]
+        bf %tmp.26 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_28_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_28_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_19_293_28_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 293 21 ]
         %tmp.27 = 2;
         lputv %r.1 %tmp.27;
-        symbol [ r %r.1 295 21 22 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_295_19_295_28_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_295_8_295_28_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_295_8_295_28_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 297 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_stop" ]
+        symbol [ r %r.1 293 21 22 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_19_293_28_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_28_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_293_8_293_28_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 295 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_stop" ]
         %bulbY.4 = local;
-        symbol [ bulbY %bulbY.4 297 12 17 ];
+        symbol [ bulbY %bulbY.4 295 12 17 ];
         %tmp.28 = lgetv %y;
-        symbol [ y %tmp.28 297 20 21 ];
+        symbol [ y %tmp.28 295 20 21 ];
         %tmp.29 = lgetv %h;
-        symbol [ h %tmp.29 297 24 25 ];
+        symbol [ h %tmp.29 295 24 25 ];
         %tmp.30 = 2;
         %tmp.31 = div %tmp.29 %tmp.30;
         %tmp.32 = add %tmp.28 %tmp.31;
         %tmp.33 = lgetv %r.1;
-        symbol [ r %tmp.33 297 32 33 ];
+        symbol [ r %tmp.33 295 32 33 ];
         %tmp.34 = sub %tmp.32 %tmp.33;
         lputv %bulbY.4 %tmp.34;
-        symbol [ bulbY %bulbY.4 297 12 17 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 299 8 ]
+        symbol [ bulbY %bulbY.4 295 12 17 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 297 8 ]
         %tmp.35 = lgetv %dc;
-        symbol [ dc %tmp.35 299 8 10 ];
-        symbol [ setColor %tmp.36 299 11 19 ];
+        symbol [ dc %tmp.35 297 8 10 ];
+        symbol [ setColor %tmp.36 297 11 19 ];
         %tmp.36 = getv function %tmp.35 :setColor;
-        symbol [ Graphics %tmp.37 299 20 28 ];
+        symbol [ Graphics %tmp.37 297 20 28 ];
         %tmp.37 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.38 299 29 40 ];
+        symbol [ COLOR_WHITE %tmp.38 297 29 40 ];
         %tmp.38 = getv %tmp.37 :COLOR_WHITE;
-        symbol [ Graphics %tmp.39 299 42 50 ];
+        symbol [ Graphics %tmp.39 297 42 50 ];
         %tmp.39 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.40 299 51 68 ];
+        symbol [ COLOR_TRANSPARENT %tmp.40 297 51 68 ];
         %tmp.40 = getv %tmp.39 :COLOR_TRANSPARENT;
         invoke %tmp.35 %tmp.36(%tmp.38, %tmp.40);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 300 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 298 8 ]
         %tmp.41 = lgetv %dc;
-        symbol [ dc %tmp.41 300 8 10 ];
-        symbol [ fillRoundedRectangle %tmp.42 300 11 31 ];
+        symbol [ dc %tmp.41 298 8 10 ];
+        symbol [ fillRoundedRectangle %tmp.42 298 11 31 ];
         %tmp.42 = getv function %tmp.41 :fillRoundedRectangle;
         %tmp.43 = lgetv %x;
-        symbol [ x %tmp.43 300 32 33 ];
+        symbol [ x %tmp.43 298 32 33 ];
         %tmp.44 = lgetv %w;
-        symbol [ w %tmp.44 300 37 38 ];
+        symbol [ w %tmp.44 298 37 38 ];
         %tmp.45 = lgetv %stem.2;
-        symbol [ stem %tmp.45 300 41 45 ];
+        symbol [ stem %tmp.45 298 41 45 ];
         %tmp.46 = sub %tmp.44 %tmp.45;
         %tmp.47 = 2;
         %tmp.48 = div %tmp.46 %tmp.47;
         %tmp.49 = add %tmp.43 %tmp.48;
         %tmp.50 = lgetv %y;
-        symbol [ y %tmp.50 300 52 53 ];
+        symbol [ y %tmp.50 298 52 53 ];
         %tmp.51 = lgetv %h;
-        symbol [ h %tmp.51 300 56 57 ];
+        symbol [ h %tmp.51 298 56 57 ];
         %tmp.52 = 2;
         %tmp.53 = div %tmp.51 %tmp.52;
         %tmp.54 = sub %tmp.50 %tmp.53;
         %tmp.55 = lgetv %stem.2;
-        symbol [ stem %tmp.55 300 63 67 ];
+        symbol [ stem %tmp.55 298 63 67 ];
         %tmp.56 = lgetv %h;
-        symbol [ h %tmp.56 300 69 70 ];
+        symbol [ h %tmp.56 298 69 70 ];
         %tmp.57 = lgetv %r.1;
-        symbol [ r %tmp.57 300 73 74 ];
+        symbol [ r %tmp.57 298 73 74 ];
         %tmp.58 = sub %tmp.56 %tmp.57;
         %tmp.59 = lgetv %stem.2;
-        symbol [ stem %tmp.59 300 76 80 ];
+        symbol [ stem %tmp.59 298 76 80 ];
         %tmp.60 = 2;
         %tmp.61 = div %tmp.59 %tmp.60;
         invoke %tmp.41 %tmp.42(%tmp.49, %tmp.54, %tmp.55, %tmp.58, %tmp.61);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 302 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 300 8 ]
         %tmp.62 = lgetv %dc;
-        symbol [ dc %tmp.62 302 8 10 ];
-        symbol [ setColor %tmp.63 302 11 19 ];
+        symbol [ dc %tmp.62 300 8 10 ];
+        symbol [ setColor %tmp.63 300 11 19 ];
         %tmp.63 = getv function %tmp.62 :setColor;
-        symbol [ Graphics %tmp.64 302 20 28 ];
+        symbol [ Graphics %tmp.64 300 20 28 ];
         %tmp.64 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLUE %tmp.65 302 29 39 ];
+        symbol [ COLOR_BLUE %tmp.65 300 29 39 ];
         %tmp.65 = getv %tmp.64 :COLOR_BLUE;
-        symbol [ Graphics %tmp.66 302 41 49 ];
+        symbol [ Graphics %tmp.66 300 41 49 ];
         %tmp.66 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.67 302 50 67 ];
+        symbol [ COLOR_TRANSPARENT %tmp.67 300 50 67 ];
         %tmp.67 = getv %tmp.66 :COLOR_TRANSPARENT;
         invoke %tmp.62 %tmp.63(%tmp.65, %tmp.67);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 303 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 301 8 ]
         %tmp.68 = lgetv %dc;
-        symbol [ dc %tmp.68 303 8 10 ];
-        symbol [ fillCircle %tmp.69 303 11 21 ];
+        symbol [ dc %tmp.68 301 8 10 ];
+        symbol [ fillCircle %tmp.69 301 11 21 ];
         %tmp.69 = getv function %tmp.68 :fillCircle;
         %tmp.70 = lgetv %x;
-        symbol [ x %tmp.70 303 22 23 ];
+        symbol [ x %tmp.70 301 22 23 ];
         %tmp.71 = lgetv %w;
-        symbol [ w %tmp.71 303 26 27 ];
+        symbol [ w %tmp.71 301 26 27 ];
         %tmp.72 = 2;
         %tmp.73 = div %tmp.71 %tmp.72;
         %tmp.74 = add %tmp.70 %tmp.73;
         %tmp.75 = lgetv %bulbY.4;
-        symbol [ bulbY %tmp.75 303 33 38 ];
+        symbol [ bulbY %tmp.75 301 33 38 ];
         %tmp.76 = lgetv %r.1;
-        symbol [ r %tmp.76 303 40 41 ];
+        symbol [ r %tmp.76 301 40 41 ];
         invoke %tmp.68 %tmp.69(%tmp.74, %tmp.75, %tmp.76);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 304 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_stop" ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 302 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_stop" ]
         %top.5 = local;
-        symbol [ top %top.5 304 12 15 ];
+        symbol [ top %top.5 302 12 15 ];
         %tmp.77 = lgetv %y;
-        symbol [ y %tmp.77 304 18 19 ];
+        symbol [ y %tmp.77 302 18 19 ];
         %tmp.78 = lgetv %h;
-        symbol [ h %tmp.78 304 22 23 ];
+        symbol [ h %tmp.78 302 22 23 ];
         %tmp.79 = 4;
         %tmp.80 = div %tmp.78 %tmp.79;
         %tmp.81 = sub %tmp.77 %tmp.80;
         lputv %top.5 %tmp.81;
-        symbol [ top %top.5 304 12 15 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 305 8 ]
+        symbol [ top %top.5 302 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 303 8 ]
         %tmp.82 = lgetv %dc;
-        symbol [ dc %tmp.82 305 8 10 ];
-        symbol [ fillRectangle %tmp.83 305 11 24 ];
+        symbol [ dc %tmp.82 303 8 10 ];
+        symbol [ fillRectangle %tmp.83 303 11 24 ];
         %tmp.83 = getv function %tmp.82 :fillRectangle;
         %tmp.84 = lgetv %x;
-        symbol [ x %tmp.84 305 25 26 ];
+        symbol [ x %tmp.84 303 25 26 ];
         %tmp.85 = lgetv %w;
-        symbol [ w %tmp.85 305 30 31 ];
+        symbol [ w %tmp.85 303 30 31 ];
         %tmp.86 = lgetv %fluid.3;
-        symbol [ fluid %tmp.86 305 34 39 ];
+        symbol [ fluid %tmp.86 303 34 39 ];
         %tmp.87 = sub %tmp.85 %tmp.86;
         %tmp.88 = 2;
         %tmp.89 = div %tmp.87 %tmp.88;
         %tmp.90 = add %tmp.84 %tmp.89;
         %tmp.91 = lgetv %top.5;
-        symbol [ top %tmp.91 305 46 49 ];
+        symbol [ top %tmp.91 303 46 49 ];
         %tmp.92 = lgetv %fluid.3;
-        symbol [ fluid %tmp.92 305 51 56 ];
+        symbol [ fluid %tmp.92 303 51 56 ];
         %tmp.93 = lgetv %bulbY.4;
-        symbol [ bulbY %tmp.93 305 58 63 ];
+        symbol [ bulbY %tmp.93 303 58 63 ];
         %tmp.94 = lgetv %top.5;
-        symbol [ top %tmp.94 305 66 69 ];
+        symbol [ top %tmp.94 303 66 69 ];
         %tmp.95 = sub %tmp.93 %tmp.94;
         invoke %tmp.82 %tmp.83(%tmp.90, %tmp.91, %tmp.92, %tmp.95);
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_289_40_306_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_287_40_304_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 308; @symbol_functiondef = [drawHeart,308,13,22]; @symbol_param<0> = [dc,308,23,25]; @symbol_param<1> = [x,308,27,28]; @symbol_param<2> = [y,308,30,31]; @symbol_param<3> = [size,308,33,37]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 306; @symbol_functiondef = [drawHeart,306,13,22]; @symbol_param<0> = [dc,306,23,25]; @symbol_param<1> = [x,306,27,28]; @symbol_param<2> = [y,306,30,31]; @symbol_param<3> = [size,306,33,37]; ]
     function drawHeart(dc, x, y, size) {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_308_39_315_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 309 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_308_39_315_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_308_39_315_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_306_39_313_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 307 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_306_39_313_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_306_39_313_4_stop" ]
         %r.1 = local;
-        symbol [ r %r.1 309 12 13 ];
+        symbol [ r %r.1 307 12 13 ];
         %tmp.1 = lgetv %size;
-        symbol [ size %tmp.1 309 16 20 ];
+        symbol [ size %tmp.1 307 16 20 ];
         %tmp.2 = 4;
         %tmp.3 = div %tmp.1 %tmp.2;
         lputv %r.1 %tmp.3;
-        symbol [ r %r.1 309 12 13 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 310 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_308_39_315_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_308_39_315_4_stop" ]
+        symbol [ r %r.1 307 12 13 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 308 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_306_39_313_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_306_39_313_4_stop" ]
         %top.2 = local;
-        symbol [ top %top.2 310 12 15 ];
+        symbol [ top %top.2 308 12 15 ];
         %tmp.4 = lgetv %y;
-        symbol [ y %tmp.4 310 18 19 ];
+        symbol [ y %tmp.4 308 18 19 ];
         %tmp.5 = lgetv %size;
-        symbol [ size %tmp.5 310 22 26 ];
+        symbol [ size %tmp.5 308 22 26 ];
         %tmp.6 = 4;
         %tmp.7 = div %tmp.5 %tmp.6;
         %tmp.8 = sub %tmp.4 %tmp.7;
         lputv %top.2 %tmp.8;
-        symbol [ top %top.2 310 12 15 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 311 8 ]
+        symbol [ top %top.2 308 12 15 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 309 8 ]
         %tmp.9 = lgetv %dc;
-        symbol [ dc %tmp.9 311 8 10 ];
-        symbol [ setColor %tmp.10 311 11 19 ];
+        symbol [ dc %tmp.9 309 8 10 ];
+        symbol [ setColor %tmp.10 309 11 19 ];
         %tmp.10 = getv function %tmp.9 :setColor;
-        symbol [ Graphics %tmp.11 311 20 28 ];
+        symbol [ Graphics %tmp.11 309 20 28 ];
         %tmp.11 = getm $.Toybox.Graphics;
-        symbol [ COLOR_RED %tmp.12 311 29 38 ];
+        symbol [ COLOR_RED %tmp.12 309 29 38 ];
         %tmp.12 = getv %tmp.11 :COLOR_RED;
-        symbol [ Graphics %tmp.13 311 40 48 ];
+        symbol [ Graphics %tmp.13 309 40 48 ];
         %tmp.13 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.14 311 49 66 ];
+        symbol [ COLOR_TRANSPARENT %tmp.14 309 49 66 ];
         %tmp.14 = getv %tmp.13 :COLOR_TRANSPARENT;
         invoke %tmp.9 %tmp.10(%tmp.12, %tmp.14);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 312 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 310 8 ]
         %tmp.15 = lgetv %dc;
-        symbol [ dc %tmp.15 312 8 10 ];
-        symbol [ fillCircle %tmp.16 312 11 21 ];
+        symbol [ dc %tmp.15 310 8 10 ];
+        symbol [ fillCircle %tmp.16 310 11 21 ];
         %tmp.16 = getv function %tmp.15 :fillCircle;
         %tmp.17 = lgetv %x;
-        symbol [ x %tmp.17 312 22 23 ];
+        symbol [ x %tmp.17 310 22 23 ];
         %tmp.18 = lgetv %r.1;
-        symbol [ r %tmp.18 312 26 27 ];
+        symbol [ r %tmp.18 310 26 27 ];
         %tmp.19 = add %tmp.17 %tmp.18;
         %tmp.20 = lgetv %top.2;
-        symbol [ top %tmp.20 312 29 32 ];
+        symbol [ top %tmp.20 310 29 32 ];
         %tmp.21 = lgetv %r.1;
-        symbol [ r %tmp.21 312 34 35 ];
+        symbol [ r %tmp.21 310 34 35 ];
         invoke %tmp.15 %tmp.16(%tmp.19, %tmp.20, %tmp.21);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 313 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 311 8 ]
         %tmp.22 = lgetv %dc;
-        symbol [ dc %tmp.22 313 8 10 ];
-        symbol [ fillCircle %tmp.23 313 11 21 ];
+        symbol [ dc %tmp.22 311 8 10 ];
+        symbol [ fillCircle %tmp.23 311 11 21 ];
         %tmp.23 = getv function %tmp.22 :fillCircle;
         %tmp.24 = lgetv %x;
-        symbol [ x %tmp.24 313 22 23 ];
+        symbol [ x %tmp.24 311 22 23 ];
         %tmp.25 = lgetv %size;
-        symbol [ size %tmp.25 313 26 30 ];
+        symbol [ size %tmp.25 311 26 30 ];
         %tmp.26 = add %tmp.24 %tmp.25;
         %tmp.27 = lgetv %r.1;
-        symbol [ r %tmp.27 313 33 34 ];
+        symbol [ r %tmp.27 311 33 34 ];
         %tmp.28 = sub %tmp.26 %tmp.27;
         %tmp.29 = lgetv %top.2;
-        symbol [ top %tmp.29 313 36 39 ];
+        symbol [ top %tmp.29 311 36 39 ];
         %tmp.30 = lgetv %r.1;
-        symbol [ r %tmp.30 313 41 42 ];
+        symbol [ r %tmp.30 311 41 42 ];
         invoke %tmp.22 %tmp.23(%tmp.28, %tmp.29, %tmp.30);
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 314 8 ]
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 312 8 ]
         %tmp.31 = lgetv %dc;
-        symbol [ dc %tmp.31 314 8 10 ];
-        symbol [ fillPolygon %tmp.32 314 11 22 ];
+        symbol [ dc %tmp.31 312 8 10 ];
+        symbol [ fillPolygon %tmp.32 312 11 22 ];
         %tmp.32 = getv function %tmp.31 :fillPolygon;
         %tmp.33 = newa 3;
         %tmp.34 = newa 2;
         %tmp.35 = lgetv %x;
-        symbol [ x %tmp.35 314 25 26 ];
+        symbol [ x %tmp.35 312 25 26 ];
         %tmp.36 = dup %tmp.34;
         %tmp.37 = aputv %tmp.36 0 %tmp.35;
         %tmp.38 = lgetv %top.2;
-        symbol [ top %tmp.38 314 28 31 ];
+        symbol [ top %tmp.38 312 28 31 ];
         %tmp.39 = dup %tmp.37;
         %tmp.40 = aputv %tmp.39 1 %tmp.38;
         %tmp.41 = dup %tmp.33;
         %tmp.42 = aputv %tmp.41 0 %tmp.40;
         %tmp.43 = newa 2;
         %tmp.44 = lgetv %x;
-        symbol [ x %tmp.44 314 35 36 ];
+        symbol [ x %tmp.44 312 35 36 ];
         %tmp.45 = lgetv %size;
-        symbol [ size %tmp.45 314 39 43 ];
+        symbol [ size %tmp.45 312 39 43 ];
         %tmp.46 = add %tmp.44 %tmp.45;
         %tmp.47 = dup %tmp.43;
         %tmp.48 = aputv %tmp.47 0 %tmp.46;
         %tmp.49 = lgetv %top.2;
-        symbol [ top %tmp.49 314 45 48 ];
+        symbol [ top %tmp.49 312 45 48 ];
         %tmp.50 = dup %tmp.48;
         %tmp.51 = aputv %tmp.50 1 %tmp.49;
         %tmp.52 = dup %tmp.42;
         %tmp.53 = aputv %tmp.52 1 %tmp.51;
         %tmp.54 = newa 2;
         %tmp.55 = lgetv %x;
-        symbol [ x %tmp.55 314 52 53 ];
+        symbol [ x %tmp.55 312 52 53 ];
         %tmp.56 = lgetv %size;
-        symbol [ size %tmp.56 314 56 60 ];
+        symbol [ size %tmp.56 312 56 60 ];
         %tmp.57 = 2;
         %tmp.58 = div %tmp.56 %tmp.57;
         %tmp.59 = add %tmp.55 %tmp.58;
         %tmp.60 = dup %tmp.54;
         %tmp.61 = aputv %tmp.60 0 %tmp.59;
         %tmp.62 = lgetv %y;
-        symbol [ y %tmp.62 314 66 67 ];
+        symbol [ y %tmp.62 312 66 67 ];
         %tmp.63 = lgetv %size;
-        symbol [ size %tmp.63 314 70 74 ];
+        symbol [ size %tmp.63 312 70 74 ];
         %tmp.64 = 2;
         %tmp.65 = div %tmp.63 %tmp.64;
         %tmp.66 = add %tmp.62 %tmp.65;
@@ -2305,347 +2294,347 @@ C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_308_39_315_4_start:
         %tmp.69 = dup %tmp.53;
         %tmp.70 = aputv %tmp.69 2 %tmp.68;
         invoke %tmp.31 %tmp.32(%tmp.70);
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_308_39_315_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_306_39_313_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 317; @symbol_functiondef = [blink,317,13,18]; @symbol_param<0> = [halfPeriodMs,317,19,31]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 315; @symbol_functiondef = [blink,315,13,18]; @symbol_param<0> = [halfPeriodMs,315,19,31]; ]
     function blink(halfPeriodMs) {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_317_33_319_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 318 8 ]
-        symbol [ System %tmp.1 318 17 23 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_315_33_317_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 316 8 ]
+        symbol [ System %tmp.1 316 17 23 ];
         %tmp.1 = getm $.Toybox.System;
-        symbol [ getTimer %tmp.2 318 24 32 ];
+        symbol [ getTimer %tmp.2 316 24 32 ];
         %tmp.2 = getv function %tmp.1 :getTimer;
         %tmp.3 = invoke %tmp.1 %tmp.2();
         %tmp.4 = lgetv %halfPeriodMs;
-        symbol [ halfPeriodMs %tmp.4 318 37 49 ];
+        symbol [ halfPeriodMs %tmp.4 316 37 49 ];
         %tmp.5 = div %tmp.3 %tmp.4;
         %tmp.6 = 2;
         %tmp.7 = mod %tmp.5 %tmp.6;
         %tmp.8 = 0;
         %tmp.9 = eq %tmp.7 %tmp.8;
         ret %tmp.9;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_317_33_319_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_315_33_317_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 321; @symbol_functiondef = [currentHr,321,13,22]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 319; @symbol_functiondef = [currentHr,319,13,22]; ]
     function currentHr() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_25_338_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 322 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_25_338_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_25_338_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_319_25_336_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 320 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_319_25_336_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_319_25_336_4_stop" ]
         %info.1 = local;
-        symbol [ info %info.1 322 12 16 ];
-        symbol [ Activity %tmp.1 322 19 27 ];
+        symbol [ info %info.1 320 12 16 ];
+        symbol [ Activity %tmp.1 320 19 27 ];
         %tmp.1 = getm $.Toybox.Activity;
-        symbol [ getActivityInfo %tmp.2 322 28 43 ];
+        symbol [ getActivityInfo %tmp.2 320 28 43 ];
         %tmp.2 = getv function %tmp.1 :getActivityInfo;
         %tmp.3 = invoke %tmp.1 %tmp.2();
         lputv %info.1 %tmp.3;
-        symbol [ info %info.1 322 12 16 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 323 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_8_325_8_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_12_323_53_begin:
+        symbol [ info %info.1 320 12 16 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 321 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_8_323_8_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_12_321_53_begin:
         %tmp.4 = lgetv %info.1;
-        symbol [ info %tmp.4 323 12 16 ];
+        symbol [ info %tmp.4 321 12 16 ];
         %tmp.5 = null;
         %tmp.6 = ne %tmp.4 %tmp.5;
-        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_8_325_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_28_323_53_true:
+        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_8_323_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_28_321_53_true:
         %tmp.7 = lgetv %info.1;
-        symbol [ info %tmp.7 323 28 32 ];
+        symbol [ info %tmp.7 321 28 32 ];
         %tmp.8 = as %tmp.7 { (!Null) };
-        symbol [ currentHeartRate %tmp.9 323 33 49 ];
+        symbol [ currentHeartRate %tmp.9 321 33 49 ];
         %tmp.9 = getv %tmp.8 :currentHeartRate;
         %tmp.10 = null;
         %tmp.11 = ne %tmp.9 %tmp.10;
         push %tmp.11;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_28_323_53_end:
-        %tmp.12 = phi [%tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_12_323_53_begin] [%tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_28_323_53_true] [%tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_28_323_53_end];
-        bf %tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_8_325_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_8_325_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_59_325_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 324 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_28_321_53_end:
+        %tmp.12 = phi [%tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_12_321_53_begin] [%tmp.11 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_28_321_53_true] [%tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_28_321_53_end];
+        bf %tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_8_323_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_8_323_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_59_323_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 322 12 ]
         %tmp.13 = lgetv %info.1;
-        symbol [ info %tmp.13 324 19 23 ];
+        symbol [ info %tmp.13 322 19 23 ];
         %tmp.14 = as %tmp.13 { (!Null) };
-        symbol [ currentHeartRate %tmp.15 324 24 40 ];
+        symbol [ currentHeartRate %tmp.15 322 24 40 ];
         %tmp.15 = getv %tmp.14 :currentHeartRate;
         ret %tmp.15;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_59_325_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_8_325_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_323_8_325_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 327 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_8_336_8_if_stmt:
-        symbol [ ActivityMonitor %tmp.16 327 12 27 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_59_323_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_8_323_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_8_323_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 325 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_8_334_8_if_stmt:
+        symbol [ ActivityMonitor %tmp.16 325 12 27 ];
         %tmp.16 = getm $.Toybox.ActivityMonitor;
         %tmp.18 = const :getHeartRateHistory;
-        symbol [ getHeartRateHistory %tmp.18 327 33 52 const ];
+        symbol [ getHeartRateHistory %tmp.18 325 33 52 const ];
         %tmp.19 = canhazplz %tmp.16 %tmp.18;
-        bf %tmp.19 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_8_336_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_8_336_8_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_54_336_8_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 328 12 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_54_336_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_54_336_8_stop" ]
+        bf %tmp.19 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_8_334_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_8_334_8_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_54_334_8_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 326 12 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_54_334_8_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_54_334_8_stop" ]
         %it.2 = local;
-        symbol [ it %it.2 328 16 18 ];
-        symbol [ ActivityMonitor %tmp.20 328 21 36 ];
+        symbol [ it %it.2 326 16 18 ];
+        symbol [ ActivityMonitor %tmp.20 326 21 36 ];
         %tmp.20 = getm $.Toybox.ActivityMonitor;
-        symbol [ getHeartRateHistory %tmp.21 328 37 56 ];
+        symbol [ getHeartRateHistory %tmp.21 326 37 56 ];
         %tmp.21 = getv function %tmp.20 :getHeartRateHistory;
         %tmp.22 = 1;
         %tmp.23 = true;
         %tmp.24 = invoke %tmp.20 %tmp.21(%tmp.22, %tmp.23);
         lputv %it.2 %tmp.24;
-        symbol [ it %it.2 328 16 18 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 329 12 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_12_335_12_if_stmt:
+        symbol [ it %it.2 326 16 18 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 327 12 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_12_333_12_if_stmt:
         %tmp.25 = lgetv %it.2;
-        symbol [ it %tmp.25 329 16 18 ];
+        symbol [ it %tmp.25 327 16 18 ];
         %tmp.26 = null;
         %tmp.27 = ne %tmp.25 %tmp.26;
-        bf %tmp.27 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_12_335_12_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_12_335_12_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_28_335_12_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 330 16 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_28_335_12_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_28_335_12_stop" ]
+        bf %tmp.27 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_12_333_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_12_333_12_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_28_333_12_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 328 16 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_28_333_12_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_28_333_12_stop" ]
         %s.3 = local;
-        symbol [ s %s.3 330 20 21 ];
+        symbol [ s %s.3 328 20 21 ];
         %tmp.28 = lgetv %it.2;
-        symbol [ it %tmp.28 330 24 26 ];
+        symbol [ it %tmp.28 328 24 26 ];
         %tmp.29 = as %tmp.28 { (!Null) };
-        symbol [ next %tmp.30 330 27 31 ];
+        symbol [ next %tmp.30 328 27 31 ];
         %tmp.30 = getv function %tmp.29 :next;
         %tmp.31 = invoke %tmp.29 %tmp.30();
         lputv %s.3 %tmp.31;
-        symbol [ s %s.3 330 20 21 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 331 16 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_16_334_16_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_20_332_51_begin:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_20_331_48_begin:
+        symbol [ s %s.3 328 20 21 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 329 16 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_16_332_16_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_20_330_51_begin:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_20_329_48_begin:
         %tmp.32 = lgetv %s.3;
-        symbol [ s %tmp.32 331 20 21 ];
+        symbol [ s %tmp.32 329 20 21 ];
         %tmp.33 = null;
         %tmp.34 = ne %tmp.32 %tmp.33;
-        bf %tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_16_334_16_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_33_331_48_true:
+        bf %tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_16_332_16_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_33_329_48_true:
         %tmp.35 = lgetv %s.3;
-        symbol [ s %tmp.35 331 33 34 ];
+        symbol [ s %tmp.35 329 33 34 ];
         %tmp.36 = as %tmp.35 { (!Null) };
-        symbol [ heartRate %tmp.37 331 35 44 ];
+        symbol [ heartRate %tmp.37 329 35 44 ];
         %tmp.37 = getv %tmp.36 :heartRate;
         %tmp.38 = null;
         %tmp.39 = ne %tmp.37 %tmp.38;
         push %tmp.39;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_33_331_48_end:
-        %tmp.40 = phi [%tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_20_331_48_begin] [%tmp.39 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_33_331_48_true] [%tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_33_331_48_end];
-        bf %tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_16_334_16_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_332_20_332_51_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_33_329_48_end:
+        %tmp.40 = phi [%tmp.34 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_20_329_48_begin] [%tmp.39 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_33_329_48_true] [%tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_33_329_48_end];
+        bf %tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_16_332_16_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_330_20_330_51_true:
         %tmp.41 = lgetv %s.3;
-        symbol [ s %tmp.41 332 20 21 ];
+        symbol [ s %tmp.41 330 20 21 ];
         %tmp.42 = as %tmp.41 { (!Null) };
-        symbol [ heartRate %tmp.43 332 22 31 ];
+        symbol [ heartRate %tmp.43 330 22 31 ];
         %tmp.43 = getv %tmp.42 :heartRate;
-        symbol [ ActivityMonitor %tmp.44 332 35 50 ];
+        symbol [ ActivityMonitor %tmp.44 330 35 50 ];
         %tmp.44 = getm $.Toybox.ActivityMonitor;
-        symbol [ INVALID_HR_SAMPLE %tmp.45 332 51 68 ];
+        symbol [ INVALID_HR_SAMPLE %tmp.45 330 51 68 ];
         %tmp.45 = getv %tmp.44 :INVALID_HR_SAMPLE;
         %tmp.46 = ne %tmp.43 %tmp.45;
         push %tmp.46;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_332_20_332_51_end:
-        %tmp.47 = phi [%tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_20_332_51_begin] [%tmp.46 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_332_20_332_51_true] [%tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_332_20_332_51_end];
-        bf %tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_16_334_16_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_16_334_16_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_332_70_334_16_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 333 20 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_330_20_330_51_end:
+        %tmp.47 = phi [%tmp.40 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_20_330_51_begin] [%tmp.46 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_330_20_330_51_true] [%tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_330_20_330_51_end];
+        bf %tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_16_332_16_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_16_332_16_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_330_70_332_16_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 331 20 ]
         %tmp.48 = lgetv %s.3;
-        symbol [ s %tmp.48 333 27 28 ];
+        symbol [ s %tmp.48 331 27 28 ];
         %tmp.49 = as %tmp.48 { (!Null) };
-        symbol [ heartRate %tmp.50 333 29 38 ];
+        symbol [ heartRate %tmp.50 331 29 38 ];
         %tmp.50 = getv %tmp.49 :heartRate;
         ret %tmp.50;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_332_70_334_16_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_16_334_16_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_331_16_334_16_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_28_335_12_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_12_335_12_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_12_335_12_if_end:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_54_336_8_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_8_336_8_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_8_336_8_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 337 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_330_70_332_16_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_16_332_16_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_329_16_332_16_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_28_333_12_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_12_333_12_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_327_12_333_12_if_end:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_54_334_8_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_8_334_8_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_325_8_334_8_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 335 8 ]
         %tmp.51 = null;
         ret %tmp.51;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_321_25_338_4_stop:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_319_25_336_4_stop:
     }
-    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 343; @symbol_functiondef = [currentTemp,343,13,24]; ]
+    [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 341; @symbol_functiondef = [currentTemp,341,13,24]; ]
     function currentTemp() {
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 344 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_344_8_344_57_if_stmt:
-        symbol [ Toybox %tmp.2 344 14 20 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 342 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_342_8_342_57_if_stmt:
+        symbol [ Toybox %tmp.2 342 14 20 ];
         %tmp.2 = getv ? :Toybox;
         %tmp.4 = const :SensorHistory;
-        symbol [ SensorHistory %tmp.4 344 26 39 const ];
+        symbol [ SensorHistory %tmp.4 342 26 39 const ];
         %tmp.5 = canhazplz %tmp.2 %tmp.4;
         %tmp.6 = not %tmp.5;
-        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_344_8_344_57_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_344_8_344_57_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_344_42_344_57_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 344 44 ]
+        bf %tmp.6 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_342_8_342_57_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_342_8_342_57_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_342_42_342_57_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 342 44 ]
         %tmp.7 = null;
         ret %tmp.7;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_344_42_344_57_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_344_8_344_57_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_344_8_344_57_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 345 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_345_8_345_72_if_stmt:
-        symbol [ SensorHistory %tmp.8 345 14 27 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_342_42_342_57_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_342_8_342_57_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_342_8_342_57_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 343 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_8_343_72_if_stmt:
+        symbol [ SensorHistory %tmp.8 343 14 27 ];
         %tmp.8 = getm $.Toybox.SensorHistory;
         %tmp.10 = const :getTemperatureHistory;
-        symbol [ getTemperatureHistory %tmp.10 345 33 54 const ];
+        symbol [ getTemperatureHistory %tmp.10 343 33 54 const ];
         %tmp.11 = canhazplz %tmp.8 %tmp.10;
         %tmp.12 = not %tmp.11;
-        bf %tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_345_8_345_72_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_345_8_345_72_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_345_57_345_72_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 345 59 ]
+        bf %tmp.12 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_8_343_72_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_8_343_72_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_57_343_72_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 343 59 ]
         %tmp.13 = null;
         ret %tmp.13;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_345_57_345_72_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_345_8_345_72_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_345_8_345_72_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 347 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_57_343_72_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_8_343_72_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_8_343_72_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 345 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_stop" ]
         %it.1 = local;
-        symbol [ it %it.1 347 12 14 ];
-        symbol [ SensorHistory %tmp.14 347 17 30 ];
+        symbol [ it %it.1 345 12 14 ];
+        symbol [ SensorHistory %tmp.14 345 17 30 ];
         %tmp.14 = getm $.Toybox.SensorHistory;
-        symbol [ getTemperatureHistory %tmp.15 347 31 52 ];
+        symbol [ getTemperatureHistory %tmp.15 345 31 52 ];
         %tmp.15 = getv function %tmp.14 :getTemperatureHistory;
         %tmp.16 = newd 1;
         %tmp.18 = const :period;
-        symbol [ period %tmp.18 347 55 61 const ];
+        symbol [ period %tmp.18 345 55 61 const ];
         %tmp.19 = 1;
         %tmp.20 = dup %tmp.16;
         %tmp.21 = aputv %tmp.20 %tmp.18 %tmp.19;
         %tmp.22 = invoke %tmp.14 %tmp.15(%tmp.21);
         lputv %it.1 %tmp.22;
-        symbol [ it %it.1 347 12 14 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 348 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_39_if_stmt:
+        symbol [ it %it.1 345 12 14 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 346 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_346_8_346_39_if_stmt:
         %tmp.23 = lgetv %it.1;
-        symbol [ it %tmp.23 348 12 14 ];
+        symbol [ it %tmp.23 346 12 14 ];
         %tmp.24 = null;
         %tmp.25 = eq %tmp.23 %tmp.24;
-        bf %tmp.25 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_39_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_39_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_24_348_39_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 348 26 ]
+        bf %tmp.25 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_346_8_346_39_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_346_8_346_39_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_346_24_346_39_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 346 26 ]
         %tmp.26 = null;
         ret %tmp.26;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_24_348_39_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_39_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_39_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 349 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_346_24_346_39_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_346_8_346_39_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_346_8_346_39_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 347 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_stop" ]
         %sample.2 = local;
-        symbol [ sample %sample.2 349 12 18 ];
+        symbol [ sample %sample.2 347 12 18 ];
         %tmp.27 = lgetv %it.1;
-        symbol [ it %tmp.27 349 21 23 ];
-        symbol [ next %tmp.28 349 24 28 ];
+        symbol [ it %tmp.27 347 21 23 ];
+        symbol [ next %tmp.28 347 24 28 ];
         %tmp.28 = getv function %tmp.27 :next;
         %tmp.29 = invoke %tmp.27 %tmp.28();
         lputv %sample.2 %tmp.29;
-        symbol [ sample %sample.2 349 12 18 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 350 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_8_350_66_if_stmt:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_12_350_45_begin:
+        symbol [ sample %sample.2 347 12 18 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 348 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_66_if_stmt:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_12_348_45_begin:
         %tmp.30 = lgetv %sample.2;
-        symbol [ sample %tmp.30 350 12 18 ];
+        symbol [ sample %tmp.30 348 12 18 ];
         %tmp.31 = null;
         %tmp.32 = eq %tmp.30 %tmp.31;
-        bt %tmp.32 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_8_350_66_if_true;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_30_350_45_false:
+        bt %tmp.32 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_66_if_true;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_30_348_45_false:
         %tmp.33 = lgetv %sample.2;
-        symbol [ sample %tmp.33 350 30 36 ];
+        symbol [ sample %tmp.33 348 30 36 ];
         %tmp.34 = as %tmp.33 { (!Null) };
-        symbol [ data %tmp.35 350 37 41 ];
+        symbol [ data %tmp.35 348 37 41 ];
         %tmp.35 = getv %tmp.34 :data;
         %tmp.36 = null;
         %tmp.37 = eq %tmp.35 %tmp.36;
         push %tmp.37;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_30_350_45_end:
-        %tmp.38 = phi [%tmp.32 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_12_350_45_begin] [%tmp.37 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_30_350_45_false] [%tmp.38 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_30_350_45_end];
-        bf %tmp.38 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_8_350_66_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_8_350_66_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_51_350_66_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 350 53 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_30_348_45_end:
+        %tmp.38 = phi [%tmp.32 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_12_348_45_begin] [%tmp.37 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_30_348_45_false] [%tmp.38 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_30_348_45_end];
+        bf %tmp.38 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_66_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_66_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_51_348_66_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 348 53 ]
         %tmp.39 = null;
         ret %tmp.39;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_51_350_66_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_8_350_66_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_350_8_350_66_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 352 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_stop" ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_51_348_66_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_66_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_348_8_348_66_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 350 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_stop" ]
         %settings.3 = local;
-        symbol [ settings %settings.3 352 12 20 ];
-        symbol [ System %tmp.40 352 23 29 ];
+        symbol [ settings %settings.3 350 12 20 ];
+        symbol [ System %tmp.40 350 23 29 ];
         %tmp.40 = getm $.Toybox.System;
-        symbol [ getDeviceSettings %tmp.41 352 30 47 ];
+        symbol [ getDeviceSettings %tmp.41 350 30 47 ];
         %tmp.41 = getv function %tmp.40 :getDeviceSettings;
         %tmp.42 = invoke %tmp.40 %tmp.41();
         lputv %settings.3 %tmp.42;
-        symbol [ settings %settings.3 352 12 20 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 353 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_stop" ]
+        symbol [ settings %settings.3 350 12 20 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 351 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_stop" ]
         %statute.4 = local;
-        symbol [ statute %statute.4 353 12 19 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_353_22_354_71_begin:
+        symbol [ statute %statute.4 351 12 19 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_351_22_352_71_begin:
         %tmp.43 = lgetv %settings.3;
-        symbol [ settings %tmp.43 353 23 31 ];
+        symbol [ settings %tmp.43 351 23 31 ];
         %tmp.45 = const :temperatureUnits;
-        symbol [ temperatureUnits %tmp.45 353 37 53 const ];
+        symbol [ temperatureUnits %tmp.45 351 37 53 const ];
         %tmp.46 = canhazplz %tmp.43 %tmp.45;
         %tmp.47 = dup %tmp.46;
-        bf %tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_354_22_354_71_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_354_22_354_71_true:
+        bf %tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_352_22_352_71_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_352_22_352_71_true:
         %tmp.48 = lgetv %settings.3;
-        symbol [ settings %tmp.48 354 23 31 ];
+        symbol [ settings %tmp.48 352 23 31 ];
         %tmp.49 = as %tmp.48 { (interface { var temperatureUnits; }) };
-        symbol [ temperatureUnits %tmp.50 354 32 48 ];
+        symbol [ temperatureUnits %tmp.50 352 32 48 ];
         %tmp.50 = getv %tmp.49 :temperatureUnits;
-        symbol [ System %tmp.51 354 52 58 ];
+        symbol [ System %tmp.51 352 52 58 ];
         %tmp.51 = getm $.Toybox.System;
-        symbol [ UNIT_STATUTE %tmp.52 354 59 71 ];
+        symbol [ UNIT_STATUTE %tmp.52 352 59 71 ];
         %tmp.52 = getv %tmp.51 :UNIT_STATUTE;
         %tmp.53 = eq %tmp.50 %tmp.52;
         %tmp.54 = and %tmp.46 %tmp.53;
         push %tmp.54;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_354_22_354_71_end:
-        %tmp.55 = phi [%tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_353_22_354_71_begin] [%tmp.54 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_354_22_354_71_true] [%tmp.55 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_354_22_354_71_end];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_352_22_352_71_end:
+        %tmp.55 = phi [%tmp.47 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_351_22_352_71_begin] [%tmp.54 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_352_22_352_71_true] [%tmp.55 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_352_22_352_71_end];
         lputv %statute.4 %tmp.55;
-        symbol [ statute %statute.4 353 12 19 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 356 8 ]
-        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_stop" ]
+        symbol [ statute %statute.4 351 12 19 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 354 8 ]
+        [ "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_start" "C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_stop" ]
         %v.5 = local;
-        symbol [ v %v.5 356 12 13 ];
+        symbol [ v %v.5 354 12 13 ];
         %tmp.56 = lgetv %sample.2;
-        symbol [ sample %tmp.56 356 16 22 ];
-        symbol [ data %tmp.57 356 23 27 ];
+        symbol [ sample %tmp.56 354 16 22 ];
+        symbol [ data %tmp.57 354 23 27 ];
         %tmp.57 = getv %tmp.56 :data;
-        symbol [ toFloat %tmp.58 356 28 35 ];
+        symbol [ toFloat %tmp.58 354 28 35 ];
         %tmp.58 = getv function %tmp.57 :toFloat;
         %tmp.59 = invoke %tmp.57 %tmp.58();
         lputv %v.5 %tmp.59;
-        symbol [ v %v.5 356 12 13 ];
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 357 8 ]
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_357_8_357_49_if_stmt:
+        symbol [ v %v.5 354 12 13 ];
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 355 8 ]
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_355_8_355_49_if_stmt:
         %tmp.60 = lgetv %statute.4;
-        symbol [ statute %tmp.60 357 12 19 ];
-        bf %tmp.60 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_357_8_357_49_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_357_8_357_49_if_true:
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_357_21_357_49_start:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 357 23 ]
+        symbol [ statute %tmp.60 355 12 19 ];
+        bf %tmp.60 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_355_8_355_49_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_355_8_355_49_if_true:
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_355_21_355_49_start:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 355 23 ]
         %tmp.61 = lgetv %v.5;
-        symbol [ v %tmp.61 357 27 28 ];
+        symbol [ v %tmp.61 355 27 28 ];
         %tmp.62 = 9.0;
         %tmp.63 = mul %tmp.61 %tmp.62;
         %tmp.64 = 5.0;
@@ -2653,35 +2642,21 @@ C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_357_21_357_49_start:
         %tmp.66 = 32.0;
         %tmp.67 = add %tmp.65 %tmp.66;
         lputv %v.5 %tmp.67;
-        symbol [ v %v.5 357 23 24 ];
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_357_21_357_49_stop:
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_357_8_357_49_if_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_357_8_357_49_if_end:
-[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 358 8 ]
+        symbol [ v %v.5 355 23 24 ];
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_355_21_355_49_stop:
+        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_355_8_355_49_if_end;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_355_8_355_49_if_end:
+[ "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc" 356 8 ]
         %tmp.68 = lgetv %v.5;
-        symbol [ v %tmp.68 358 15 16 ];
-        symbol [ toNumber %tmp.69 358 17 25 ];
+        symbol [ v %tmp.68 356 15 16 ];
+        symbol [ toNumber %tmp.69 356 17 25 ];
         %tmp.69 = getv function %tmp.68 :toNumber;
         %tmp.70 = invoke %tmp.68 %tmp.69();
-        symbol [ toString %tmp.71 358 28 36 ];
+        symbol [ toString %tmp.71 356 28 36 ];
         %tmp.71 = getv function %tmp.70 :toString;
         %tmp.72 = invoke %tmp.70 %tmp.71();
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_begin:
-        %tmp.73 = lgetv %statute.4;
-        symbol [ statute %tmp.73 358 42 49 ];
-        bf %tmp.73 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_else_false;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_true:
-        %tmp.74 = "°F";
-        push %tmp.74;
-        goto @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_end;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_else_false:
-        %tmp.75 = "°C";
-        push %tmp.75;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_end:
-        %tmp.76 = phi [%tmp.73 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_begin] [%tmp.74 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_true] [%tmp.75 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_else_false] [%tmp.76 @C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_358_42_358_59_end];
-        %tmp.77 = add %tmp.72 %tmp.76;
-        ret %tmp.77;
-C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_343_27_359_4_stop:
+        ret %tmp.72;
+C__Users_Papa_Garmin_Projects_onlyTimer_source_TimerView_mc_341_27_357_4_stop:
     }
 }
 [ @file = "C:\Users\Papa\Garmin_Projects\onlyTimer\source\TimerView.mc"; @line = 1; ]

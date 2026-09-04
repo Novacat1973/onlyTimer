@@ -114,7 +114,7 @@ class TimerView extends WatchUi.View {
         drawHeader(dc, b, accent, simple);
         drawDigits(dc);
         drawTotal(dc, simple);
-        if (!simple) { drawSensors(dc); }
+        drawSensors(dc);
     }
 
     function drawRings(dc, accent, simple) {
@@ -238,9 +238,7 @@ class TimerView extends WatchUi.View {
             Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
     }
 
-    // Heart rate and temperature on one row. The heart used to blink in time
-    // with the pulse; bpm gives you a rate but no beat phase, so the blink
-    // never lined up with anything real and it is gone.
+    // Heart rate and temperature on one row. 
     function drawSensors(dc) {
         var y = px(Y_SENSORS);
         var bpm = session.def.showHr ? currentHr() : null;
@@ -355,6 +353,6 @@ class TimerView extends WatchUi.View {
 
         var v = sample.data.toFloat();
         if (statute) { v = v * 9.0 / 5.0 + 32.0; }
-        return v.toNumber().toString() + (statute ? "°F" : "°C");
+        return v.toNumber().toString();
     }
 }

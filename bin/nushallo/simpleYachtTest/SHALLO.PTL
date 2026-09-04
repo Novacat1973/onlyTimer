@@ -1,0 +1,89 @@
+
+  nuSHALLO - HSVAs latest crystal ball for free surface flows
+  Copyright 2002-2010 HSVA GmbH
+  Version 1.9 Revision 59. Created 2010-05-05.
+  
+  Using some non-default options
+  # of Iterations with FS mesh adaptation:           6
+  # of Iterations with wave relaxation:              5
+  cphmax     =   0.3800000    
+  FS - mesh factor =    1.200000    
+  FS - mesh factor (not applied for spec. mesh) =    1.100000    
+  EXPO_MESH - Expansion facto for FS mesh :            1
+  Under relaxation factor dynamic sinkage:   0.6000000    
+  Under relaxation factor dynamic sinkage:   0.6000000    
+  Selected Post-processor is :            3 : ParaView
+
+ computation for: Pongo27                                                                         
+
+ Velocity is       4.000000      [m/s]
+           1  hull(s)
+ Input files for hulls:
+ hull.pan                                                                       
+                                                              
+ ship length is   9.400000      [m]
+ Initial draft stern THL =  0.4500000      bow TVL =   9.9999998E-03
+ Using default values for surface grid, body,           1
+ The following settings for the surface mesh were automatically chosen
+          62          16    ! nx, ny 
+    14.52      0.23    -10.25      9.54      0.47    !xanf, yanf, xend, yend, dxtra
+ -0.6118000       ! vertical location of sources
+   2.000000       ! final y-dir. expansion factor for water mesh
+   1.042766       ! individ.  y-dir. expansion factor for water mesh
+  0.4078666       ! 1. y-spacing on water mesh
+ Reading hull.pan
+        2120  nodes read
+        2027  panels read
+ Froude No. (based on hull 1) =  0.41654
+  
+ Hydrostatics:
+ Volume    (m^3)                 :   -10.53579    
+ hyd. x-Force                    :  -0.2510092    
+ Volume Forces: FX,FY,FZ (N/rho) :   -2.462401      1.6449720E-02  -103.3561    
+ Centre of Bouyancy: XB(m)       :    3.965270    
+ Water line Area (m^2)           :    16.97658    
+ Centre of Floatation (XWL)      :    4.175797    
+ Initial Wetted surface  (m^2)    :    24.10954    
+ Waterline Moment of inertia about Y :    386.4106    
+  
+ > Iteration            1  ****************************************
+ Total number of panels on body:                              1238
+ Total number of collocation points on water surface:         1042
+ Total number of collocation points on transom:                  0
+ Location of hull sources determined!
+ Arrays for system of equation allocated, total number of unknowns:        2280
+ Coefficients for free surface boundary condition ready!
+ Coefficients for body boundary condition ready!
+ Velocities computed!
+  
+ Total Force vect. :       1.32     -22.44    -130.13           5.09        -431.39          90.97
+ Friction form factor:      -0.53
+ Visc. press. Force:      -2.97       6.71      25.23      -1.37      44.49     -22.18
+ >>----------------- New Step ---------------
+ >> Max. error:0.859468E+12 at point (i,x,y)1874   8.4723   5.8731
+  >> Max. acceleration:    28.83303      at point        1679
+ cw:         -6.8659685E-03
+ CF_ITTC:     2.4344041E-03
+ k_Friction: -0.5310761    
+ CVD          1.5406470E-02
+ CT:          9.6820518E-03
+ CR:          7.2476473E-03
+ Rt:           1.914124    
+ Rr:           1.432847    
+ max Zeta:    0.7508024    
+ at (x,y):     9.682599      8.6324334E-02
+ delta_t =  -8.8578150E-02 total sinkage: -8.8578150E-02
+ delta_psi=  1.9881375E-02 total trim:     1.9882685E-02
+ TAP=        0.3614218     TFP=            0.1083068    
+  
+ > Iteration            2  ****************************************
+  
+ actual Wetted surface (m^2)     :    13.19057    
+ Total number of panels on body:                               747
+ Total number of collocation points on water surface:          992
+ Total number of collocation points on transom:                  0
+ Location of hull sources determined!
+ Arrays for system of equation allocated, total number of unknowns:        1739
+ Coefficients for free surface boundary condition ready!
+ Coefficients for body boundary condition ready!
+ Equation system singular.           1

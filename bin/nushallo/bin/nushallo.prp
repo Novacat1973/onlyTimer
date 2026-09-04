@@ -1,0 +1,9 @@
+#nuShallo Settings
+#Mon Sep 01 13:03:53 GMT+01:00 2008
+TabLength=9
+cpColorMapMin=-0.20
+waveColorMapMax=-1.50
+waveColorMapMin=1.50
+Data\ Directory=F\:\\nushallo\\Distribution\\nushallo\\data
+globalVecScale=0.30
+cpColorMapMax=0.50

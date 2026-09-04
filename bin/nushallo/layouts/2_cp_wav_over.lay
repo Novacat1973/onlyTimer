@@ -1,0 +1,1029 @@
+#!MC 900
+### template for 2cp-wav over-lay
+$!VarSet |LFDSFN1| = '"sh2tec.plt"'
+$!VarSet |LFDSVL1| = '"X" "Y" "Z" "U" "V" "W" "CP"'
+$!VarSet |LFDSFN2| = '"sh2tec.plt"'
+$!VarSet |LFDSVL2| = '"X" "Y" "Z" "U" "V" "W" "CP"'
+$!SETSTYLEBASE FACTORY
+$!PAPER 
+  BACKGROUNDCOLOR = WHITE
+  ISTRANSPARENT = YES
+  ORIENTPORTRAIT = NO
+  SHOWPAPER = YES
+  PAPERSIZE = A4
+  PAPERSIZEINFO
+    {
+    A4
+      {
+      WIDTH = 8.2677
+      HEIGHT = 11.693
+      LEFTHARDCLIPOFFSET = 0.125
+      RIGHTHARDCLIPOFFSET = 0.125
+      TOPHARDCLIPOFFSET = 0.125
+      BOTTOMHARDCLIPOFFSET = 0.125
+      }
+    }
+  REGIONINWORKAREA
+    {
+    X1 = -0.05
+    Y1 = -0.05
+    X2 = 11.74
+    Y2 = 8.318
+    }
+$!COLORSPECTRUM 
+  CONTOURCOLORMAP = SMRAINBOW
+  SURFACERGBMIN
+    {
+    R = 0
+    G = 0
+    B = 0
+    }
+  SURFACERGBMAX
+    {
+    R = 255
+    G = 255
+    B = 255
+    }
+$!COLORMAPCONTROL RESETTOFACTORY
+### Frame Number 1 ###
+$!READDATASET  '|LFDSFN1|' 
+  INCLUDETEXT = yes
+  INCLUDEGEOM = yes
+  VARLOADMODE = BYNAME
+  VARNAMELIST = '|LFDSVL1|' 
+$!REMOVEVAR |LFDSVL1|
+$!FRAMELAYOUT 
+  HEADERCOLOR = CUSTOM6
+  XYPOS
+    {
+    X = 0.20272
+    Y = 0.125
+    }
+  WIDTH = 11.235
+  HEIGHT = 3.9969
+$!FRAMEMODE  = THREED
+$!FRAMENAME  = 'Wave Pattern' 
+$!ACTIVEFIELDZONES  =  [5,7]
+$!GLOBALCONTOUR 
+  VAR = 3
+  LEGEND
+    {
+    SHOW = YES
+    XYPOS
+      {
+      X = 96.823
+      Y = 94.524
+      }
+    TEXTSHAPE
+      {
+      HEIGHT = 2
+      }
+    NUMFORMAT
+      {
+      FORMATTING = FIXEDFLOAT
+      PRECISION = 2
+      }
+    }
+  COLORMAPFILTER
+    {
+    REVERSESPECTRUM = YES
+    }
+$!CONTOURLEVELS NEW
+  RAWDATA
+15
+-1.5
+-1.28571428571
+-1.07142857143
+-0.857142857143
+-0.642857142857
+-0.428571428571
+-0.214285714286
+0
+0.214285714286
+0.428571428571
+0.642857142857
+0.857142857143
+1.07142857143
+1.28571428571
+1.5
+$!FIELD  [1]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [2]
+  MESH
+    {
+    SHOW = NO
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    SHADETYPE = SOLIDCOLOR
+    COLOR = CUSTOM6
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [3]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [4]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [5]
+  MESH
+    {
+    SHOW = NO
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [6]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    COLOR = PURPLE
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [7]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [8]
+  MESH
+    {
+    COLOR = red
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [9]
+  MESH
+    {
+    COLOR = red
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [10]
+  MESH
+    {
+    COLOR = red
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!THREEDAXIS 
+  XVAR = 1
+  YVAR = 2
+  ZVAR = 3
+$!VIEW FIT
+$!THREEDAXIS 
+  GRIDAREA
+    {
+    ISFILLED = NO
+    }
+  AXISMODE = XYZDEPENDENT
+  XYDEPXTOYRATIO = 1
+  DEPXTOYRATIO = 1
+  DEPXTOZRATIO = 1
+  XEDGE = 1
+  YEDGE = 4
+  XDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -121.42963234
+    RANGEMAX = 215.338242893
+    GRSPACING = 50
+    }
+  YDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -4.0004
+    RANGEMAX = 84.0084
+    GRSPACING = 20
+    }
+  ZDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -84.6914188082
+    RANGEMAX = 83.6925188082
+    GRSPACING = 100
+    }
+  FRAMEAXIS
+    {
+    SHOW = NO
+    }
+$!GLOBALTHREED 
+  AXISSCALEFACT
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  ROTATEORIGIN
+    {
+    X = 46.9543052761
+    Y = 40.004
+    Z = -0.49945
+    }
+  PSIANGLE = 0
+  THETAANGLE = -180
+  ALPHAANGLE = 180
+  EYEDISTANCE = 1836.92
+  TRANSFORMMIN
+    {
+    X = -231.143110554
+    Y = -58.8912791612
+    }
+  TRANSFORMMAX
+    {
+    X = 286.976468911
+    Y = 125.432009416
+    }
+$!FIELDLAYERS 
+  SHOWCONTOUR = YES
+  SHOWSHADE = YES
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 5.46151640756
+    Y = 87.8673512913
+    }
+  COLOR = CUSTOM6
+  TEXTSHAPE
+    {
+    HEIGHT = 28
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  TEXT = 'HSVA' 
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 2.04756026982
+    Y = 83.1556007141
+    }
+  COLOR = CUSTOM6
+  TEXTSHAPE
+    {
+    FONT = HELV
+    HEIGHT = 11
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  TEXT = 'Computational Fluid Dynamics' 
+### Frame Number 2 ###
+$!CREATENEWFRAME 
+## test
+$!READDATASET  '|LFDSFN2|'                                                                                                          
+  INCLUDETEXT = yes                                                                                                                 
+  INCLUDEGEOM = yes                                                                                                                 
+  VARLOADMODE = BYNAME    
+  VARNAMELIST = '|LFDSVL2|' 
+$!REMOVEVAR |LFDSVL2|                                                                                                          
+## end test    
+$!FRAMELAYOUT 
+  HEADERCOLOR = CUSTOM6
+  XYPOS
+    {
+    X = 0.20272
+    Y = 4.1458
+    }
+  WIDTH = 11.224
+  HEIGHT = 3.9969
+$!FRAMEMODE  = THREED
+$!FRAMENAME  = 'Pressure Distribution' 
+$!ACTIVEFIELDZONES  =  [3-4]
+$!GLOBALCONTOUR 
+  VAR = 7
+  LEGEND
+    {
+    SHOW = YES
+    XYPOS
+      {
+      X = 96.823
+      Y = 94.524
+      }
+    TEXTSHAPE
+      {
+      HEIGHT = 2
+      }
+    NUMFORMAT
+      {
+      FORMATTING = FIXEDFLOAT
+      PRECISION = 2
+      }
+    }
+$!CONTOURLEVELS NEW
+  RAWDATA
+15
+-0.2
+-0.15
+-0.1
+-0.05
+-2.77555756156E-017
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+0.4
+0.45
+0.5
+$!FIELD  [1]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [2]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [3]
+  MESH
+    {
+    SHOW = NO
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [4]
+  MESH
+    {
+    SHOW = NO
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    FLOODTRANSLUCENCY = MEDIUM
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [5]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [6]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    COLOR = PURPLE
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [7]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [8]
+  MESH
+    {
+    COLOR = red
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [9]
+  MESH
+    {
+    COLOR = red
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [10]
+  MESH
+    {
+    COLOR = red
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    SHOW = NO
+    SHADETYPE = COLOREDPANELED
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!THREEDAXIS 
+  XVAR = 1
+  YVAR = 2
+  ZVAR = 3
+$!VIEW FIT
+$!THREEDAXIS 
+  GRIDAREA
+    {
+    ISFILLED = NO
+    }
+  AXISMODE = XYZDEPENDENT
+  XYDEPXTOYRATIO = 1
+  DEPXTOYRATIO = 1
+  DEPXTOZRATIO = 1
+  XEDGE = 4
+  ZEDGE = 1
+  XDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -121.42963234
+    RANGEMAX = 215.338242893
+    GRSPACING = 50
+    }
+  YDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -4.0004
+    RANGEMAX = 84.0084
+    GRSPACING = 50
+    }
+  ZDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -84.6914188082
+    RANGEMAX = 83.6925188082
+    GRSPACING = 50
+    }
+  FRAMEAXIS
+    {
+    SHOW = NO
+    }
+$!GLOBALTHREED 
+  AXISSCALEFACT
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  ROTATEORIGIN
+    {
+    X = 46.9543052761
+    Y = 40.004
+    Z = -0.49945
+    }
+  PSIANGLE = 90
+  THETAANGLE = -180
+  ALPHAANGLE = -180
+  EYEDISTANCE = 1836.92
+  TRANSFORMMIN
+    {
+    X = -60.395264388
+    Y = -23.2317155692
+    }
+  TRANSFORMMAX
+    {
+    X = 124.425911068
+    Y = 42.5836582886
+    }
+$!FIELDLAYERS 
+  SHOWCONTOUR = YES
+  SHOWSHADE = YES
+  USELIGHTINGEFFECT = NO
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 5.46151640756
+    Y = 87.8673512913
+    }
+  COLOR = CUSTOM6
+  TEXTSHAPE
+    {
+    HEIGHT = 28
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  TEXT = 'HSVA' 
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 2.04756026982
+    Y = 83.1556007141
+    }
+  COLOR = CUSTOM6
+  TEXTSHAPE
+    {
+    FONT = HELV
+    HEIGHT = 11
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  TEXT = 'Computational Fluid Dynamics' 
+$!REMOVEVAR |LFDSFN1|
+$!SETSTYLEBASE CONFIG

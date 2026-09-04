@@ -1,5 +1,5 @@
 <resources>
     <string id="AppName">onlyTimer</string>
-    <string id="ImportTitle">onlyTimer</string>
+    <string id="ImportTitle">Enter config string</string>
     <string id="ImportPrompt">Paste the string from the onlyTimer string builder page. It is applied and cleared on the next sync.</string>
 </resources>

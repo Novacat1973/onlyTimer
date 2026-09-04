@@ -1,0 +1,5249 @@
+#!MC 900
+$!VarSet |LFDSFN1| = '"sh2tec.plt"'
+$!VarSet |LFDSVL1| = '"X" "Y" "Z" "U" "V" "W" "CP"'
+$!SETSTYLEBASE FACTORY
+$!PAPER 
+  BACKGROUNDCOLOR = WHITE
+  ISTRANSPARENT = YES
+  ORIENTPORTRAIT = NO
+  SHOWGRID = YES
+  SHOWRULER = YES
+  SHOWPAPER = YES
+  PAPERSIZE = A4
+  PAPERSIZEINFO
+    {
+    A4
+      {
+      WIDTH = 8.2677
+      HEIGHT = 11.693
+      LEFTHARDCLIPOFFSET = 0.125
+      RIGHTHARDCLIPOFFSET = 0.125
+      TOPHARDCLIPOFFSET = 0.125
+      BOTTOMHARDCLIPOFFSET = 0.125
+      }
+    }
+  RULERSPACING = ONEINCH
+  PAPERGRIDSPACING = HALFINCH
+  REGIONINWORKAREA
+    {
+    X1 = -0.05
+    Y1 = -0.05
+    X2 = 11.05
+    Y2 = 8.55
+    }
+$!COLORMAP 
+  CONTOURCOLORMAP = SMRAINBOW
+$!COLORMAPCONTROL RESETTOFACTORY
+### Frame Number 1 ###
+$!READDATASET  '|LFDSFN1|' 
+  INCLUDETEXT = NO
+  INCLUDEGEOM = NO
+  VARLOADMODE = BYNAME
+  VARNAMELIST = '|LFDSVL1|' 
+$!REMOVEVAR |LFDSVL1|
+$!FRAMELAYOUT 
+  HEADERCOLOR = RED
+  XYPOS
+    {
+    X = 0.1689
+    Y = 4.1589
+    }
+  WIDTH = 10.595
+  HEIGHT = 3.9983
+$!FRAMEMODE  = THREED
+$!FRAMENAME  = 'Pressure Distr. cp - non-linear' 
+$!ACTIVEFIELDZONES  =  [73-74]
+$!GLOBALCONTOUR 
+  VAR = 7
+  LEGEND
+    {
+    SHOW = YES
+    XYPOS
+      {
+      X = 96.823
+      Y = 94.524
+      }
+    TEXTSHAPE
+      {
+      HEIGHT = 2
+      }
+    NUMFORMAT
+      {
+      FORMATTING = FIXEDFLOAT
+      PRECISION = 2
+      }
+    }
+  COLORCUTOFF
+    {
+    RANGEMIN = 0.10929999873
+    RANGEMAX = 0.703099999577
+    }
+  COLORMAPFILTER
+    {
+    CONTINUOUSCOLOR
+      {
+      CMIN = -0.187600001693
+      }
+    }
+$!CONTOURLEVELS NEW
+  RAWDATA
+15
+-0.2
+-0.15
+-0.1
+-0.05
+-2.77555756156E-017
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+0.4
+0.45
+0.5
+$!FIELD  [1]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [2]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [3]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [4]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [5]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [6]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [7]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [8]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [9]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [10]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [11]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [12]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [13]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [14]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [15]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [16]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [17]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [18]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [19]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [20]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [21]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [22]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [23]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [24]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [25]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [26]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [27]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [28]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [29]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [30]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [31]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [32]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [33]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [34]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [35]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [36]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [37]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [38]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [39]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [40]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [41]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [42]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [43]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [44]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [45]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [46]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [47]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [48]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [49]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [50]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [51]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [52]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [53]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [54]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [55]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [56]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [57]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [58]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [59]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [60]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [61]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [62]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [63]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [64]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [65]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [66]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [67]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [68]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [69]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [70]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [71]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [72]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [73]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [74]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [75]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [76]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [77]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [78]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [79]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [80]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!THREEDAXIS 
+  XVAR = 1
+  YVAR = 2
+  ZVAR = 3
+$!VIEW FIT
+$!THREEDAXIS 
+  GRIDAREA
+    {
+    ISFILLED = NO
+    }
+  AXISMODE = XYZDEPENDENT
+  XYDEPXTOYRATIO = 1
+  DEPXTOYRATIO = 1
+  DEPXTOZRATIO = 1
+  XEDGE = 4
+  ZEDGE = 3
+  XDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -121.42963234
+    RANGEMAX = 215.338242893
+    GRSPACING = 50
+    }
+  YDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -4.0004
+    RANGEMAX = 84.0084
+    GRSPACING = 50
+    }
+  ZDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -84.6914188082
+    RANGEMAX = 83.6925188082
+    GRSPACING = 50
+    }
+  FRAMEAXIS
+    {
+    SHOW = NO
+    }
+$!GLOBALISOSURFACE 
+  ISOVALUE1 = 0.10929999873
+  ISOVALUE2 = 0.406199999154
+  ISOVALUE3 = 0.703099999577
+$!GLOBALTHREED 
+  AXISSCALEFACT
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  ROTATEORIGIN
+    {
+    X = 46.9543052761
+    Y = 40.004
+    Z = -0.49945
+    }
+$!THREEDVIEW 
+  PSIANGLE = 90
+  THETAANGLE = -180
+  ALPHAANGLE = -180
+  VIEWERPOSITION
+    {
+    X = 59.5285506248
+    Y = 52.6824970245
+    Z = 1.98000001907
+    }
+  VIEWWIDTH = 137.952
+$!FIELDLAYERS 
+  SHOWCONTOUR = YES
+  SHOWSHADE = YES
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 0.5
+    Y = 0.5
+    }
+  TEXTSHAPE
+    {
+    FONT = HELV
+    HEIGHT = 12
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  SCOPE = GLOBAL
+  TEXT = 's60 case  (sym.), 10m/s alles defaults                                          ' 
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 5.46151640756
+    Y = 87.8673512913
+    }
+  COLOR = CUSTOM6
+  TEXTSHAPE
+    {
+    HEIGHT = 28
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  SCOPE = GLOBAL
+  TEXT = 'HSVA' 
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 2.04756026982
+    Y = 83.1556007141
+    }
+  COLOR = CUSTOM6
+  TEXTSHAPE
+    {
+    FONT = HELV
+    HEIGHT = 11
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  SCOPE = GLOBAL
+  TEXT = 'Computational Fluid Dynamics' 
+### Frame Number 2 ###
+$!CREATENEWFRAME 
+$!FRAMELAYOUT 
+  HEADERCOLOR = RED
+  XYPOS
+    {
+    X = 0.1689
+    Y = 0.15252
+    }
+  WIDTH = 10.595
+  HEIGHT = 3.9983
+$!FRAMEMODE  = THREED
+$!FRAMENAME  = 'Pressure Distr. cp - linear' 
+$!ACTIVEFIELDZONES  =  [3-4]
+$!GLOBALCONTOUR 
+  VAR = 7
+  LEGEND
+    {
+    SHOW = YES
+    XYPOS
+      {
+      X = 96.823
+      Y = 94.524
+      }
+    TEXTSHAPE
+      {
+      HEIGHT = 2
+      }
+    NUMFORMAT
+      {
+      FORMATTING = FIXEDFLOAT
+      PRECISION = 2
+      }
+    }
+  COLORCUTOFF
+    {
+    RANGEMIN = 0.10929999873
+    RANGEMAX = 0.703099999577
+    }
+  COLORMAPFILTER
+    {
+    CONTINUOUSCOLOR
+      {
+      CMIN = -0.187600001693
+      }
+    }
+$!CONTOURLEVELS NEW
+  RAWDATA
+15
+-0.2
+-0.15
+-0.1
+-0.05
+-2.77555756156E-017
+0.05
+0.1
+0.15
+0.2
+0.25
+0.3
+0.35
+0.4
+0.45
+0.5
+$!FIELD  [1]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [2]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [3]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [4]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [5]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [6]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [7]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [8]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [9]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [10]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [11]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [12]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [13]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [14]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [15]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [16]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [17]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [18]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [19]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [20]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [21]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [22]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [23]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [24]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [25]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [26]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [27]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [28]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [29]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [30]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [31]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [32]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [33]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [34]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [35]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [36]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [37]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [38]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [39]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [40]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [41]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [42]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [43]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [44]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [45]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [46]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [47]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [48]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [49]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [50]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [51]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [52]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [53]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [54]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [55]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [56]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [57]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [58]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [59]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [60]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [61]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [62]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [63]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [64]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [65]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [66]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [67]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [68]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [69]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [70]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [71]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [72]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [73]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    SHOW = NO
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [74]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!FIELD  [75]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = BLUE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = BLUE
+    }
+$!FIELD  [76]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = CYAN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = CYAN
+    }
+$!FIELD  [77]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = YELLOW
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = YELLOW
+    }
+$!FIELD  [78]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = PURPLE
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = PURPLE
+    }
+$!FIELD  [79]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = RED
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = RED
+    }
+$!FIELD  [80]
+  MESH
+    {
+    COLOR = BLACK
+    }
+  CONTOUR
+    {
+    CONTOURTYPE = BOTHLINESANDFLOOD
+    COLOR = WHITE
+    USELIGHTINGEFFECT = YES
+    }
+  VECTOR
+    {
+    COLOR = GREEN
+    }
+  SCATTER
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+  SHADE
+    {
+    COLOR = YELLOW
+    }
+  BOUNDARY
+    {
+    SHOW = NO
+    COLOR = GREEN
+    }
+$!THREEDAXIS 
+  XVAR = 1
+  YVAR = 2
+  ZVAR = 3
+$!VIEW FIT
+$!THREEDAXIS 
+  GRIDAREA
+    {
+    ISFILLED = NO
+    }
+  AXISMODE = XYZDEPENDENT
+  XYDEPXTOYRATIO = 1
+  DEPXTOYRATIO = 1
+  DEPXTOZRATIO = 1
+  XEDGE = 3
+  ZEDGE = 3
+  XDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -121.42963234
+    RANGEMAX = 215.338242893
+    GRSPACING = 50
+    }
+  YDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -4.0004
+    RANGEMAX = 84.0084
+    GRSPACING = 50
+    }
+  ZDETAIL
+    {
+    SHOWAXIS = NO
+    RANGEMIN = -84.6914188082
+    RANGEMAX = 83.6925188082
+    GRSPACING = 50
+    }
+  FRAMEAXIS
+    {
+    SHOW = NO
+    }
+$!GLOBALISOSURFACE 
+  ISOVALUE1 = 0.10929999873
+  ISOVALUE2 = 0.406199999154
+  ISOVALUE3 = 0.703099999577
+$!GLOBALTHREED 
+  AXISSCALEFACT
+    {
+    X = 1
+    Y = 1
+    Z = 1
+    }
+  ROTATEORIGIN
+    {
+    X = 46.9543052761
+    Y = 40.004
+    Z = -0.49945
+    }
+$!THREEDVIEW 
+  PSIANGLE = 90
+  THETAANGLE = -180
+  ALPHAANGLE = -180
+  VIEWERPOSITION
+    {
+    X = 59.5285506248
+    Y = 52.6824970245
+    Z = 1.98000001907
+    }
+  VIEWWIDTH = 137.952
+$!FIELDLAYERS 
+  SHOWCONTOUR = YES
+  SHOWSHADE = YES
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 0.5
+    Y = 0.5
+    }
+  TEXTSHAPE
+    {
+    FONT = HELV
+    HEIGHT = 12
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  SCOPE = GLOBAL
+  TEXT = 's60 case  (sym.), 10m/s alles defaults                                          ' 
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 5.46151640756
+    Y = 87.8673512913
+    }
+  COLOR = CUSTOM6
+  TEXTSHAPE
+    {
+    HEIGHT = 28
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  SCOPE = GLOBAL
+  TEXT = 'HSVA' 
+$!ATTACHTEXT 
+  XYPOS
+    {
+    X = 2.04756026982
+    Y = 83.1556007141
+    }
+  COLOR = CUSTOM6
+  TEXTSHAPE
+    {
+    FONT = HELV
+    HEIGHT = 11
+    }
+  BOX
+    {
+    MARGIN = 10
+    LINETHICKNESS = 0.4
+    }
+  SCOPE = GLOBAL
+  TEXT = 'Computational Fluid Dynamics' 
+$!REMOVEVAR |LFDSFN1|
+$!SETSTYLEBASE CONFIG
